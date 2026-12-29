@@ -1,5 +1,5 @@
 import { brand, hosting } from '../config/site';
-import type { Lang } from '../i18n/ui';
+import { langs, type Lang } from '../i18n/languages';
 
 const base = hosting.base.replace(/\/$/, '');
 
@@ -13,11 +13,9 @@ export const asset = (file: string) => `${base}/${file}`;
 export const whatsapp = (message: string) =>
   `https://wa.me/${brand.whatsapp}?text=${encodeURIComponent(message)}`;
 
-/** Every page exists in both languages. */
-export const languagePaths = () => [
-  { params: { lang: undefined }, props: { lang: 'en' as const } },
-  { params: { lang: 'de' }, props: { lang: 'de' as const } },
-];
+/** Every page exists in every language. English has no language code in its address. */
+export const languagePaths = () =>
+  langs.map((lang) => ({ params: { lang: lang === 'en' ? undefined : lang }, props: { lang } }));
 
 /** Turns [longitude, latitude] into a position on the island map. */
 export const project = ([lon, lat]: [number, number]) => [

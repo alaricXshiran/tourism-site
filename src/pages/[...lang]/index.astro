@@ -1,5 +1,4 @@
 ---
-import { getCollection } from 'astro:content';
 import { getImage, Picture } from 'astro:assets';
 import Layout from '../../layouts/Layout.astro';
 import TourCard from '../../components/TourCard.astro';
@@ -11,12 +10,13 @@ import hero from '../../assets/photos/hero.jpg';
 import guide from '../../assets/photos/train.jpg';
 import { brand } from '../../config/site';
 import { ui } from '../../i18n/ui';
+import { getTours } from '../../lib/tours';
 import { languagePaths, link } from '../../lib/helpers';
 
 export const getStaticPaths = languagePaths;
 const { lang } = Astro.props;
 const t = ui[lang];
-const tours = (await getCollection('tours')).sort((a, b) => a.data.order - b.data.order);
+const tours = await getTours(lang);
 const og = await getImage({ src: hero, width: 1200, height: 630, fit: 'cover', format: 'jpg' });
 ---
 <Layout lang={lang} title={t.home.seoTitle} description={t.home.seoDescription} path="" image={og.src}>
@@ -51,15 +51,15 @@ const og = await getImage({ src: hero, width: 1200, height: 630, fit: 'cover', f
           {tours.map((tour, i) => (
             <li>
               <button type="button" aria-pressed={i === 0 ? 'true' : 'false'} data-route-button={tour.id}>
-                <strong>{tour.data[lang].title}</strong>
-                <span>{tour.data.stops.map((s) => s.name).join(', ')}</span>
+                <strong>{tour.text.title}</strong>
+                <span>{tour.data.stops.map((s) => t.places[s.name] ?? s.name).join(', ')}</span>
               </button>
-              <a href={link(lang, `tours/${tour.id}/`)}><span class="sr">{tour.data[lang].title}</span><Price usd={tour.data.priceFrom} /> <Icon name="arrow" size={18} /></a>
+              <a href={link(lang, `tours/${tour.id}/`)}><span class="sr">{tour.text.title}</span><Price usd={tour.data.priceFrom} lang={lang} /> <Icon name="arrow" size={18} /></a>
             </li>
           ))}
         </ul>
       </div>
-      <RouteMap tours={tours} label={t.home.mapTitle} />
+      <RouteMap tours={tours} lang={lang} label={t.home.mapTitle} />
     </div>
   </section>
 

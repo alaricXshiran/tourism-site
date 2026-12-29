@@ -17,7 +17,7 @@ const text = z.object({
   photoAlts: z.array(z.string()),
 });
 
-// One file per tour. Prices, photos and map stops are shared; the words exist once per language.
+// One file per tour, for what is the same in every language: price, photos and map stops.
 const tours = defineCollection({
   loader: glob({ pattern: '*.yaml', base: './src/content/tours' }),
   schema: ({ image }) =>
@@ -28,9 +28,13 @@ const tours = defineCollection({
       type: z.enum(['culture', 'nature', 'wildlife']),
       photos: z.array(image()).min(1), // the first photo is the cover
       stops: z.array(z.object({ name: z.string(), at: z.tuple([z.number(), z.number()]) })), // [longitude, latitude]
-      en: text,
-      de: text,
     }),
 });
 
-export const collections = { tours };
+// One file per language, with the words of every tour in it.
+const tourText = defineCollection({
+  loader: glob({ pattern: '*.yaml', base: './src/content/tour-text' }),
+  schema: z.record(z.string(), text),
+});
+
+export const collections = { tours, tourText };

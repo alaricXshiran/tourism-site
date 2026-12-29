@@ -1,6 +1,8 @@
 ---
-// Prices are written in USD. The currency menu rewrites every [data-usd] on the page.
-interface Props { usd: number }
-const { usd } = Astro.props;
+// Prices start in USD. The currency menu rewrites every [data-usd] on the page.
+import { formatPrice } from '../lib/price';
+import type { Lang } from '../i18n/ui';
+interface Props { usd: number; lang: Lang }
+const { usd, lang } = Astro.props;
 ---
-<span class="price" data-usd={usd}>${usd}</span>
+<span class="price" data-usd={usd}>{formatPrice(usd, 1, 'USD', lang)}</span>

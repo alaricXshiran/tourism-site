@@ -1,0 +1,111 @@
+ella-3-day-tour:
+  title: Ella und das Hochland in 3 Tagen
+  seoTitle: 3-Tage-Tour nach Ella ab Kandy
+  seoDescription: "Private 3-Tage-Tour nach Ella ab Kandy: Teeland, Nine Arch Bridge und Little Adam's Peak mit Fahrer-Guide und Hotelabholung. Per WhatsApp anfragen."
+  summary: Teeland, die Nine Arch Bridge und ein Sonnenaufgang auf dem Little Adam's Peak.
+  overview: Von Kandy geht es hinauf ins kühle Teeland und für zwei Nächte nach Ella, einen kleinen Bergort mit schönen Wanderwegen. Die bekannten Aussichten erleben Sie früh, bevor die Tagesgäste kommen. Am Nachmittag bleibt Zeit für alles andere.
+  from: Kandy
+  highlights:
+    - Nine Arch Bridge, wenn möglich passend zur Durchfahrt eines Zuges
+    - Sonnenaufgang auf dem Little Adam's Peak
+    - Eine Teefabrik in Betrieb, danach eine frische Tasse Tee
+    - Ravana-Wasserfall auf dem Rückweg
+  itinerary:
+    - title: Von Kandy durchs Teeland nach Ella
+      details: Abholung nach dem Frühstück. Wir besuchen eine Teefabrik, essen in Nuwara Eliya zu Mittag und fahren weiter nach Ella. Wenn der Hochlandzug fährt und Plätze frei sind, können Sie das letzte Stück mit der Bahn fahren. Ihr Guide bringt das Gepäck.
+    - title: Little Adam's Peak und Nine Arch Bridge
+      details: Ein leichter Weg zum Sonnenaufgang, etwa 45 Minuten pro Strecke, danach Frühstück. Später gehen wir zur Brücke hinunter und warten mit einer Kokosnuss auf den Zug. Der Nachmittag gehört Ihnen.
+    - title: Ravana-Wasserfall und Rückfahrt
+      details: Ein Halt am Wasserfall, dann geht es zurück nach Kandy. Sie wollen weiter an die Südküste? Auf Wunsch bringen wir Sie dorthin.
+  included:
+    - Privates klimatisiertes Fahrzeug
+    - Englischsprachiger Fahrer-Guide
+    - Abholung und Rückfahrt zum Hotel
+    - Besuch einer Teefabrik
+    - Trinkwasser
+  excluded:
+    - Hotelzimmer (buchen wir gern für Sie)
+    - Zugtickets und Eintritte
+    - Mittag- und Abendessen
+  faqs:
+    - q: Wie fit muss ich sein?
+      a: Der Weg auf den Little Adam's Peak ist sanft, erst kurz vor dem Gipfel kommen Stufen. Die meisten Kinder und Großeltern schaffen das gut.
+    - q: Ist es kalt in Ella?
+      a: Abends wird es kühl, in Nuwara Eliya noch etwas mehr. Eine leichte Jacke und Schuhe mit Profil genügen.
+    - q: Können wir in Colombo oder Negombo starten?
+      a: Ja. Am ersten Tag kommen dann einige Stunden Fahrt dazu. Den Preis nennen wir Ihnen passend zu Ihren Terminen.
+  photoAlts:
+    - Blauer Zug auf der Nine Arch Bridge bei Ella
+    - Grüne Hügel rund um Ella
+    - Teeplantage im Hochland von Sri Lanka
+sigiriya-dambulla-day-trip:
+  title: Tagesausflug nach Sigiriya und Dambulla
+  seoTitle: Tagesausflug Sigiriya und Dambulla ab Kandy
+  seoDescription: Privater Tagesausflug ab Kandy zur Felsenfestung Sigiriya und zum Höhlentempel von Dambulla, mit frühem Start, Fahrer-Guide und Hotelabholung.
+  summary: Früh auf die Felsenfestung, danach zu den bemalten Höhlen von Dambulla.
+  overview: Zwei der bekanntesten historischen Orte Sri Lankas an einem gut eingeteilten Tag. Wir starten früh in Kandy, damit Sie Sigiriya in der Morgenkühle besteigen. Die schattigen Höhlen von Dambulla folgen am Nachmittag.
+  from: Kandy
+  highlights:
+    - Der Aufstieg zu den Ruinen des Königspalasts auf dem Sigiriya
+    - Die Freskengalerie und das Löwentor
+    - Fünf bemalte Höhlen voller Buddha-Statuen in Dambulla
+    - Dazwischen ein Mittagessen mit Reis und Curry
+  itinerary:
+    - title: Früher Start, zwei Höhepunkte, abends zurück
+      details: Abholung gegen 5:30 Uhr mit Frühstückspause unterwegs. Am Vormittag erreichen wir Sigiriya und nehmen uns zwei bis drei Stunden für die Gärten und den Aufstieg. Nach dem Mittagessen besuchen wir den Höhlentempel von Dambulla. Am frühen Abend sind Sie wieder in Kandy.
+  included:
+    - Privates klimatisiertes Fahrzeug
+    - Englischsprachiger Fahrer-Guide
+    - Abholung und Rückfahrt zum Hotel
+    - Trinkwasser
+  excluded:
+    - Eintritt für Sigiriya und Dambulla
+    - Mahlzeiten
+  faqs:
+    - q: Wie anstrengend ist der Aufstieg?
+      a: Es sind rund 1.200 Stufen, teils schmale Metalltreppen. Lassen Sie sich Zeit, unterwegs gibt es Rastplätze. Bei Höhenangst raten wir eher ab.
+    - q: Was soll ich anziehen?
+      a: Leichte Kleidung und feste Schuhe. Im Tempel müssen Schultern und Knie bedeckt sein, Schuhe und Hüte bleiben am Eingang.
+    - q: Lässt sich eine Safari anhängen?
+      a: Oft ja. Die Parks Minneriya und Kaudulla liegen in der Nähe. Die beste Zeit für Elefanten ist dort meist Juli bis Oktober.
+  photoAlts:
+    - Felsenfestung Sigiriya über dem Wald
+    - Zwei sitzende Buddha-Statuen in einem Höhlentempel
+    - Gemalte Buddha-Figuren an einer Tempelwand
+yala-safari:
+  title: Leoparden-Safari in Yala, 2 Tage
+  seoTitle: Yala-Safari, 2 Tage ab Ella
+  seoDescription: "Private 2-Tage-Safari in Yala ab Ella: zwei Pirschfahrten, eigener Jeep mit Fährtenleser und Hotelabholung. Leoparden, Elefanten, Krokodile."
+  summary: Zwei Pirschfahrten im Land der Leoparden, abends und im Morgengrauen.
+  overview: Yala gehört zu den besten Orten der Welt, um Leoparden zu suchen. Mit zwei Fahrten sind Ihre Chancen deutlich besser als mit einer. Wir übernachten nahe am Park, damit Sie bei Öffnung am Tor stehen.
+  from: Ella
+  highlights:
+    - Eine Pirschfahrt am Nachmittag und eine im Morgengrauen
+    - Elefanten, Krokodile, Lippenbären und mehr als 200 Vogelarten
+    - Ein privater Jeep, den Sie nie mit anderen Gruppen teilen
+    - Eine Nacht nahe am Parkeingang
+  itinerary:
+    - title: Hinunter in den trockenen Süden, erste Safari
+      details: Abholung am Morgen in Ella, dann zwei bis drei Stunden Fahrt nach Tissamaharama. Nach Mittagessen und Pause geht es bis zur Schließzeit in den Park.
+    - title: Safari im Morgengrauen
+      details: Vor Sonnenaufgang fahren wir mit Frühstückspaket los und stehen bei Öffnung am Tor. Danach geht es zurück nach Ella oder weiter an die Strände der Südküste.
+  included:
+    - Private Fahrt ab Ella
+    - Privater Safari-Jeep mit Fährtenleser für zwei Fahrten
+    - Frühstückspaket am zweiten Tag
+    - Trinkwasser
+  excluded:
+    - Parkeintritt
+    - Hotelzimmer (buchen wir gern für Sie)
+    - Mittag- und Abendessen
+  faqs:
+    - q: Sehen wir sicher einen Leoparden?
+      a: Das kann niemand versprechen. Zwei Fahrten und ein guter Fährtenleser erhöhen die Chancen, und zu sehen gibt es immer viel.
+    - q: Ist Yala das ganze Jahr geöffnet?
+      a: Der Hauptteil schließt meist für einige Wochen rund um den September. Dann empfehlen wir Udawalawe oder Bundala.
+    - q: Ist die Safari für Kinder geeignet?
+      a: Ja, ab etwa fünf Jahren. Die Wege sind holprig, und jede Fahrt dauert drei bis vier Stunden.
+  photoAlts:
+    - Leopard auf einem sandigen Weg
+    - Zwei Elefanten im flachen Wasser
+    - Safari-Fahrzeug unter einem großen Baum

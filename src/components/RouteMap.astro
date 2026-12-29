@@ -1,9 +1,11 @@
 ---
-import type { CollectionEntry } from 'astro:content';
+import type { Tour } from '../lib/tours';
+import { ui, type Lang } from '../i18n/ui';
 import { island } from '../lib/island';
 import { project } from '../lib/helpers';
-interface Props { tours: CollectionEntry<'tours'>[]; label: string }
-const { tours, label } = Astro.props;
+interface Props { tours: Tour[]; label: string; lang: Lang }
+const { tours, label, lang } = Astro.props;
+const places = ui[lang].places;
 
 // Labels that would collide with a neighbour go to the left of their dot.
 const leftSide = ['Dambulla', 'Nuwara Eliya', 'Tissamaharama', 'Kandy'];
@@ -20,7 +22,7 @@ const routes = tours.map((tour) => ({
       {r.points.map((p) => (
         <>
           <circle cx={p.xy[0]} cy={p.xy[1]} r="7" />
-          <text x={p.xy[0] + (leftSide.includes(p.name) ? -15 : 15)} y={p.xy[1] + 7} text-anchor={leftSide.includes(p.name) ? 'end' : 'start'}>{p.name}</text>
+          <text x={p.xy[0] + (leftSide.includes(p.name) ? -15 : 15)} y={p.xy[1] + 7} text-anchor={leftSide.includes(p.name) ? 'end' : 'start'}>{places[p.name] ?? p.name}</text>
         </>
       ))}
     </g>

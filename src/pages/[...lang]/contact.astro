@@ -29,7 +29,7 @@ const map = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponen
 <script>
   const clock = document.querySelector('[data-clock]')!;
   const tick = () => {
-    clock.textContent = new Date().toLocaleTimeString(document.documentElement.lang === 'de' ? 'de' : 'en-GB', { timeZone: 'Asia/Colombo', hour: '2-digit', minute: '2-digit' });
+    clock.textContent = new Date().toLocaleTimeString(document.documentElement.lang, { timeZone: 'Asia/Colombo', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' });
   };
   tick();
   setInterval(tick, 10000);

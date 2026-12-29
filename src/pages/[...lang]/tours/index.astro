@@ -1,22 +1,22 @@
 ---
-import { getCollection } from 'astro:content';
 import Layout from '../../../layouts/Layout.astro';
 import TourCard from '../../../components/TourCard.astro';
 import WhatsAppButton from '../../../components/WhatsAppButton.astro';
 import { ui } from '../../../i18n/ui';
+import { getTours } from '../../../lib/tours';
 import { languagePaths, link } from '../../../lib/helpers';
 
 export const getStaticPaths = languagePaths;
 const { lang } = Astro.props;
 const t = ui[lang];
-const tours = (await getCollection('tours')).sort((a, b) => a.data.order - b.data.order);
+const tours = await getTours(lang);
 const schema = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
   itemListElement: tours.map((tour, i) => ({
     '@type': 'ListItem',
     position: i + 1,
-    name: tour.data[lang].title,
+    name: tour.text.title,
     url: new URL(link(lang, `tours/${tour.id}/`), Astro.site).href,
   })),
 };
@@ -38,7 +38,7 @@ const groups = [
           ))}
         </fieldset>
       ))}
-      <p class="count" role="status" data-count>{t.tours.count(tours.length)}</p>
+      <p class="count" role="status" data-count>{t.tours.countMany.replace('{n}', String(tours.length))}</p>
     </form>
     <div class="tour-grid">
       {tours.map((tour) => <TourCard tour={tour} lang={lang} level="h2" />)}

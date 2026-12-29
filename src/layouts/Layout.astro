@@ -4,7 +4,9 @@ import '@fontsource-variable/figtree';
 import '../styles/global.css';
 import Icon from '../components/Icon.astro';
 import WhatsAppButton from '../components/WhatsAppButton.astro';
-import { brand, colours, currencies, hosting } from '../config/site';
+import { brand, colours, firstCurrencies, hosting } from '../config/site';
+import savedRates from '../config/rates.json';
+import { langs, languages } from '../i18n/languages';
 import { ui, type Lang } from '../i18n/ui';
 import { asset, link, whatsapp } from '../lib/helpers';
 
@@ -21,7 +23,9 @@ interface Props {
 }
 const { lang, title, description, path, image, schema, message, noindex = false } = Astro.props;
 const t = ui[lang];
-const other: Lang = lang === 'en' ? 'de' : 'en';
+const pagePath = noindex ? '' : path;
+const currencyName = new Intl.DisplayNames([lang, 'en'], { type: 'currency' });
+const currencies = [...new Set([...firstCurrencies, ...Object.keys(savedRates.perUsd).sort()])];
 const full = (p: string) => new URL(p, hosting.site).href;
 const waMessage = message ?? t.wa.general;
 const nav = [
@@ -53,8 +57,7 @@ const vars = Object.entries(colours).map(([k, v]) => `--${k}:${v}`).join(';');
     {noindex ? <meta name="robots" content="noindex" /> : (
       <>
         <link rel="canonical" href={full(link(lang, path))} />
-        <link rel="alternate" hreflang="en" href={full(link('en', path))} />
-        <link rel="alternate" hreflang="de" href={full(link('de', path))} />
+        {langs.map((l) => <link rel="alternate" hreflang={l} href={full(link(l, path))} />)}
         <link rel="alternate" hreflang="x-default" href={full(link('en', path))} />
       </>
     )}
@@ -63,7 +66,7 @@ const vars = Object.entries(colours).map(([k, v]) => `--${k}:${v}`).join(';');
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={full(link(lang, path))} />
-    <meta property="og:locale" content={lang === 'de' ? 'de_DE' : 'en_GB'} />
+    <meta property="og:locale" content={languages[lang].locale} />
     {image && <meta property="og:image" content={full(image)} />}
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="theme-color" content={colours.primary} />
@@ -80,7 +83,7 @@ const vars = Object.entries(colours).map(([k, v]) => `--${k}:${v}`).join(';');
     <script type="application/ld+json" is:inline set:html={JSON.stringify(agency)} />
     {schema && <script type="application/ld+json" is:inline set:html={JSON.stringify(schema)} />}
   </head>
-  <body data-rates={JSON.stringify(currencies)}>
+  <body data-rates={JSON.stringify(savedRates.perUsd)}>
     <a class="skip" href="#main">{t.skip}</a>
     <header class="header">
       <div class="wrap header-row">
@@ -95,10 +98,22 @@ const vars = Object.entries(colours).map(([k, v]) => `--${k}:${v}`).join(';');
             {nav.map(([p, label]) => <a href={link(lang, p)} aria-current={path.startsWith(p) ? 'page' : undefined}>{label}</a>)}
           </nav>
           <div class="controls">
-            <select aria-label={t.controls.currency} data-currency>
-              {Object.keys(currencies).map((c) => <option>{c}</option>)}
-            </select>
-            <a href={link(other, noindex ? '' : path)} hreflang={other} lang={other}>{t.controls.language}</a>
+            <span class="currency">
+              <span data-currency-code aria-hidden="true">USD</span>
+              <select aria-label={t.controls.currency} data-currency>
+                {currencies.map((c) => <option value={c}>{`${c} ${currencyName.of(c)}`}</option>)}
+              </select>
+            </span>
+            <details class="lang-menu" data-lang-menu>
+              <summary><Icon name="globe" />{languages[lang].name}</summary>
+              <ul>
+                {langs.map((l) => (
+                  <li><a href={link(l, pagePath)} hreflang={l} aria-current={l === lang ? 'true' : undefined}>
+                    <span lang="en">{languages[l].english}</span>{l !== 'en' && <span lang={l}>{languages[l].name}</span>}
+                  </a></li>
+                ))}
+              </ul>
+            </details>
           </div>
         </div>
       </div>

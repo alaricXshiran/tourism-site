@@ -1,10 +1,10 @@
 ---
-import { getCollection } from 'astro:content';
 import Layout from '../layouts/Layout.astro';
 import TourCard from '../components/TourCard.astro';
 import { ui } from '../i18n/ui';
+import { getTours } from '../lib/tours';
 const t = ui.en;
-const tours = (await getCollection('tours')).sort((a, b) => a.data.order - b.data.order);
+const tours = await getTours('en');
 ---
 <Layout lang="en" title={t.notFound.title} description={t.notFound.text} path="404/" noindex>
   <div class="wrap page">

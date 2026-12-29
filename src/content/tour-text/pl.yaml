@@ -1,0 +1,111 @@
+ella-3-day-tour:
+  title: Ella i góry w 3 dni
+  seoTitle: 3-dniowa wycieczka do Elli z Kandy
+  seoDescription: "Prywatna 3-dniowa wycieczka do Elli z Kandy: plantacje herbaty, Nine Arch Bridge i Little Adam's Peak, z kierowcą-przewodnikiem i odbiorem z hotelu."
+  summary: Kraina herbaty, Nine Arch Bridge i wschód słońca na Little Adam's Peak.
+  overview: Z Kandy wjeżdżamy w chłodną krainę herbaty i spędzamy dwie noce w Elli, małym górskim miasteczku otoczonym pięknymi szlakami. Słynne widoki zobaczysz wcześnie, zanim przyjadą inni, a popołudnia będą spokojne.
+  from: Kandy
+  highlights:
+    - Nine Arch Bridge o porze przejazdu pociągu, jeśli kursuje
+    - Wschód słońca na Little Adam's Peak
+    - Działająca fabryka herbaty i filiżanka świeżego naparu
+    - Wodospad Ravana w drodze powrotnej
+  itinerary:
+    - title: Z Kandy do Elli przez krainę herbaty
+      details: Odbiór po śniadaniu. Zwiedzamy fabrykę herbaty, jemy obiad w Nuwara Eliya i jedziemy dalej do Elli. Jeśli górski pociąg kursuje i są miejsca, możesz przejechać nim ostatni odcinek, a przewodnik przewiezie bagaże samochodem.
+    - title: Little Adam's Peak i Nine Arch Bridge
+      details: Łatwy spacer o wschodzie słońca, około 45 minut w jedną stronę, potem śniadanie. Później schodzimy do mostu i z kokosem w ręku czekamy na pociąg. Popołudnie jest dla Ciebie.
+    - title: Wodospad Ravana i powrót
+      details: Postój przy wodospadzie i powrót do Kandy. Jeśli wolisz jechać dalej na południowe wybrzeże, daj znać, a zawieziemy Cię tam.
+  included:
+    - Prywatny klimatyzowany samochód
+    - Kierowca-przewodnik mówiący po angielsku
+    - Odbiór z hotelu i powrót
+    - Zwiedzanie fabryki herbaty
+    - Woda butelkowana
+  excluded:
+    - Pokoje hotelowe (możemy je zarezerwować)
+    - Bilety na pociąg i wstępy
+    - Obiady i kolacje
+  faqs:
+    - q: Czy potrzebna jest dobra kondycja?
+      a: Little Adam's Peak to łagodna ścieżka ze schodami przy szczycie. Większość dzieci i dziadków daje radę.
+    - q: Czy w Elli jest zimno?
+      a: Wieczory są chłodne, a w Nuwara Eliya jeszcze chłodniejsze. Weź lekką kurtkę i buty z dobrą podeszwą.
+    - q: Czy możemy zacząć w Kolombo lub Negombo?
+      a: Tak. Pierwszego dnia dojdzie kilka godzin jazdy, a cenę podamy dla Twojego terminu.
+  photoAlts:
+    - Niebieski pociąg na Nine Arch Bridge koło Elli
+    - Zielone wzgórza wokół Elli
+    - Plantacja herbaty w górach Sri Lanki
+sigiriya-dambulla-day-trip:
+  title: Sigiriya i Dambulla w jeden dzień
+  seoTitle: "Sigiriya i Dambulla: jednodniowa wycieczka z Kandy"
+  seoDescription: Prywatna jednodniowa wycieczka z Kandy do skalnej twierdzy Sigiriya i świątyni jaskiniowej w Dambulli, z wczesnym startem i odbiorem z hotelu.
+  summary: Rano wejście na skalną twierdzę, potem malowane jaskinie Dambulli.
+  overview: Dwa z najbardziej znanych zabytków Sri Lanki w jeden dobrze zaplanowany dzień. Wyjeżdżamy z Kandy wcześnie, by wejść na Sigiriyę w porannym chłodzie, a zacienione jaskinie Dambulli zostawiamy na popołudnie.
+  from: Kandy
+  highlights:
+    - Wejście do ruin pałacu królewskiego na szczycie Sigiriyi
+    - Galeria fresków i Lwia Brama
+    - Pięć malowanych jaskiń pełnych posągów Buddy w Dambulli
+    - Ryż z curry na obiad pomiędzy zwiedzaniem
+  itinerary:
+    - title: Wczesny start, dwa zabytki, powrót na kolację
+      details: Odbiór około 5:30, śniadanie po drodze. Rano docieramy do Sigiriyi i przeznaczamy dwie–trzy godziny na ogrody i wejście. Po obiedzie zwiedzamy świątynię jaskiniową w Dambulli i wczesnym wieczorem wracamy do Kandy.
+  included:
+    - Prywatny klimatyzowany samochód
+    - Kierowca-przewodnik mówiący po angielsku
+    - Odbiór z hotelu i powrót
+    - Woda butelkowana
+  excluded:
+    - Bilety wstępu do Sigiriyi i Dambulli
+    - Posiłki
+  faqs:
+    - q: Czy wejście jest trudne?
+      a: To około 1200 stopni, częściowo wąskie metalowe schody. Można iść powoli, są miejsca na odpoczynek. Odradzamy przy lęku wysokości.
+    - q: Jak się ubrać?
+      a: Lekkie ubranie i porządne buty. W świątyni zakryj ramiona i kolana, a buty i nakrycie głowy zdejmij przy wejściu.
+    - q: Czy można dodać safari?
+      a: Często tak. Parki Minneriya i Kaudulla są blisko, a najlepsze miesiące na słonie to tam zwykle lipiec–październik.
+  photoAlts:
+    - Skalna twierdza Sigiriya nad lasem
+    - Dwa siedzące posągi Buddy w świątyni jaskiniowej
+    - Malowane postacie Buddy na ścianie świątyni
+yala-safari:
+  title: Safari z lampartami w Yala, 2 dni
+  seoTitle: Safari w Yala, 2 dni z Elli
+  seoDescription: "Prywatne 2-dniowe safari w Yala z Elli: dwa przejazdy, jeep z tropicielem i odbiór z hotelu. Wypatruj lampartów, słoni i krokodyli."
+  summary: Dwa przejazdy przez krainę lampartów, jeden o zmierzchu, drugi o świcie.
+  overview: Yala to jedno z najlepszych miejsc na świecie, by wypatrywać lampartów, a dwa przejazdy dają o wiele większą szansę niż jeden. Nocujemy blisko parku, więc jesteśmy przy bramie, gdy się otwiera.
+  from: Ella
+  highlights:
+    - Jeden przejazd po południu i jeden o świcie
+    - Słonie, krokodyle, wargacze i ponad 200 gatunków ptaków
+    - Prywatny jeep, nigdy dzielony z inną grupą
+    - Nocleg blisko bramy parku
+  itinerary:
+    - title: Na suche południe, pierwsze safari
+      details: Rano odbiór w Elli i dwie–trzy godziny jazdy do Tissamaharamy. Obiad, odpoczynek, a potem przejazd po parku aż do zamknięcia.
+    - title: Safari o świcie
+      details: Wyruszamy przed wschodem słońca ze śniadaniem na wynos i czekamy przy bramie na otwarcie. Potem powrót do Elli albo dalsza droga na plaże południa.
+  included:
+    - Prywatny transport z Elli
+    - Prywatny jeep z tropicielem na dwa przejazdy
+    - Śniadanie na wynos drugiego dnia
+    - Woda butelkowana
+  excluded:
+    - Wstęp do parku
+    - Pokój hotelowy (możemy go zarezerwować)
+    - Obiady i kolacje
+  faqs:
+    - q: Czy zobaczymy lamparta?
+      a: Tego nikt nie obieca. Dwa przejazdy i dobry tropiciel zwiększają szanse, a zobaczyć i tak można bardzo dużo.
+    - q: Czy Yala jest otwarta cały rok?
+      a: Główna część zwykle zamyka się na kilka tygodni około września. Wtedy polecamy Udawalawe lub Bundalę.
+    - q: Czy to dobre dla dzieci?
+      a: Tak, od około pięciu lat. Drogi są wyboiste, a każdy przejazd trwa trzy–cztery godziny.
+  photoAlts:
+    - Lampart przechodzący przez piaszczystą drogę
+    - Dwa słonie w płytkiej wodzie
+    - Samochód safari pod rozłożystym drzewem

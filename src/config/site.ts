@@ -1,6 +1,6 @@
 /**
  * EVERYTHING YOU CHANGE FOR A NEW CLIENT IS IN THIS FILE.
- * Brand, WhatsApp number, colours, currency rates and web address.
+ * Brand, WhatsApp number, colours, currency order and web address.
  */
 
 export const brand = {
@@ -25,13 +25,18 @@ export const colours = {
   sun: '#f5b63d', // small highlights
 };
 
-/** 1 USD in each currency. Set by hand from rates on 28 December 2026; update now and then. */
-export const currencies = {
-  USD: { rate: 1, symbol: '$' },
-  EUR: { rate: 0.94, symbol: '€' },
-  GBP: { rate: 0.78, symbol: '£' },
-  INR: { rate: 93.2, symbol: '₹' },
-} as const;
+/** Currencies shown first in the menu. The first one is the default. All others follow by code. */
+export const firstCurrencies = ['USD', 'LKR'];
+
+/**
+ * Live exchange rates: free, no key, updated daily. The second address is the backup.
+ * If both fail, the saved rates in rates.json are used.
+ * Docs: https://github.com/fawazahmed0/exchange-api
+ */
+export const rateSources = [
+  'https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@latest/v1/currencies/usd.min.json',
+  'https://latest.currency-api.pages.dev/v1/currencies/usd.min.json',
+];
 
 /**
  * GitHub Pages serves the site from /tourism-site.
