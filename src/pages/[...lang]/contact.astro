@@ -1,0 +1,36 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import WhatsAppButton from '../../components/WhatsAppButton.astro';
+import { brand } from '../../config/site';
+import { ui } from '../../i18n/ui';
+import { languagePaths } from '../../lib/helpers';
+
+export const getStaticPaths = languagePaths;
+const { lang } = Astro.props;
+const t = ui[lang];
+const c = t.contact;
+const map = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${brand.city}, Sri Lanka`)}`;
+---
+<Layout lang={lang} title={c.seoTitle} description={c.seoDescription} path="contact/">
+  <div class="wrap page">
+    <h1>{c.h1}</h1>
+    <p class="lead">{c.intro}</p>
+    <WhatsAppButton message={t.wa.general} label={t.wa.chat} />
+    <dl class="contact">
+      <div><dt>{c.whatsapp}</dt><dd>{brand.whatsappDisplay}</dd></div>
+      <div><dt>{c.email}</dt><dd><a href={`mailto:${brand.email}`}>{brand.email}</a></dd></div>
+      <div><dt>{c.base}</dt><dd>{brand.city}, Sri Lanka<br /><a href={map} target="_blank" rel="noopener">{c.map}</a></dd></div>
+      <div><dt>{c.hours}</dt><dd>{c.hoursText}</dd></div>
+      <div><dt>{c.now}</dt><dd data-clock>UTC+5:30</dd></div>
+    </dl>
+  </div>
+</Layout>
+
+<script>
+  const clock = document.querySelector('[data-clock]')!;
+  const tick = () => {
+    clock.textContent = new Date().toLocaleTimeString(document.documentElement.lang === 'de' ? 'de' : 'en-GB', { timeZone: 'Asia/Colombo', hour: '2-digit', minute: '2-digit' });
+  };
+  tick();
+  setInterval(tick, 10000);
+</script>

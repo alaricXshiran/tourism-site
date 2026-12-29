@@ -1,0 +1,9 @@
+---
+import Icon from './Icon.astro';
+import { whatsapp } from '../lib/helpers';
+interface Props { message: string; label: string; class?: string }
+const { message, label, class: cls } = Astro.props;
+---
+<a class:list={['btn btn-wa', cls]} href={whatsapp(message)} target="_blank" rel="noopener" data-whatsapp>
+  <Icon name="whatsapp" />{label}
+</a>

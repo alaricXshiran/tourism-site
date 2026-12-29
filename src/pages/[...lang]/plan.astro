@@ -1,0 +1,92 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import WhatsAppButton from '../../components/WhatsAppButton.astro';
+import Icon from '../../components/Icon.astro';
+import { ui } from '../../i18n/ui';
+import { languagePaths, whatsapp } from '../../lib/helpers';
+
+export const getStaticPaths = languagePaths;
+const { lang } = Astro.props;
+const t = ui[lang];
+const p = t.plan;
+const steppers = [
+  { name: 'nights', label: p.nights, value: 7, min: 1, max: 60 },
+  { name: 'adults', label: p.adults, value: 2, min: 1, max: 30 },
+  { name: 'children', label: p.children, value: 0, min: 0, max: 20 },
+];
+---
+<Layout lang={lang} title={p.seoTitle} description={p.seoDescription} path="plan/">
+  <div class="wrap page">
+    <h1>{p.h1}</h1>
+    <p class="lead">{p.intro}</p>
+    <div class="planner">
+      <form data-planner data-msg={JSON.stringify(p.msg)} data-wa={whatsapp('')}>
+        <label class="field"><span>{p.arrival}</span><input type="date" name="arrival" /></label>
+        <div class="steppers">
+          {steppers.map((s) => (
+            <div class="field">
+              <label for={s.name}>{s.label}</label>
+              <div class="stepper">
+                <button type="button" data-step="-1" aria-label={`${p.fewer}: ${s.label}`}><Icon name="minus" /></button>
+                <input id={s.name} name={s.name} type="number" inputmode="numeric" value={s.value} min={s.min} max={s.max} />
+                <button type="button" data-step="1" aria-label={`${p.more}: ${s.label}`}><Icon name="plus" /></button>
+              </div>
+            </div>
+          ))}
+        </div>
+        <fieldset class="field">
+          <legend>{p.interests}</legend>
+          <div class="chips">{p.interestList.map((x) => <label class="chip"><input type="checkbox" name="interests" value={x} /><span>{x}</span></label>)}</div>
+        </fieldset>
+        <label class="field"><span>{p.pickup}</span><input type="text" name="pickup" maxlength="120" placeholder={p.pickupPlaceholder} /></label>
+        <label class="field"><span>{p.notes}</span><textarea name="notes" rows="3" maxlength="500" placeholder={p.notesPlaceholder}></textarea></label>
+      </form>
+      <div class="preview">
+        <h2>{p.preview}</h2>
+        <p class="bubble" data-preview>{p.msg.hello}</p>
+        <WhatsAppButton message={p.msg.hello} label={p.send} class="send" />
+      </div>
+    </div>
+  </div>
+</Layout>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('[data-planner]')!;
+  const m = JSON.parse(form.dataset.msg!);
+  const preview = document.querySelector('[data-preview]')!;
+  const send = document.querySelector<HTMLAnchorElement>('.send')!;
+  const arrival = form.elements.namedItem('arrival') as HTMLInputElement;
+  const now = new Date();
+  arrival.min = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
+
+  const update = () => {
+    const d = new FormData(form);
+    const get = (k: string) => String(d.get(k) ?? '').trim();
+    const date = get('arrival')
+      ? new Date(`${get('arrival')}T12:00`).toLocaleDateString(document.documentElement.lang, { day: 'numeric', month: 'long', year: 'numeric' })
+      : m.flexible;
+    const lines = [m.hello, '', `${m.arrival}: ${date}`, `${m.nights}: ${get('nights') || '?'}`, `${m.adults}: ${get('adults') || '?'}`];
+    if (Number(get('children'))) lines.push(`${m.children}: ${get('children')}`);
+    const interests = d.getAll('interests');
+    if (interests.length) lines.push(`${m.interests}: ${interests.join(', ')}`);
+    if (get('pickup')) lines.push(`${m.pickup}: ${get('pickup')}`);
+    if (get('notes')) lines.push(`${m.notes}: ${get('notes')}`);
+    preview.textContent = lines.join('\n');
+    send.href = form.dataset.wa + encodeURIComponent(lines.join('\n'));
+  };
+  form.addEventListener('input', update);
+  form.addEventListener('submit', (e) => e.preventDefault());
+  // Typed numbers are pulled back into range when the field loses focus.
+  form.addEventListener('change', (e) => {
+    const el = e.target as HTMLInputElement;
+    if (el.type !== 'number') return;
+    el.value = String(Math.min(Number(el.max), Math.max(Number(el.min), Math.round(Number(el.value) || 0))));
+    update();
+  });
+  form.querySelectorAll<HTMLButtonElement>('[data-step]').forEach((b) => b.addEventListener('click', () => {
+    const input = b.parentElement!.querySelector('input')!;
+    b.dataset.step === '1' ? input.stepUp() : input.stepDown();
+    update();
+  }));
+  update();
+</script>

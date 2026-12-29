@@ -1,0 +1,25 @@
+---
+import { Picture } from 'astro:assets';
+import type { CollectionEntry } from 'astro:content';
+import Price from './Price.astro';
+import { ui, type Lang } from '../i18n/ui';
+import { link } from '../lib/helpers';
+interface Props { tour: CollectionEntry<'tours'>; lang: Lang; wide?: boolean; level?: 'h2' | 'h3' }
+const { tour, lang, wide = false, level: Heading = 'h3' } = Astro.props;
+const t = ui[lang];
+const { data } = tour;
+---
+<article class:list={['card', { wide }]} data-tour data-length={data.days === 1 ? 'day' : 'multi'} data-type={data.type}>
+  <div class="card-photo">
+    <Picture src={data.photos[0]} alt={data[lang].photoAlts[0]} formats={['avif', 'webp']} widths={[400, 640, 900, 1200]}
+      sizes={wide ? '(min-width: 900px) 720px, 100vw' : '(min-width: 900px) 420px, 100vw'} loading="lazy" />
+  </div>
+  <div class="card-text">
+    <Heading class="card-title"><a href={link(lang, `tours/${tour.id}/`)}>{data[lang].title}</a></Heading>
+    <p>{data[lang].summary}</p>
+    <p class="card-meta">
+      <span>{t.days(data.days)}, {t.types[data.type]}</span>
+      <span>{t.from} <Price usd={data.priceFrom} /> <small>{t.perPerson}</small></span>
+    </p>
+  </div>
+</article>

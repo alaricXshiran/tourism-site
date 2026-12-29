@@ -1,0 +1,35 @@
+---
+import { Picture } from 'astro:assets';
+import Layout from '../../layouts/Layout.astro';
+import WhatsAppButton from '../../components/WhatsAppButton.astro';
+import photo from '../../assets/photos/tea.jpg';
+import { brand } from '../../config/site';
+import { ui } from '../../i18n/ui';
+import { languagePaths } from '../../lib/helpers';
+
+export const getStaticPaths = languagePaths;
+const { lang } = Astro.props;
+const t = ui[lang];
+const a = t.about;
+---
+<Layout lang={lang} title={a.seoTitle} description={a.seoDescription} path="about/">
+  <div class="wrap page">
+    <div class="about-top">
+      <div>
+        <h1>{a.h1}</h1>
+        {a.body.map((p) => <p>{p}</p>)}
+        {brand.licence && <p><strong>{a.licence}:</strong> {brand.licence}</p>}
+      </div>
+      <Picture src={photo} alt="" formats={['avif', 'webp']} widths={[480, 800, 1100]} sizes="(min-width: 900px) 540px, 100vw" loading="eager" fetchpriority="high" quality={60} />
+    </div>
+    <section class="section">
+      <h2>{a.trustTitle}</h2>
+      <ol class="steps">{a.trust.map(([k, v]) => <li><h3>{k}</h3><p>{v}</p></li>)}</ol>
+      <WhatsAppButton message={t.wa.general} label={t.wa.chat} />
+    </section>
+    <section class="seasons">
+      <h2>{a.seasonTitle}</h2>
+      <dl>{a.seasons.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
+    </section>
+  </div>
+</Layout>

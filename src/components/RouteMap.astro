@@ -1,0 +1,28 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { island } from '../lib/island';
+import { project } from '../lib/helpers';
+interface Props { tours: CollectionEntry<'tours'>[]; label: string }
+const { tours, label } = Astro.props;
+
+// Labels that would collide with a neighbour go to the left of their dot.
+const leftSide = ['Dambulla', 'Nuwara Eliya', 'Tissamaharama', 'Kandy'];
+const routes = tours.map((tour) => ({
+  id: tour.id,
+  points: tour.data.stops.map((s) => ({ name: s.name, xy: project(s.at) })),
+}));
+---
+<svg class="map" viewBox="0 0 500 812" role="img" aria-label={label}>
+  <path class="map-island" d={island} />
+  {routes.map((r, i) => (
+    <g class:list={['route', { active: i === 0 }]} data-route={r.id}>
+      <polyline points={r.points.map((p) => p.xy.join(',')).join(' ')} pathLength="1" />
+      {r.points.map((p) => (
+        <>
+          <circle cx={p.xy[0]} cy={p.xy[1]} r="7" />
+          <text x={p.xy[0] + (leftSide.includes(p.name) ? -15 : 15)} y={p.xy[1] + 7} text-anchor={leftSide.includes(p.name) ? 'end' : 'start'}>{p.name}</text>
+        </>
+      ))}
+    </g>
+  ))}
+</svg>

@@ -1,0 +1,89 @@
+---
+import { getCollection } from 'astro:content';
+import Layout from '../../../layouts/Layout.astro';
+import TourCard from '../../../components/TourCard.astro';
+import WhatsAppButton from '../../../components/WhatsAppButton.astro';
+import { ui } from '../../../i18n/ui';
+import { languagePaths, link } from '../../../lib/helpers';
+
+export const getStaticPaths = languagePaths;
+const { lang } = Astro.props;
+const t = ui[lang];
+const tours = (await getCollection('tours')).sort((a, b) => a.data.order - b.data.order);
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  itemListElement: tours.map((tour, i) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    name: tour.data[lang].title,
+    url: new URL(link(lang, `tours/${tour.id}/`), Astro.site).href,
+  })),
+};
+const groups = [
+  { key: 'length', label: t.tours.length, options: [['', t.tours.any], ['day', t.tours.day], ['multi', t.tours.multi]] },
+  { key: 'type', label: t.tours.type, options: [['', t.tours.any], ...Object.entries(t.types)] },
+];
+---
+<Layout lang={lang} title={t.tours.seoTitle} description={t.tours.seoDescription} path="tours/" schema={schema}>
+  <div class="wrap page">
+    <h1>{t.tours.h1}</h1>
+    <p class="lead">{t.tours.intro}</p>
+    <form class="filters" data-filters data-one={t.tours.countOne} data-many={t.tours.countMany} hidden>
+      {groups.map((g) => (
+        <fieldset>
+          <legend>{g.label}</legend>
+          {g.options.map(([value, label]) => (
+            <label class="chip"><input type="radio" name={g.key} value={value} checked={value === ''} /><span>{label}</span></label>
+          ))}
+        </fieldset>
+      ))}
+      <p class="count" role="status" data-count>{t.tours.count(tours.length)}</p>
+    </form>
+    <div class="tour-grid">
+      {tours.map((tour) => <TourCard tour={tour} lang={lang} level="h2" />)}
+    </div>
+    <div class="empty" data-empty hidden>
+      <p>{t.tours.none}</p>
+      <div class="actions">
+        <button class="btn btn-main" type="button" data-reset>{t.tours.reset}</button>
+        <WhatsAppButton message={t.wa.general} label={t.wa.chat} />
+      </div>
+    </div>
+  </div>
+</Layout>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('[data-filters]')!;
+  const cards = [...document.querySelectorAll<HTMLElement>('[data-tour]')];
+  const empty = document.querySelector<HTMLElement>('[data-empty]')!;
+  const params = new URLSearchParams(location.search);
+
+  // The filters live in the address bar too, so a filtered list can be shared.
+  for (const key of ['length', 'type']) {
+    const radio = [...form.querySelectorAll<HTMLInputElement>(`[name=${key}]`)].find((r) => r.value === params.get(key));
+    if (radio) radio.checked = true;
+  }
+  const apply = () => {
+    const data = new FormData(form);
+    const url = new URL(location.href);
+    let shown = 0;
+    for (const key of ['length', 'type']) {
+      const v = String(data.get(key));
+      v ? url.searchParams.set(key, v) : url.searchParams.delete(key);
+    }
+    for (const card of cards) {
+      const match = ['length', 'type'].every((k) => !data.get(k) || data.get(k) === card.dataset[k]);
+      card.hidden = !match;
+      if (match) shown++;
+    }
+    empty.hidden = shown > 0;
+    form.querySelector('[data-count]')!.textContent =
+      shown === 1 ? form.dataset.one! : form.dataset.many!.replace('{n}', String(shown));
+    history.replaceState(null, '', url);
+  };
+  form.hidden = false;
+  form.addEventListener('change', apply);
+  document.querySelector('[data-reset]')!.addEventListener('click', () => { form.reset(); form.querySelectorAll<HTMLInputElement>('[value=""]').forEach((r) => (r.checked = true)); apply(); });
+  apply();
+</script>

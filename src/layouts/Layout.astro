@@ -1,0 +1,130 @@
+---
+import '@fontsource-variable/bricolage-grotesque';
+import '@fontsource-variable/figtree';
+import '../styles/global.css';
+import Icon from '../components/Icon.astro';
+import WhatsAppButton from '../components/WhatsAppButton.astro';
+import { brand, colours, currencies, hosting } from '../config/site';
+import { ui, type Lang } from '../i18n/ui';
+import { asset, link, whatsapp } from '../lib/helpers';
+
+interface Props {
+  lang: Lang;
+  title: string;
+  description: string;
+  /** Path of this page without the language, e.g. 'tours/' */
+  path: string;
+  image?: string;
+  schema?: object;
+  message?: string;
+  noindex?: boolean;
+}
+const { lang, title, description, path, image, schema, message, noindex = false } = Astro.props;
+const t = ui[lang];
+const other: Lang = lang === 'en' ? 'de' : 'en';
+const full = (p: string) => new URL(p, hosting.site).href;
+const waMessage = message ?? t.wa.general;
+const nav = [
+  ['tours/', t.nav.tours],
+  ['plan/', t.nav.plan],
+  ['about/', t.nav.about],
+  ['contact/', t.nav.contact],
+];
+const agency = {
+  '@context': 'https://schema.org',
+  '@type': 'TravelAgency',
+  '@id': `${full(link('en'))}#agency`,
+  name: brand.name,
+  url: full(link('en')),
+  email: brand.email,
+  ...(brand.whatsapp && { telephone: `+${brand.whatsapp}` }),
+  address: { '@type': 'PostalAddress', addressLocality: brand.city, addressCountry: 'LK' },
+  areaServed: { '@type': 'Country', name: 'Sri Lanka' },
+};
+const vars = Object.entries(colours).map(([k, v]) => `--${k}:${v}`).join(';');
+---
+<!doctype html>
+<html lang={lang} style={vars}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{`${title} | ${brand.name}`}</title>
+    <meta name="description" content={description} />
+    {noindex ? <meta name="robots" content="noindex" /> : (
+      <>
+        <link rel="canonical" href={full(link(lang, path))} />
+        <link rel="alternate" hreflang="en" href={full(link('en', path))} />
+        <link rel="alternate" hreflang="de" href={full(link('de', path))} />
+        <link rel="alternate" hreflang="x-default" href={full(link('en', path))} />
+      </>
+    )}
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={brand.name} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={full(link(lang, path))} />
+    <meta property="og:locale" content={lang === 'de' ? 'de_DE' : 'en_GB'} />
+    {image && <meta property="og:image" content={full(image)} />}
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content={colours.primary} />
+    <link rel="icon" href={asset('favicon.svg')} type="image/svg+xml" />
+    <link rel="sitemap" href={asset('sitemap-index.xml')} />
+    <script is:inline>
+      // Runs before the page is drawn, so dark mode never flashes white.
+      try {
+        const saved = localStorage.getItem('theme');
+        const dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+      } catch {}
+    </script>
+    <script type="application/ld+json" is:inline set:html={JSON.stringify(agency)} />
+    {schema && <script type="application/ld+json" is:inline set:html={JSON.stringify(schema)} />}
+  </head>
+  <body data-rates={JSON.stringify(currencies)}>
+    <a class="skip" href="#main">{t.skip}</a>
+    <header class="header">
+      <div class="wrap header-row">
+        <a class="logo" href={link(lang)}>
+          <svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 25 12 9l5 8 3-4 9 12z" fill="currentColor" /><circle cx="24" cy="7" r="3" fill="var(--sun)" /></svg>
+          {brand.name}
+        </a>
+        <button class="theme-switch" type="button" role="switch" aria-checked="false" aria-label={t.controls.theme} data-theme-toggle><Icon name="sun" size={18} /><Icon name="moon" size={18} /></button>
+        <button class="icon-btn menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label={t.nav.menu} data-menu><Icon name="menu" size={24} /></button>
+        <div class="menu" id="menu">
+          <nav aria-label={t.nav.menu}>
+            {nav.map(([p, label]) => <a href={link(lang, p)} aria-current={path.startsWith(p) ? 'page' : undefined}>{label}</a>)}
+          </nav>
+          <div class="controls">
+            <select aria-label={t.controls.currency} data-currency>
+              {Object.keys(currencies).map((c) => <option>{c}</option>)}
+            </select>
+            <a href={link(other, noindex ? '' : path)} hreflang={other} lang={other}>{t.controls.language}</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main"><slot /></main>
+
+    <footer class="footer">
+      <div class="wrap footer-grid">
+        <div>
+          <p class="footer-line">{t.footer.line}</p>
+          <WhatsAppButton message={waMessage} label={t.wa.chat} />
+        </div>
+        <nav aria-label={brand.name}>
+          {nav.map(([p, label]) => <a href={link(lang, p)}>{label}</a>)}
+          <a href={link(lang, 'credits/')}>{t.footer.credits}</a>
+        </nav>
+        <address>
+          {brand.name}<br />{brand.city}, Sri Lanka<br />
+          <a href={`mailto:${brand.email}`}>{brand.email}</a><br />{brand.whatsappDisplay}
+        </address>
+      </div>
+      {brand.demo && <p class="wrap demo-note">{t.footer.demo}</p>}
+    </footer>
+
+    <a class="float-wa" href={whatsapp(waMessage)} target="_blank" rel="noopener" aria-label={t.wa.chat} data-whatsapp><Icon name="whatsapp" size={28} /></a>
+    <script>import '../scripts/site.ts';</script>
+  </body>
+</html>

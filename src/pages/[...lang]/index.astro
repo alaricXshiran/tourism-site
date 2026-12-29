@@ -1,0 +1,105 @@
+---
+import { getCollection } from 'astro:content';
+import { getImage, Picture } from 'astro:assets';
+import Layout from '../../layouts/Layout.astro';
+import TourCard from '../../components/TourCard.astro';
+import RouteMap from '../../components/RouteMap.astro';
+import WhatsAppButton from '../../components/WhatsAppButton.astro';
+import Icon from '../../components/Icon.astro';
+import Price from '../../components/Price.astro';
+import hero from '../../assets/photos/hero.jpg';
+import guide from '../../assets/photos/train.jpg';
+import { brand } from '../../config/site';
+import { ui } from '../../i18n/ui';
+import { languagePaths, link } from '../../lib/helpers';
+
+export const getStaticPaths = languagePaths;
+const { lang } = Astro.props;
+const t = ui[lang];
+const tours = (await getCollection('tours')).sort((a, b) => a.data.order - b.data.order);
+const og = await getImage({ src: hero, width: 1200, height: 630, fit: 'cover', format: 'jpg' });
+---
+<Layout lang={lang} title={t.home.seoTitle} description={t.home.seoDescription} path="" image={og.src}>
+  <section class="hero">
+    <Picture src={hero} alt="" formats={['avif', 'webp']} widths={[480, 800, 1200, 1600, 2000]} sizes="100vw" loading="eager" fetchpriority="high" quality={60} />
+    <div class="wrap hero-text">
+      <h1>{t.home.h1}</h1>
+      <p>{t.home.intro}</p>
+      <div class="actions">
+        <WhatsAppButton message={t.wa.general} label={t.wa.chat} />
+        <a class="btn btn-light" href={link(lang, 'tours/')}>{t.home.seeTours}</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <div class="section-head">
+      <h2>{t.home.toursTitle}</h2>
+      <p>{t.home.toursIntro} <a href={link(lang, 'tours/')}>{t.home.allTours}</a></p>
+    </div>
+    <div class="featured">
+      {tours.map((tour, i) => <TourCard tour={tour} lang={lang} wide={i === 0} />)}
+    </div>
+  </section>
+
+  <section class="band" data-map>
+    <div class="wrap map-grid">
+      <div>
+        <h2>{t.home.mapTitle}</h2>
+        <p>{t.home.mapIntro}</p>
+        <ul class="route-list">
+          {tours.map((tour, i) => (
+            <li>
+              <button type="button" aria-pressed={i === 0 ? 'true' : 'false'} data-route-button={tour.id}>
+                <strong>{tour.data[lang].title}</strong>
+                <span>{tour.data.stops.map((s) => s.name).join(', ')}</span>
+              </button>
+              <a href={link(lang, `tours/${tour.id}/`)}><span class="sr">{tour.data[lang].title}</span><Price usd={tour.data.priceFrom} /> <Icon name="arrow" size={18} /></a>
+            </li>
+          ))}
+        </ul>
+      </div>
+      <RouteMap tours={tours} label={t.home.mapTitle} />
+    </div>
+  </section>
+
+  <section class="wrap section why">
+    <Picture src={guide} alt="" formats={['avif', 'webp']} widths={[400, 640, 900]} sizes="(min-width: 900px) 480px, 100vw" loading="lazy" />
+    <div>
+      <h2>{t.home.whyTitle}</h2>
+      <dl>{t.home.why.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="plan-panel">
+      <div>
+        <h2>{t.home.planTitle}</h2>
+        <p>{t.home.planText}</p>
+      </div>
+      <a class="btn btn-main" href={link(lang, 'plan/')}>{t.home.planCta}</a>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <h2>{t.home.reviewsTitle}</h2>
+    <div class="reviews">
+      {t.home.reviews.map(([quote, who]) => (
+        <figure>
+          <blockquote>{quote}</blockquote>
+          <figcaption>{who}{brand.demo && <small>{t.home.sample}</small>}</figcaption>
+        </figure>
+      ))}
+    </div>
+  </section>
+</Layout>
+
+<script>
+  // Choosing a tour in the list highlights its route on the map.
+  const buttons = document.querySelectorAll<HTMLButtonElement>('[data-route-button]');
+  buttons.forEach((b) => b.addEventListener('click', () => {
+    buttons.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    document.querySelectorAll<SVGGElement>('[data-route]').forEach((r) =>
+      r.classList.toggle('active', r.dataset.route === b.dataset.routeButton));
+  }));
+</script>

@@ -1,0 +1,6 @@
+---
+// Prices are written in USD. The currency menu rewrites every [data-usd] on the page.
+interface Props { usd: number }
+const { usd } = Astro.props;
+---
+<span class="price" data-usd={usd}>${usd}</span>

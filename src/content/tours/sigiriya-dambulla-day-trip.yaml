@@ -1,0 +1,56 @@
+order: 2
+days: 1
+priceFrom: 65
+type: culture
+photos:
+  - ../../assets/photos/sigiriya.jpg
+  - ../../assets/photos/dambulla.jpg
+  - ../../assets/photos/paintings.jpg
+stops:
+  - { name: Kandy, at: [80.635, 7.2936] }
+  - { name: Dambulla, at: [80.6492, 7.8567] }
+  - { name: Sigiriya, at: [80.7603, 7.957] }
+en:
+  title: Sigiriya and Dambulla Day Trip
+  seoTitle: Sigiriya and Dambulla Day Trip from Kandy
+  seoDescription: "Private day trip from Kandy to Sigiriya rock fortress and the Dambulla cave temple, with an early start, a driver-guide and hotel pickup."
+  summary: Climb the rock fortress early, then see the painted caves of Dambulla.
+  overview: Two of Sri Lanka's best-known historic places in one well-paced day. We leave Kandy early so you climb Sigiriya in the cool of the morning, and save the shaded caves of Dambulla for the afternoon.
+  from: Kandy
+  highlights:
+    - The climb to the royal palace ruins on top of Sigiriya
+    - The fresco gallery and the Lion Gate
+    - Five painted caves full of Buddha statues at Dambulla
+    - A rice and curry lunch in between
+  itinerary:
+    - title: Early start, two landmarks, home for dinner
+      details: Pickup at about 5:30, with a breakfast stop on the way. We reach Sigiriya in the morning and allow two to three hours for the gardens and the climb. After lunch we visit the cave temple at Dambulla, then drive back and reach Kandy in the early evening.
+  included: [Private air-conditioned vehicle, English-speaking driver-guide, Hotel pickup and drop-off, Bottled water]
+  excluded: [Entrance tickets for Sigiriya and Dambulla, Meals]
+  faqs:
+    - { q: How hard is the climb?, a: "There are about 1,200 steps, some of them narrow metal stairs. Take your time, there are places to rest. It is not a good choice if heights worry you." }
+    - { q: What should I wear?, a: "Light clothes and proper shoes. For the temple, cover your shoulders and knees, and take off shoes and hats at the entrance." }
+    - { q: Can we add a safari?, a: "Often, yes. Minneriya and Kaudulla parks are close, and the best months for elephants there are usually July to October." }
+  photoAlts: [Sigiriya rock fortress rising above the forest, Two seated Buddha statues in a cave temple, Painted Buddha figures on a temple wall]
+de:
+  title: Tagesausflug nach Sigiriya und Dambulla
+  seoTitle: Tagesausflug Sigiriya und Dambulla ab Kandy
+  seoDescription: "Privater Tagesausflug ab Kandy zur Felsenfestung Sigiriya und zum Höhlentempel von Dambulla, mit frühem Start, Fahrer-Guide und Hotelabholung."
+  summary: Früh auf die Felsenfestung, danach zu den bemalten Höhlen von Dambulla.
+  overview: Zwei der bekanntesten historischen Orte Sri Lankas an einem gut eingeteilten Tag. Wir starten früh in Kandy, damit Sie Sigiriya in der Morgenkühle besteigen. Die schattigen Höhlen von Dambulla folgen am Nachmittag.
+  from: Kandy
+  highlights:
+    - Der Aufstieg zu den Ruinen des Königspalasts auf dem Sigiriya
+    - Die Freskengalerie und das Löwentor
+    - Fünf bemalte Höhlen voller Buddha-Statuen in Dambulla
+    - Dazwischen ein Mittagessen mit Reis und Curry
+  itinerary:
+    - title: Früher Start, zwei Höhepunkte, abends zurück
+      details: Abholung gegen 5:30 Uhr mit Frühstückspause unterwegs. Am Vormittag erreichen wir Sigiriya und nehmen uns zwei bis drei Stunden für die Gärten und den Aufstieg. Nach dem Mittagessen besuchen wir den Höhlentempel von Dambulla. Am frühen Abend sind Sie wieder in Kandy.
+  included: [Privates klimatisiertes Fahrzeug, Englischsprachiger Fahrer-Guide, Abholung und Rückfahrt zum Hotel, Trinkwasser]
+  excluded: [Eintritt für Sigiriya und Dambulla, Mahlzeiten]
+  faqs:
+    - { q: Wie anstrengend ist der Aufstieg?, a: "Es sind rund 1.200 Stufen, teils schmale Metalltreppen. Lassen Sie sich Zeit, unterwegs gibt es Rastplätze. Bei Höhenangst raten wir eher ab." }
+    - { q: Was soll ich anziehen?, a: "Leichte Kleidung und feste Schuhe. Im Tempel müssen Schultern und Knie bedeckt sein, Schuhe und Hüte bleiben am Eingang." }
+    - { q: Lässt sich eine Safari anhängen?, a: "Oft ja. Die Parks Minneriya und Kaudulla liegen in der Nähe. Die beste Zeit für Elefanten ist dort meist Juli bis Oktober." }
+  photoAlts: [Felsenfestung Sigiriya über dem Wald, Zwei sitzende Buddha-Statuen in einem Höhlentempel, Gemalte Buddha-Figuren an einer Tempelwand]

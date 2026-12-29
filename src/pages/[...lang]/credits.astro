@@ -1,0 +1,19 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import credits from '../../assets/photos/credits.json';
+import { ui } from '../../i18n/ui';
+import { languagePaths } from '../../lib/helpers';
+
+export const getStaticPaths = languagePaths;
+const { lang } = Astro.props;
+const t = ui[lang];
+---
+<Layout lang={lang} title={t.credits.seoTitle} description={t.credits.seoDescription} path="credits/">
+  <div class="wrap page prose">
+    <h1>{t.credits.h1}</h1>
+    <p>{t.credits.intro}</p>
+    <ul class="credits">
+      {credits.map((c) => <li><a href={c.source}>{c.title}</a>, {c.author}, {c.licenceUrl ? <a href={c.licenceUrl}>{c.licence}</a> : c.licence}</li>)}
+    </ul>
+  </div>
+</Layout>
