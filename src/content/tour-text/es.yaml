@@ -1,26 +1,26 @@
 ella-3-day-tour:
   title: Ella y las montañas en 3 días
-  seoTitle: Tour de 3 días a Ella desde Kandy
-  seoDescription: "Tour privado de 3 días a Ella desde Kandy: plantaciones de té, Nine Arch Bridge y Little Adam's Peak, con conductor-guía y recogida en el hotel."
+  seoTitle: Tour de 3 días a Ella desde el aeropuerto de Colombo
+  seoDescription: "Tour privado de 3 días a Ella desde el aeropuerto de Colombo: región del té, puente Nine Arch y Little Adam's Peak, con conductor-guía."
   summary: Tierra de té, el Nine Arch Bridge y el amanecer en Little Adam's Peak.
-  overview: Sube desde Kandy al fresco país del té y pasa dos noches en Ella, un pueblo de montaña rodeado de buenos paseos. Verás los paisajes famosos temprano, antes de que lleguen los visitantes, y tendrás tardes tranquilas para lo demás.
-  from: Kandy
+  overview: Del aeropuerto va directo al fresco de la región del té. Pasa una noche en Nuwara Eliya y otra en Ella, un pueblo de montaña rodeado de buenos paseos, y ve las vistas famosas temprano, antes de que lleguen los visitantes del día.
+  from: Aeropuerto de Katunayake (CMB)
   highlights:
     - Nine Arch Bridge, a la hora de un tren si están circulando
     - Amanecer en Little Adam's Peak
     - Una fábrica de té en funcionamiento y una taza recién hecha
     - Cascada de Ravana en el camino de vuelta
   itinerary:
-    - title: De Kandy a Ella por el país del té
-      details: Recogida después del desayuno. Visitamos una fábrica de té, almorzamos en Nuwara Eliya y seguimos hacia Ella. Si el tren de montaña circula y hay asientos, puedes hacer en él el último tramo mientras tu guía lleva las maletas por carretera.
-    - title: Little Adam's Peak y Nine Arch Bridge
-      details: Un paseo fácil al amanecer, unos 45 minutos por trayecto, y después el desayuno. Más tarde bajamos al puente y esperamos el tren con un coco en la mano. La tarde es tuya.
-    - title: Cascada de Ravana y regreso
-      details: Paramos en la cascada y volvemos a Kandy. Si prefieres seguir hacia la costa sur, dínoslo y te dejamos allí.
+    - title: Del aeropuerto a Nuwara Eliya
+      details: Le esperamos en el aeropuerto de Katunayake y subimos a las montañas, unas 4,5 horas más una parada para comer. Por la tarde visitamos una fábrica de té. Noche en Nuwara Eliya.
+    - title: A Ella y al puente Nine Arch
+      details: Si hay plazas, tome el tren de montaña de Nanu Oya a Ella mientras su guía lleva el equipaje por carretera. Por la tarde bajamos al puente y esperamos un tren con un coco en la mano. Noche en Ella.
+    - title: Little Adam's Peak y regreso
+      details: Un paseo fácil al amanecer, unos 45 minutos por trayecto, y después el desayuno. Paramos en las cataratas de Ravana y volvemos al aeropuerto en unas 6 horas. También puede seguir hacia Yala o la costa sur.
   included:
     - Vehículo privado con aire acondicionado
     - Conductor-guía de habla inglesa
-    - Recogida y regreso al hotel
+    - Traslados desde y hasta el aeropuerto
     - Visita a una fábrica de té
     - Agua embotellada
   excluded:
@@ -32,31 +32,32 @@ ella-3-day-tour:
       a: Little Adam's Peak es un sendero suave con escalones cerca de la cima. Casi todos los niños y abuelos lo consiguen.
     - q: ¿Hace frío en Ella?
       a: Las noches son frescas, y más aún en Nuwara Eliya. Trae una chaqueta ligera y calzado con buen agarre.
-    - q: ¿Podemos salir desde Colombo o Negombo?
-      a: Sí. Añade unas horas de carretera el primer día y te daremos el precio según tus fechas.
+    - &a1
+      q: ¿Pueden recogernos en un hotel?
+      a: Sí. Colombo y Negombo están cerca del aeropuerto, y también podemos empezar en Kandy o en cualquier otro punto de su ruta.
   photoAlts:
     - Tren azul cruzando el Nine Arch Bridge cerca de Ella
     - Colinas verdes alrededor de Ella
     - Plantación de té en las montañas de Sri Lanka
 sigiriya-dambulla-day-trip:
   title: Excursión a Sigiriya y Dambulla
-  seoTitle: Excursión a Sigiriya y Dambulla desde Kandy
-  seoDescription: Excursión privada de un día desde Kandy a la fortaleza de Sigiriya y el templo de las cuevas de Dambulla, con salida temprana y conductor-guía.
-  summary: Sube temprano a la fortaleza de roca y visita después las cuevas pintadas de Dambulla.
-  overview: Dos de los lugares históricos más conocidos de Sri Lanka en un día bien organizado. Salimos temprano de Kandy para que subas a Sigiriya con el fresco de la mañana, y dejamos las cuevas de Dambulla, a la sombra, para la tarde.
-  from: Kandy
+  seoTitle: Sigiriya y Dambulla en un día desde el aeropuerto de Colombo
+  seoDescription: Excursión privada desde el aeropuerto de Colombo a la roca de Sigiriya y al templo rupestre de Dambulla, con salida temprana y conductor-guía.
+  summary: Suba a la fortaleza por la mañana y vea después las cuevas pintadas de Dambulla.
+  overview: Dos de los lugares históricos más conocidos de Sri Lanka en un día completo. Empieza temprano, porque son unas 4 horas de coche por trayecto. Si prefiere subir con el fresco de primera hora, añada una noche cerca de Sigiriya.
+  from: Aeropuerto de Katunayake (CMB)
   highlights:
     - La subida a las ruinas del palacio real en lo alto de Sigiriya
     - La galería de los frescos y la Puerta del León
     - Cinco cuevas pintadas llenas de estatuas de Buda en Dambulla
     - Un almuerzo de arroz con curry entre ambas visitas
   itinerary:
-    - title: Salida temprana, dos lugares y de vuelta para cenar
-      details: Recogida sobre las 5:30, con parada para desayunar. Llegamos a Sigiriya por la mañana y dedicamos de dos a tres horas a los jardines y la subida. Tras el almuerzo visitamos el templo de Dambulla y volvemos a Kandy a primera hora de la noche.
+    - title: Salida temprana, dos grandes lugares y regreso por la tarde
+      details: Recogida en Katunayake hacia las 5:00, con parada para desayunar. Llegamos a Sigiriya hacia las 9:00 y dedicamos de dos a tres horas a los jardines y la subida. Después de comer visitamos el templo rupestre de Dambulla y volvemos al aeropuerto hacia las 19:00.
   included:
     - Vehículo privado con aire acondicionado
     - Conductor-guía de habla inglesa
-    - Recogida y regreso al hotel
+    - Traslados desde y hasta el aeropuerto
     - Agua embotellada
   excluded:
     - Entradas a Sigiriya y Dambulla
@@ -74,23 +75,23 @@ sigiriya-dambulla-day-trip:
     - Figuras de Buda pintadas en la pared de un templo
 yala-safari:
   title: Safari de leopardos en Yala, 2 días
-  seoTitle: Safari en Yala, 2 días desde Ella
-  seoDescription: Safari privado de 2 días en Yala desde Ella, con dos salidas, jeep con rastreador y recogida en el hotel. Busca leopardos, elefantes y cocodrilos.
+  seoTitle: Safari en Yala, 2 días desde el aeropuerto de Colombo
+  seoDescription: "Safari privado de 2 días en Yala desde el aeropuerto de Colombo: dos salidas, jeep y rastreador incluidos. Leopardos, elefantes y cocodrilos."
   summary: Dos salidas en tierra de leopardos, una al atardecer y otra al amanecer.
   overview: Yala es uno de los mejores lugares del mundo para buscar leopardos, y dos salidas dan muchas más posibilidades que una. Dormimos cerca del parque para estar en la puerta cuando abre.
-  from: Ella
+  from: Aeropuerto de Katunayake (CMB)
   highlights:
     - Una salida por la tarde y otra al amanecer
     - Elefantes, cocodrilos, osos perezosos y más de 200 especies de aves
     - Un jeep privado que nunca compartes con otro grupo
     - Una noche cerca de la entrada del parque
   itinerary:
-    - title: Hacia el sur seco y primer safari
-      details: Recogida en Ella por la mañana y dos o tres horas de carretera hasta Tissamaharama. Almuerzo, descanso y salida por el parque hasta la hora de cierre.
+    - title: Del aeropuerto al sur seco, primer safari
+      details: Salimos de Katunayake hacia las 7:00 y vamos al sur por la autopista, unas 5 horas hasta Tissamaharama. Almuerzo, descanso y safari por la tarde hasta el cierre del parque.
     - title: Safari al amanecer
-      details: Salimos antes del amanecer con el desayuno preparado y estamos en la puerta cuando abre. Después puedes volver a Ella o seguir hacia las playas del sur.
+      details: Salimos antes del amanecer con el desayuno preparado y estamos en la entrada cuando abre. Después volvemos al aeropuerto, o usted sigue hacia Ella o las playas de la costa sur.
   included:
-    - Transporte privado desde Ella
+    - Transporte privado desde y hasta el aeropuerto
     - Jeep privado con rastreador para las dos salidas
     - Desayuno para llevar el segundo día
     - Agua embotellada
@@ -109,3 +110,122 @@ yala-safari:
     - Leopardo cruzando un camino de arena
     - Dos elefantes en aguas poco profundas
     - Vehículo de safari bajo un árbol grande
+kandy-day-trip:
+  title: Kandy en un día
+  seoTitle: Tour de un día en Kandy con el Templo del Diente
+  seoDescription: "Excursión privada a Kandy desde el aeropuerto de Colombo: Templo del Diente, lago y jardines de Peradeniya, con conductor-guía local."
+  summary: El Templo del Diente, el lago y los grandes jardines, sin prisas.
+  overview: Kandy fue la última capital real de Sri Lanka y aún se siente como el corazón de la isla. Vivimos aquí, así que en este tour le enseñamos nuestra propia ciudad, desde el templo hasta el sitio donde compramos el almuerzo.
+  from: Aeropuerto de Katunayake (CMB)
+  highlights:
+    - El Templo del Diente
+    - Jardín Botánico Real de Peradeniya
+    - La vista sobre el lago y la ciudad
+    - El mercado central, con fruta para probar
+  itinerary:
+    - title: Del aeropuerto a Kandy y regreso
+      details: Recogida en Katunayake hacia las 7:00 y unas 3 horas hasta Kandy. Visitamos los jardines, el mercado y el templo, paramos a comer y subimos al mirador sobre el lago. Salimos hacia las 16:30 y llegamos al aeropuerto hacia las 19:30. Si duerme en Kandy, podrá ver la ceremonia de la noche.
+  included:
+    - Vehículo privado con aire acondicionado
+    - Conductor-guía de habla inglesa
+    - Traslados desde y hasta el aeropuerto
+    - Agua embotellada
+  excluded:
+    - Entradas al templo y a los jardines
+    - Comidas
+  faqs:
+    - q: ¿Qué me pongo para el templo?
+      a: Cubra hombros y rodillas. Lo tradicional es el blanco o los colores claros. Los zapatos y sombreros se quedan en la entrada.
+    - q: ¿Veremos la reliquia del diente?
+      a: No, se guarda en un cofre de oro. Durante la ceremonia se puede pasar ante la puerta abierta de su cámara.
+  photoAlts:
+    - Templo del Diente en Kandy bajo un cielo nublado
+    - Lago de Kandy con casas en la ladera verde
+    - La torre octogonal del templo junto al foso
+south-coast-3-day:
+  title: Galle y la costa sur, 3 días
+  seoTitle: Tour de 3 días a Galle y Mirissa
+  seoDescription: Tour privado de 3 días desde el aeropuerto de Colombo al fuerte de Galle y Mirissa, con playa y ballenas en temporada. Con conductor-guía.
+  summary: El fuerte de Galle, playas con palmeras y ballenas en temporada.
+  overview: Un comienzo o un final tranquilo para su viaje. Recorrerá las murallas de Galle con la luz de la tarde, pasará un día entero junto al mar en Mirissa y saldrá a buscar ballenas si es temporada.
+  from: Aeropuerto de Katunayake (CMB)
+  highlights:
+    - Atardecer en las murallas de Galle
+    - Un día libre en las playas de Mirissa
+    - Avistamiento de ballenas de noviembre a abril
+    - Coconut Tree Hill a primera hora
+  itinerary:
+    - title: Del aeropuerto a Galle
+      details: Le esperamos en el aeropuerto de Katunayake y tomamos la autopista, unas 3 horas hasta Galle. Exploramos las calles del fuerte, paramos a comer y recorremos las murallas al atardecer. Noche en Galle o cerca.
+    - title: Ballenas o un día tranquilo en Mirissa
+      details: De noviembre a abril puede salir temprano en barco a buscar ballenas. En los demás meses, duerma hasta tarde y disfrute de una playa resguardada. Noche en Mirissa.
+    - title: Palmeras, un último baño y regreso
+      details: Coconut Tree Hill antes del desayuno, tiempo para un baño y unas 3,5 horas de regreso al aeropuerto. También podemos seguir hacia Yala o Ella.
+  included:
+    - Vehículo privado con aire acondicionado
+    - Conductor-guía de habla inglesa
+    - Traslados desde y hasta el aeropuerto
+    - Paseo por el fuerte de Galle
+    - Agua embotellada
+  excluded:
+    - Habitaciones de hotel (podemos reservarlas por ti)
+    - Billetes del barco para ver ballenas
+    - Almuerzo y cena
+  faqs:
+    - q: ¿Veremos ballenas?
+      a: A menudo, pero nunca es seguro. Los mejores meses son de diciembre a abril. Elegimos barcos que mantienen la distancia con los animales.
+    - q: ¿Se puede nadar todo el año?
+      a: "El mar está más tranquilo de diciembre a marzo. De mayo a septiembre las olas y corrientes pueden ser fuertes: pregúntenos qué playa es segura."
+    - *a1
+  photoAlts:
+    - Palmeras sobre el mar azul en Mirissa
+    - Faro blanco tras las palmeras en el fuerte de Galle
+    - Pescadores sobre zancos en una playa de la costa sur
+sri-lanka-8-day-tour:
+  title: Sri Lanka en 8 días
+  seoTitle: Circuito de 8 días por Sri Lanka
+  seoDescription: Circuito privado de 8 días con Sigiriya, Polonnaruwa, Kandy, Ella, Yala y Galle. Un conductor-guía, un vehículo y ningún día con prisas.
+  summary: Ciudades antiguas, colinas de té, un safari de leopardos y la costa en una sola ruta.
+  overview: Es el viaje que sugerimos a quien quiere un poco de todo. Una ruta circular desde el aeropuerto, con tres noches cerca de Sigiriya y dos en Ella, para no hacer la maleta cada mañana. Cada día se puede cambiar.
+  from: Aeropuerto de Katunayake (CMB)
+  highlights:
+    - Sigiriya, Polonnaruwa y Kandy, tres lugares Patrimonio Mundial de la UNESCO
+    - La región del té y el puente Nine Arch
+    - Un safari por la tarde en Yala
+    - El fuerte de Galle el último día
+  itinerary:
+    - title: Del aeropuerto a Sigiriya
+      details: Le esperamos en la sala de llegadas de Katunayake y vamos unas 4 horas hasta Sigiriya. Descanse en la piscina o pasee por el pueblo.
+    - title: Sigiriya y Dambulla
+      details: Subida temprana a la roca, un almuerzo largo y visita a las cuevas pintadas.
+    - title: Polonnaruwa
+      details: Explore las ruinas en bicicleta o en coche. En los meses secos podemos añadir un safari de elefantes por la tarde.
+    - title: Kandy
+      details: Viaje hacia el sur con parada en un jardín de especias. Por la noche, ceremonia en el Templo del Diente.
+    - title: Por la región del té hasta Ella
+      details: Visita a una fábrica de té y almuerzo en Nuwara Eliya. Si hay plazas, tome el tren de montaña de Nanu Oya a Ella.
+    - title: Ella
+      details: Amanecer en Little Adam's Peak, el puente Nine Arch y tarde libre.
+    - title: Safari en Yala
+      details: Bajada al sur seco y tarde en el parque en busca de leopardos y elefantes.
+    - title: Galle y regreso
+      details: Seguimos la costa hasta el fuerte de Galle y tomamos la autopista al aeropuerto. Si vuela más tarde, quédese una noche junto al mar.
+  included:
+    - Vehículo privado con aire acondicionado
+    - Conductor-guía de habla inglesa
+    - Traslados desde y hasta el aeropuerto
+    - Jeep de safari privado en Yala
+    - Agua embotellada
+  excluded:
+    - Habitaciones de hotel (podemos reservarlas por ti)
+    - Billetes de tren y entradas
+    - Almuerzo y cena
+  faqs:
+    - q: ¿Se puede alargar o acortar?
+      a: Sí. Diez días añaden tiempo de playa, y seis bastan si deja fuera Polonnaruwa y Yala.
+    - q: ¿Qué hoteles utilizan?
+      a: Usted elige el nivel, desde pensiones familiares hasta hoteles boutique. Enviamos opciones junto con el plan.
+  photoAlts:
+    - Templo circular de piedra en la antigua ciudad de Polonnaruwa
+    - Buda de pie tallado en la roca en Gal Vihara
+    - Pasajera en la puerta del tren de montaña

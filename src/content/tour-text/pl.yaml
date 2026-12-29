@@ -1,26 +1,26 @@
 ella-3-day-tour:
   title: Ella i góry w 3 dni
-  seoTitle: 3-dniowa wycieczka do Elli z Kandy
-  seoDescription: "Prywatna 3-dniowa wycieczka do Elli z Kandy: plantacje herbaty, Nine Arch Bridge i Little Adam's Peak, z kierowcą-przewodnikiem i odbiorem z hotelu."
+  seoTitle: Ella w 3 dni z lotniska w Kolombo
+  seoDescription: "Prywatna 3-dniowa wycieczka do Elli z lotniska w Kolombo: kraina herbaty, most Nine Arch i Little Adam's Peak, z kierowcą-przewodnikiem."
   summary: Kraina herbaty, Nine Arch Bridge i wschód słońca na Little Adam's Peak.
-  overview: Z Kandy wjeżdżamy w chłodną krainę herbaty i spędzamy dwie noce w Elli, małym górskim miasteczku otoczonym pięknymi szlakami. Słynne widoki zobaczysz wcześnie, zanim przyjadą inni, a popołudnia będą spokojne.
-  from: Kandy
+  overview: Z lotniska jedziesz prosto w chłodną krainę herbaty. Jedna noc w Nuwara Eliya i jedna w Elli, małym górskim miasteczku wśród dobrych szlaków, a słynne widoki oglądasz wcześnie, zanim przyjadą jednodniowi goście.
+  from: Lotnisko Katunayake (CMB)
   highlights:
     - Nine Arch Bridge o porze przejazdu pociągu, jeśli kursuje
     - Wschód słońca na Little Adam's Peak
     - Działająca fabryka herbaty i filiżanka świeżego naparu
     - Wodospad Ravana w drodze powrotnej
   itinerary:
-    - title: Z Kandy do Elli przez krainę herbaty
-      details: Odbiór po śniadaniu. Zwiedzamy fabrykę herbaty, jemy obiad w Nuwara Eliya i jedziemy dalej do Elli. Jeśli górski pociąg kursuje i są miejsca, możesz przejechać nim ostatni odcinek, a przewodnik przewiezie bagaże samochodem.
-    - title: Little Adam's Peak i Nine Arch Bridge
-      details: Łatwy spacer o wschodzie słońca, około 45 minut w jedną stronę, potem śniadanie. Później schodzimy do mostu i z kokosem w ręku czekamy na pociąg. Popołudnie jest dla Ciebie.
-    - title: Wodospad Ravana i powrót
-      details: Postój przy wodospadzie i powrót do Kandy. Jeśli wolisz jechać dalej na południowe wybrzeże, daj znać, a zawieziemy Cię tam.
+    - title: Z lotniska do Nuwara Eliya
+      details: Spotykamy się na lotnisku Katunayake i jedziemy w góry, około 4,5 godziny plus przerwa na obiad. Po południu odwiedzamy fabrykę herbaty. Nocleg w Nuwara Eliya.
+    - title: Do Elli i na most Nine Arch
+      details: Jeśli są miejsca, pojedź pociągiem górskim z Nanu Oya do Elli, a przewodnik przywiezie bagaże samochodem. Po południu schodzimy do mostu i z kokosem w ręku czekamy na pociąg. Nocleg w Elli.
+    - title: Little Adam's Peak i powrót
+      details: Łatwy spacer o wschodzie słońca, około 45 minut w jedną stronę, potem śniadanie. Zatrzymujemy się przy wodospadzie Ravana i w około 6 godzin wracamy na lotnisko. Możesz też jechać dalej do Yali lub na południowe wybrzeże.
   included:
     - Prywatny klimatyzowany samochód
     - Kierowca-przewodnik mówiący po angielsku
-    - Odbiór z hotelu i powrót
+    - Transfer z lotniska i na lotnisko
     - Zwiedzanie fabryki herbaty
     - Woda butelkowana
   excluded:
@@ -32,31 +32,32 @@ ella-3-day-tour:
       a: Little Adam's Peak to łagodna ścieżka ze schodami przy szczycie. Większość dzieci i dziadków daje radę.
     - q: Czy w Elli jest zimno?
       a: Wieczory są chłodne, a w Nuwara Eliya jeszcze chłodniejsze. Weź lekką kurtkę i buty z dobrą podeszwą.
-    - q: Czy możemy zacząć w Kolombo lub Negombo?
-      a: Tak. Pierwszego dnia dojdzie kilka godzin jazdy, a cenę podamy dla Twojego terminu.
+    - &a1
+      q: Czy możecie odebrać nas z hotelu?
+      a: Tak. Kolombo i Negombo leżą blisko lotniska, a zacząć możemy też w Kandy lub w dowolnym innym miejscu na trasie.
   photoAlts:
     - Niebieski pociąg na Nine Arch Bridge koło Elli
     - Zielone wzgórza wokół Elli
     - Plantacja herbaty w górach Sri Lanki
 sigiriya-dambulla-day-trip:
   title: Sigiriya i Dambulla w jeden dzień
-  seoTitle: "Sigiriya i Dambulla: jednodniowa wycieczka z Kandy"
-  seoDescription: Prywatna jednodniowa wycieczka z Kandy do skalnej twierdzy Sigiriya i świątyni jaskiniowej w Dambulli, z wczesnym startem i odbiorem z hotelu.
-  summary: Rano wejście na skalną twierdzę, potem malowane jaskinie Dambulli.
-  overview: Dwa z najbardziej znanych zabytków Sri Lanki w jeden dobrze zaplanowany dzień. Wyjeżdżamy z Kandy wcześnie, by wejść na Sigiriyę w porannym chłodzie, a zacienione jaskinie Dambulli zostawiamy na popołudnie.
-  from: Kandy
+  seoTitle: Sigiriya i Dambulla w jeden dzień z lotniska w Kolombo
+  seoDescription: Prywatna wycieczka z lotniska w Kolombo do skalnej twierdzy Sigiriya i świątyni jaskiniowej w Dambulli, z wczesnym startem i kierowcą-przewodnikiem.
+  summary: Rano wejście na skalną twierdzę, a potem malowane jaskinie w Dambulli.
+  overview: Dwa z najbardziej znanych zabytków Sri Lanki w jeden pełny dzień. Zaczynamy wcześnie, bo jazda trwa około 4 godzin w każdą stronę. Jeśli wolisz wchodzić w chłodzie wczesnego poranka, dodaj nocleg koło Sigiriyi.
+  from: Lotnisko Katunayake (CMB)
   highlights:
     - Wejście do ruin pałacu królewskiego na szczycie Sigiriyi
     - Galeria fresków i Lwia Brama
     - Pięć malowanych jaskiń pełnych posągów Buddy w Dambulli
     - Ryż z curry na obiad pomiędzy zwiedzaniem
   itinerary:
-    - title: Wczesny start, dwa zabytki, powrót na kolację
-      details: Odbiór około 5:30, śniadanie po drodze. Rano docieramy do Sigiriyi i przeznaczamy dwie–trzy godziny na ogrody i wejście. Po obiedzie zwiedzamy świątynię jaskiniową w Dambulli i wczesnym wieczorem wracamy do Kandy.
+    - title: Wczesny start, dwa zabytki, powrót wieczorem
+      details: Odbiór w Katunayake około 5:00, z postojem na śniadanie. Około 9:00 jesteśmy w Sigiriyi i przeznaczamy dwie–trzy godziny na ogrody i wejście. Po obiedzie zwiedzamy świątynię jaskiniową w Dambulli i około 19:00 wracamy na lotnisko.
   included:
     - Prywatny klimatyzowany samochód
     - Kierowca-przewodnik mówiący po angielsku
-    - Odbiór z hotelu i powrót
+    - Transfer z lotniska i na lotnisko
     - Woda butelkowana
   excluded:
     - Bilety wstępu do Sigiriyi i Dambulli
@@ -74,23 +75,23 @@ sigiriya-dambulla-day-trip:
     - Malowane postacie Buddy na ścianie świątyni
 yala-safari:
   title: Safari z lampartami w Yala, 2 dni
-  seoTitle: Safari w Yala, 2 dni z Elli
-  seoDescription: "Prywatne 2-dniowe safari w Yala z Elli: dwa przejazdy, jeep z tropicielem i odbiór z hotelu. Wypatruj lampartów, słoni i krokodyli."
+  seoTitle: Safari w Yali, 2 dni z lotniska w Kolombo
+  seoDescription: "Prywatne 2-dniowe safari w Yali z lotniska w Kolombo: dwa przejazdy, jeep i tropiciel. Szukaj lampartów, słoni i krokodyli."
   summary: Dwa przejazdy przez krainę lampartów, jeden o zmierzchu, drugi o świcie.
   overview: Yala to jedno z najlepszych miejsc na świecie, by wypatrywać lampartów, a dwa przejazdy dają o wiele większą szansę niż jeden. Nocujemy blisko parku, więc jesteśmy przy bramie, gdy się otwiera.
-  from: Ella
+  from: Lotnisko Katunayake (CMB)
   highlights:
     - Jeden przejazd po południu i jeden o świcie
     - Słonie, krokodyle, wargacze i ponad 200 gatunków ptaków
     - Prywatny jeep, nigdy dzielony z inną grupą
     - Nocleg blisko bramy parku
   itinerary:
-    - title: Na suche południe, pierwsze safari
-      details: Rano odbiór w Elli i dwie–trzy godziny jazdy do Tissamaharamy. Obiad, odpoczynek, a potem przejazd po parku aż do zamknięcia.
+    - title: Z lotniska na suche południe, pierwsze safari
+      details: Wyjeżdżamy z Katunayake około 7:00 i autostradą jedziemy na południe, około 5 godzin do Tissamaharamy. Obiad, odpoczynek, a potem popołudniowe safari do zamknięcia parku.
     - title: Safari o świcie
-      details: Wyruszamy przed wschodem słońca ze śniadaniem na wynos i czekamy przy bramie na otwarcie. Potem powrót do Elli albo dalsza droga na plaże południa.
+      details: Wyjeżdżamy przed wschodem słońca ze śniadaniem na wynos i jesteśmy przy bramie na otwarcie. Potem wracamy na lotnisko albo jedziesz dalej do Elli lub na plaże południowego wybrzeża.
   included:
-    - Prywatny transport z Elli
+    - Prywatny transport z lotniska i na lotnisko
     - Prywatny jeep z tropicielem na dwa przejazdy
     - Śniadanie na wynos drugiego dnia
     - Woda butelkowana
@@ -109,3 +110,122 @@ yala-safari:
     - Lampart przechodzący przez piaszczystą drogę
     - Dwa słonie w płytkiej wodzie
     - Samochód safari pod rozłożystym drzewem
+kandy-day-trip:
+  title: Kandy w jeden dzień
+  seoTitle: Kandy w jeden dzień ze Świątynią Zęba
+  seoDescription: "Prywatna wycieczka do Kandy z lotniska w Kolombo: Świątynia Zęba, jezioro i ogrody Peradeniya, z miejscowym kierowcą-przewodnikiem."
+  summary: Świątynia Zęba, jezioro i wielkie ogrody, bez pośpiechu.
+  overview: Kandy było ostatnią królewską stolicą Sri Lanki i wciąż jest sercem wyspy. Mieszkamy tu, więc pokazujemy nasze własne miasto, od świątyni po miejsce, w którym kupujemy obiad.
+  from: Lotnisko Katunayake (CMB)
+  highlights:
+    - Świątynia Zęba
+    - Królewskie Ogrody Botaniczne w Peradeniya
+    - Widok na jezioro i miasto
+    - Targ w centrum i owoce do spróbowania
+  itinerary:
+    - title: Z lotniska do Kandy i z powrotem
+      details: Odbiór w Katunayake około 7:00 i około 3 godzin jazdy do Kandy. Zwiedzamy ogrody, targ i świątynię, jemy obiad i wjeżdżamy na punkt widokowy nad jeziorem. Ruszamy około 16:30 i około 19:30 jesteśmy na lotnisku. Jeśli zostaniesz w Kandy na noc, możesz zobaczyć wieczorną ceremonię.
+  included:
+    - Prywatny klimatyzowany samochód
+    - Kierowca-przewodnik mówiący po angielsku
+    - Transfer z lotniska i na lotnisko
+    - Woda butelkowana
+  excluded:
+    - Bilety do świątyni i ogrodów
+    - Posiłki
+  faqs:
+    - q: Jak się ubrać do świątyni?
+      a: Zakryj ramiona i kolana. Tradycyjnie nosi się biel lub jasne kolory. Buty i nakrycia głowy zostają przy wejściu.
+    - q: Czy zobaczymy relikwię zęba?
+      a: Nie, jest przechowywana w złotej szkatule. Podczas ceremonii można przejść obok otwartych drzwi jej komnaty.
+  photoAlts:
+    - Świątynia Zęba w Kandy pod zachmurzonym niebem
+    - Jezioro w Kandy i domy na zielonym zboczu
+    - Ośmiokątna wieża świątyni przy fosie
+south-coast-3-day:
+  title: Galle i południowe wybrzeże, 3 dni
+  seoTitle: Galle i Mirissa w 3 dni
+  seoDescription: Prywatna 3-dniowa wycieczka z lotniska w Kolombo do fortu Galle i Mirissy, z plażą i wielorybami w sezonie. Z kierowcą-przewodnikiem.
+  summary: Fort Galle, plaże z palmami i wieloryby w sezonie.
+  overview: Spokojny początek albo koniec podróży. Spacer po murach Galle w wieczornym świetle, cały dzień nad morzem w Mirissie i rejs w poszukiwaniu wielorybów, jeśli trwa sezon.
+  from: Lotnisko Katunayake (CMB)
+  highlights:
+    - Zachód słońca na murach fortu Galle
+    - Wolny dzień na plażach w okolicy Mirissy
+    - Obserwacja wielorybów od listopada do kwietnia
+    - Coconut Tree Hill wczesnym rankiem
+  itinerary:
+    - title: Z lotniska do Galle
+      details: Spotykamy się na lotnisku Katunayake i jedziemy autostradą, około 3 godzin do Galle. Zwiedzamy uliczki fortu z przerwą na obiad, a o zachodzie słońca spacerujemy po murach. Nocleg w Galle lub w pobliżu.
+    - title: Wieloryby albo leniwy dzień w Mirissie
+      details: Od listopada do kwietnia można rano popłynąć łodzią w poszukiwaniu wielorybów. W innych miesiącach warto się wyspać i spędzić dzień na osłoniętej plaży. Nocleg w Mirissie.
+    - title: Palmy, ostatnia kąpiel i powrót
+      details: Coconut Tree Hill przed śniadaniem, czas na kąpiel, a potem około 3,5 godziny na lotnisko. Możemy też jechać dalej do Yali lub Elli.
+  included:
+    - Prywatny klimatyzowany samochód
+    - Kierowca-przewodnik mówiący po angielsku
+    - Transfer z lotniska i na lotnisko
+    - Spacer po forcie Galle
+    - Woda butelkowana
+  excluded:
+    - Pokoje hotelowe (możemy je zarezerwować)
+    - Bilety na rejs do wielorybów
+    - Obiady i kolacje
+  faqs:
+    - q: Czy zobaczymy wieloryby?
+      a: Często, ale nigdy nie ma pewności. Najlepsze miesiące to grudzień–kwiecień. Wybieramy łodzie, które trzymają dystans od zwierząt.
+    - q: Czy można pływać przez cały rok?
+      a: Morze jest najspokojniejsze od grudnia do marca. Od maja do września fale i prądy bywają silne, więc zapytaj nas, która plaża jest bezpieczna.
+    - *a1
+  photoAlts:
+    - Palmy nad błękitnym morzem w Mirissie
+    - Biała latarnia morska za palmami w forcie Galle
+    - Rybacy na palach na plaży południowego wybrzeża
+sri-lanka-8-day-tour:
+  title: Sri Lanka w 8 dni
+  seoTitle: Objazd Sri Lanki, 8 dni
+  seoDescription: "Prywatny 8-dniowy objazd: Sigiriya, Polonnaruwa, Kandy, Ella, Yala i Galle. Jeden kierowca-przewodnik, jeden samochód i żadnego pośpiechu."
+  summary: Dawne miasta, herbaciane wzgórza, safari z lampartami i wybrzeże w jednej pętli.
+  overview: Tę podróż proponujemy, gdy ktoś chce wszystkiego po trochu. To pętla z lotniska i z powrotem, z trzema nocami koło Sigiriyi i dwiema w Elli, więc nie pakujesz się co rano. Każdy dzień można zmienić.
+  from: Lotnisko Katunayake (CMB)
+  highlights:
+    - Sigiriya, Polonnaruwa i Kandy, trzy miejsca z listy UNESCO
+    - Kraina herbaty i most Nine Arch
+    - Popołudniowe safari w Yali
+    - Fort Galle ostatniego dnia
+  itinerary:
+    - title: Z lotniska do Sigiriyi
+      details: Spotykamy się w hali przylotów w Katunayake i jedziemy około 4 godzin do Sigiriyi. Potem odpoczynek przy basenie lub spacer po wsi.
+    - title: Sigiriya i Dambulla
+      details: Wczesne wejście na skałę, długi obiad, a potem malowane jaskinie.
+    - title: Polonnaruwa
+      details: Zwiedzanie ruin rowerem lub samochodem. W suchych miesiącach można dodać popołudniowe safari ze słoniami.
+    - title: Kandy
+      details: Jazda na południe z postojem w ogrodzie przypraw. Wieczorem ceremonia w Świątyni Zęba.
+    - title: Przez krainę herbaty do Elli
+      details: Wizyta w fabryce herbaty i obiad w Nuwara Eliya. Jeśli są miejsca, pojedź pociągiem górskim z Nanu Oya do Elli.
+    - title: Ella
+      details: Wschód słońca na Little Adam's Peak, most Nine Arch i wolne popołudnie.
+    - title: Safari w Yali
+      details: Zjazd na suche południe i popołudnie w parku w poszukiwaniu lampartów i słoni.
+    - title: Galle i powrót
+      details: Wzdłuż wybrzeża do fortu Galle, a potem autostradą na lotnisko. Jeśli lot jest później, zostań na noc nad morzem.
+  included:
+    - Prywatny klimatyzowany samochód
+    - Kierowca-przewodnik mówiący po angielsku
+    - Transfer z lotniska i na lotnisko
+    - Prywatny jeep na safari w Yali
+    - Woda butelkowana
+  excluded:
+    - Pokoje hotelowe (możemy je zarezerwować)
+    - Bilety na pociąg i wstępy
+    - Obiady i kolacje
+  faqs:
+    - q: Czy można ją wydłużyć lub skrócić?
+      a: Tak. Dziesięć dni daje czas na plażę, a sześć wystarczy bez Polonnaruwy i Yali.
+    - q: Z jakich hoteli korzystacie?
+      a: Poziom wybierasz ty, od rodzinnych pensjonatów po hotele butikowe. Propozycje wysyłamy razem z planem.
+  photoAlts:
+    - Okrągła kamienna świątynia w dawnym mieście Polonnaruwa
+    - Stojący Budda wykuty w skale w Gal Vihara
+    - Pasażerka w drzwiach górskiego pociągu

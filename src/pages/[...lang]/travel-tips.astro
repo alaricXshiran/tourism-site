@@ -1,0 +1,46 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Icon from '../../components/Icon.astro';
+import WhatsAppButton from '../../components/WhatsAppButton.astro';
+import { etaWebsite, tipsChecked } from '../../config/site';
+import { ui } from '../../i18n/ui';
+import { languagePaths } from '../../lib/helpers';
+
+export const getStaticPaths = languagePaths;
+const { lang } = Astro.props;
+const t = ui[lang];
+const tips = t.tips;
+const checked = new Intl.DateTimeFormat(lang, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(tipsChecked));
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: tips.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+};
+---
+<Layout lang={lang} title={tips.seoTitle} description={tips.seoDescription} path="travel-tips/" schema={schema}>
+  <div class="wrap page">
+    <h1>{tips.h1}</h1>
+    <p class="lead">{tips.intro}</p>
+    <p class="checked">{tips.checked}: <time datetime={tipsChecked}>{checked}</time></p>
+    <div class="tip-list">
+      {tips.sections.map((s, i) => (
+        <section>
+          <h2>{s.title}</h2>
+          <div>
+            <ul>{s.points.map((p) => <li>{p}</li>)}</ul>
+            {i === 0 && <p><a href={etaWebsite} rel="noopener">{tips.official}</a></p>}
+          </div>
+        </section>
+      ))}
+      <section>
+        <h2>{t.about.seasonTitle}</h2>
+        <ul>{t.about.seasons.map(([k, v]) => <li><strong>{k}</strong><br />{v}</li>)}</ul>
+      </section>
+    </div>
+    <section class="section tip-faq">
+      <h2>{tips.faqTitle}</h2>
+      <div class="faq">{tips.faqs.map((f) => <details><summary>{f.q}<Icon name="plus" /></summary><p>{f.a}</p></details>)}</div>
+    </section>
+    <WhatsAppButton message={t.wa.general} label={t.wa.chat} />
+  </div>
+</Layout>

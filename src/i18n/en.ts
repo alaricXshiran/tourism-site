@@ -1,6 +1,6 @@
 export default {
   skip: 'Skip to content',
-  nav: { tours: 'Tours', plan: 'Plan a trip', about: 'About', contact: 'Contact', menu: 'Menu' },
+  nav: { tours: 'Tours', places: 'Places', tips: 'Travel tips', plan: 'Plan a trip', about: 'About', contact: 'Contact', menu: 'Menu' },
   controls: { currency: 'Currency', theme: 'Dark mode' },
   wa: {
     chat: 'Chat on WhatsApp',
@@ -11,24 +11,27 @@ export default {
   from: 'From',
   perPerson: 'per person',
   days: (n: number) => (n === 1 ? 'Day trip' : `${n} days`),
-  types: { culture: 'Culture', nature: 'Nature', wildlife: 'Wildlife' },
+  types: { culture: 'Culture', nature: 'Nature', wildlife: 'Wildlife', beach: 'Beach' },
   home: {
     seoTitle: 'Private Sri Lanka Tours with Local Guides',
     seoDescription:
-      'Private tours of Ella, Sigiriya and Yala with a local driver-guide and hotel pickup. Tell us your dates and plan your Sri Lanka trip on WhatsApp.',
+      'Private tours of Ella, Sigiriya and Yala with a local driver-guide and airport pickup. Tell us your dates and plan your Sri Lanka trip on WhatsApp.',
     h1: 'See Sri Lanka with someone who grew up here',
-    intro: 'Private tours with a local driver-guide, from your hotel door and at your own pace.',
+    intro: 'Private tours with a local driver-guide, from the airport and back, at your own pace.',
     seeTours: 'See the tours',
     toursTitle: 'Three good ways in',
     toursIntro: 'Take one as it is, or join them into a longer trip.',
     allTours: 'Compare all tours',
     mapTitle: 'Mountains, ruins and leopards, all on one small island',
     mapIntro: 'Pick a tour to see its route.',
+    placesTitle: 'Where you could go',
+    placesIntro: 'Six places most first trips are built around.',
+    placesLink: 'See all places',
     whyTitle: 'What a private tour gets you',
     why: [
       ['One guide the whole way', 'The person who collects you on day one is the person who waves you off.'],
       ['Your own vehicle', 'Air-conditioned, just for your group, and happy to stop for photos or king coconuts.'],
-      ['Pickup from your hotel', 'We start where you are staying, so there is no meeting point to find at dawn.'],
+      ['We meet you at the airport', 'Your guide waits in the arrivals hall at Katunayake with your name on a sign. Already in a hotel? We collect you there.'],
       ['Plans that bend', 'Slept in, or fell in love with a viewpoint? We move the day around you.'],
     ],
     planTitle: 'Have something else in mind?',
@@ -45,7 +48,7 @@ export default {
   tours: {
     seoTitle: 'Sri Lanka Tours: Ella, Sigiriya and Yala',
     seoDescription:
-      'Compare private Sri Lanka tours by length and type. Hill country, ancient cities and leopard safaris, all with a driver-guide and hotel pickup.',
+      'Compare private Sri Lanka tours by length and type. Hill country, ancient cities, beaches and leopard safaris, all with a driver-guide and airport pickup.',
     h1: 'Tours',
     intro: 'Every tour is private and can be changed to suit you.',
     length: 'Length',
@@ -85,7 +88,7 @@ export default {
     interests: 'What would you like to do?',
     interestList: ['Hill country and trains', 'Ancient cities', 'Wildlife safari', 'Beaches', 'Food and cooking', 'Hiking', 'Tea estates', 'Whale watching'],
     pickup: 'Where should we pick you up?',
-    pickupPlaceholder: 'Colombo airport, or your hotel',
+    pickupPlaceholder: 'Katunayake airport (CMB), or your hotel',
     notes: 'Anything else?',
     notesPlaceholder: 'Travelling with a toddler, vegetarian, celebrating an anniversary…',
     preview: 'Your message',
@@ -147,6 +150,104 @@ export default {
     seoDescription: 'Photographers and licences for the pictures used on this website.',
     h1: 'Photo credits',
     intro: 'The demo photos come from Unsplash. They have been resized, compressed and cropped to fit.',
+  },
+  guide: {
+    seoTitle: 'Places to Visit in Sri Lanka',
+    seoDescription: 'Short, practical guides to Kandy, Sigiriya, Polonnaruwa, Ella, Yala and the south coast. What to see, when to go and how long to stay.',
+    h1: 'Places to visit',
+    intro: 'What each place is like, how long it deserves and when to go.',
+    see: 'What to see',
+    when: 'When to go',
+    stay: 'How long',
+    reach: 'Getting there',
+    tip: 'Local tip',
+    tours: 'Tours that go there',
+  },
+  tips: {
+    seoTitle: 'Sri Lanka Travel Tips: Visa, Money, Trains',
+    seoDescription: 'What to know before a trip to Sri Lanka. Visa and ETA, money, trains and roads, what to pack, temple etiquette, health and common questions.',
+    h1: 'Before you travel',
+    intro: 'The practical things guests ask us about most.',
+    checked: 'Last checked',
+    official: 'Apply on the official ETA website',
+    faqTitle: 'Common questions',
+    sections: [
+      {
+        title: 'Visa and entry',
+        points: [
+          'Every visitor needs an Electronic Travel Authorization (ETA) before arriving.',
+          'Since 25 May 2026, a 30-day tourist ETA is free for citizens of 40 countries, including the UK, the USA, Australia, India and much of Europe. Others pay a fee.',
+          'Your passport should be valid for at least 6 months after the day you arrive.',
+        ],
+      },
+      {
+        title: 'Money',
+        points: [
+          'The currency is the Sri Lankan rupee (LKR). Hotels and larger restaurants take cards, but small shops, tuk-tuks and markets want cash.',
+          'Cash machines are easy to find in towns. Take some rupees with you before heading into the parks or the hills.',
+          'Many restaurants add a 10% service charge. If there is none, a tip of about 10% is welcome.',
+        ],
+      },
+      {
+        title: 'Getting around',
+        points: [
+          'International flights land at Bandaranaike International Airport (CMB) in Katunayake, about 35 km north of Colombo. All our tours start there.',
+          'Distances look short, but roads are slow. Allow about 5 to 6 hours from Kandy to Ella with stops.',
+          'The scenic hill train runs between Nanu Oya, near Nuwara Eliya, and Ella. The line from Kandy to Nanu Oya has been closed since the cyclone of November 2025, so we drive that part.',
+          'Agree on the price before you get into a tuk-tuk, or use a ride app in the larger towns.',
+        ],
+      },
+      {
+        title: 'What to pack',
+        points: [
+          'Light clothes, plus something that covers shoulders and knees for temples.',
+          'A thin jacket for Ella and Nuwara Eliya, a rain layer and shoes with grip.',
+          'Sunscreen, insect repellent and a plug adapter. Sockets are 230 volts, usually type G or D.',
+        ],
+      },
+      {
+        title: 'Temples and customs',
+        points: [
+          'Take off your shoes and hat, and cover your shoulders and knees.',
+          'Never pose with your back to a Buddha statue. Disrespect to Buddhist images is a serious offence, and visible Buddha tattoos can cause problems at the border.',
+          'On Poya days, the monthly full-moon holiday, alcohol is not sold and some businesses close.',
+        ],
+      },
+      {
+        title: 'Health and safety',
+        points: [
+          'Drink bottled or filtered water, and use repellent, because dengue occurs all year.',
+          'Ask your doctor about vaccinations at least 8 weeks before you travel.',
+          'Ask locally before you swim, because currents can be strong. For an ambulance, call 1990.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'How many days do I need?',
+        a: 'Eight to ten days are enough for the ancient cities, the hills, a safari and the coast. With five days, choose two areas and enjoy them.',
+      },
+      {
+        q: 'Which month is best?',
+        a: 'December to March suits the south and west, and April to September suits the east. There is always a good side of the island.',
+      },
+      {
+        q: 'Is Sri Lanka good for children?',
+        a: 'Yes. Drives are the hard part, so we plan shorter days and hotels with a pool. Tell us their ages when you write.',
+      },
+      {
+        q: 'Is vegetarian food easy to find?',
+        a: 'Very. A normal rice and curry comes with several vegetable dishes. Ask for less chilli if you need to.',
+      },
+      {
+        q: 'Do I need a guide everywhere?',
+        a: 'No. Towns and beaches are easy on your own. A guide makes the most difference at ancient sites, in the parks and on long drives.',
+      },
+      {
+        q: 'Can I stay online?',
+        a: 'Yes. You can buy a tourist SIM or eSIM at the airport, and coverage is good in towns. Expect gaps in the parks and hills.',
+      },
+    ],
   },
   places: {} as Record<string, string>, // translated place names for the map; Latin names are the default
 };

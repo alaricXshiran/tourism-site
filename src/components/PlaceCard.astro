@@ -1,0 +1,17 @@
+---
+import { Picture } from 'astro:assets';
+import type { Place } from '../lib/places';
+import type { Lang } from '../i18n/ui';
+import { link } from '../lib/helpers';
+interface Props { place: Place; lang: Lang; level?: 'h2' | 'h3' }
+const { place, lang, level: Heading = 'h3' } = Astro.props;
+---
+<article class="card">
+  <div class="card-photo">
+    <Picture src={place.data.photo} alt="" formats={['avif', 'webp']} widths={[400, 640, 900]} sizes="(min-width: 1000px) 380px, (min-width: 700px) 50vw, 100vw" loading="lazy" />
+  </div>
+  <div class="card-text">
+    <Heading class="card-title"><a href={link(lang, `places/${place.id}/`)}>{place.text.title}</a></Heading>
+    <p>{place.text.summary}</p>
+  </div>
+</article>

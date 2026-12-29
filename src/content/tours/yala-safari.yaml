@@ -7,6 +7,6 @@ photos:
   - ../../assets/photos/elephant.jpg
   - ../../assets/photos/jeep.jpg
 stops:
-  - { name: Ella, at: [81.0466, 6.8667] }
+  - { name: Katunayake, at: [79.8841, 7.1808] }
   - { name: Tissamaharama, at: [81.2877, 6.2847] }
   - { name: Yala, at: [81.42, 6.37] }

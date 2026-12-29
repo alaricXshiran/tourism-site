@@ -2,6 +2,7 @@
 import { getImage, Picture } from 'astro:assets';
 import Layout from '../../layouts/Layout.astro';
 import TourCard from '../../components/TourCard.astro';
+import PlaceCard from '../../components/PlaceCard.astro';
 import RouteMap from '../../components/RouteMap.astro';
 import WhatsAppButton from '../../components/WhatsAppButton.astro';
 import Icon from '../../components/Icon.astro';
@@ -10,6 +11,7 @@ import hero from '../../assets/photos/hero.jpg';
 import guide from '../../assets/photos/train.jpg';
 import { brand } from '../../config/site';
 import { ui } from '../../i18n/ui';
+import { getPlaces } from '../../lib/places';
 import { getTours } from '../../lib/tours';
 import { languagePaths, link } from '../../lib/helpers';
 
@@ -17,6 +19,7 @@ export const getStaticPaths = languagePaths;
 const { lang } = Astro.props;
 const t = ui[lang];
 const tours = await getTours(lang);
+const places = await getPlaces(lang);
 const og = await getImage({ src: hero, width: 1200, height: 630, fit: 'cover', format: 'jpg' });
 ---
 <Layout lang={lang} title={t.home.seoTitle} description={t.home.seoDescription} path="" image={og.src}>
@@ -38,7 +41,7 @@ const og = await getImage({ src: hero, width: 1200, height: 630, fit: 'cover', f
       <p>{t.home.toursIntro} <a href={link(lang, 'tours/')}>{t.home.allTours}</a></p>
     </div>
     <div class="featured">
-      {tours.map((tour, i) => <TourCard tour={tour} lang={lang} wide={i === 0} />)}
+      {tours.slice(0, 3).map((tour, i) => <TourCard tour={tour} lang={lang} wide={i === 0} />)}
     </div>
   </section>
 
@@ -61,6 +64,14 @@ const og = await getImage({ src: hero, width: 1200, height: 630, fit: 'cover', f
       </div>
       <RouteMap tours={tours} lang={lang} label={t.home.mapTitle} />
     </div>
+  </section>
+
+  <section class="wrap section">
+    <div class="section-head">
+      <h2>{t.home.placesTitle}</h2>
+      <p>{t.home.placesIntro} <a href={link(lang, 'places/')}>{t.home.placesLink}</a></p>
+    </div>
+    <div class="tour-grid places">{places.map((place) => <PlaceCard place={place} lang={lang} />)}</div>
   </section>
 
   <section class="wrap section why">

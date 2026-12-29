@@ -4,6 +4,8 @@ export default {
   skip: 'Saltar al contenido',
   nav: {
     tours: 'Tours',
+    places: 'Lugares',
+    tips: 'Consejos',
     plan: 'Planea tu viaje',
     about: 'Nosotros',
     contact: 'Contacto',
@@ -26,18 +28,22 @@ export default {
     culture: 'Cultura',
     nature: 'Naturaleza',
     wildlife: 'Fauna',
+    beach: 'Playa',
   },
   home: {
     seoTitle: 'Tours privados por Sri Lanka con guías locales',
-    seoDescription: 'Tours privados a Ella, Sigiriya y Yala con conductor-guía local y recogida en el hotel. Dinos tus fechas y planea tu viaje a Sri Lanka por WhatsApp.',
+    seoDescription: 'Tours privados a Ella, Sigiriya y Yala con conductor-guía local y recogida en el aeropuerto. Planee su viaje a Sri Lanka por WhatsApp.',
     h1: 'Descubre Sri Lanka con alguien que creció aquí',
-    intro: 'Tours privados con conductor-guía local, desde la puerta de tu hotel y a tu ritmo.',
+    intro: 'Tours privados con un conductor-guía local, desde el aeropuerto y de vuelta, a su ritmo.',
     seeTours: 'Ver los tours',
     toursTitle: 'Tres buenas formas de empezar',
     toursIntro: 'Elige uno tal cual o únelos en un viaje más largo.',
     allTours: 'Comparar todos los tours',
     mapTitle: 'Montañas, ruinas y leopardos en una sola isla pequeña',
     mapIntro: 'Elige un tour para ver su ruta.',
+    placesTitle: 'Adónde podría ir',
+    placesIntro: 'Seis lugares en torno a los que gira casi todo primer viaje.',
+    placesLink: 'Ver todos los lugares',
     whyTitle: 'Lo que te da un tour privado',
     why: [
       ['Un solo guía de principio a fin', 'Quien te recoge el primer día es quien te despide el último.'],
@@ -45,7 +51,7 @@ export default {
         'Tu propio vehículo',
         'Con aire acondicionado, solo para tu grupo y siempre listo para parar por una foto o un coco real.',
       ],
-      ['Recogida en tu hotel', 'Salimos desde donde te alojas, sin buscar un punto de encuentro al amanecer.'],
+      ['Le esperamos en el aeropuerto', 'Su guía le espera en la sala de llegadas de Katunayake con un cartel con su nombre. ¿Ya está en un hotel? Le recogemos allí.'],
       ['Planes flexibles', '¿Se te pegaron las sábanas o te enamoraste de un mirador? Adaptamos el día.'],
     ],
     planTitle: '¿Tienes otra idea?',
@@ -67,7 +73,7 @@ export default {
   },
   tours: {
     seoTitle: 'Tours por Sri Lanka: Ella, Sigiriya y Yala',
-    seoDescription: 'Compara tours privados por Sri Lanka según duración y tipo: montañas, ciudades antiguas y safaris de leopardos, con conductor-guía y recogida en el hotel.',
+    seoDescription: 'Compare tours privados por Sri Lanka según duración y tipo: montaña, ciudades antiguas, playas y safaris, con conductor-guía y recogida en el aeropuerto.',
     h1: 'Tours',
     intro: 'Todos los tours son privados y se pueden adaptar a ti.',
     length: 'Duración',
@@ -115,7 +121,7 @@ export default {
       'Avistamiento de ballenas',
     ],
     pickup: '¿Dónde te recogemos?',
-    pickupPlaceholder: 'Aeropuerto de Colombo o tu hotel',
+    pickupPlaceholder: 'Aeropuerto de Katunayake (CMB) o su hotel',
     notes: '¿Algo más?',
     notesPlaceholder: 'Viajo con un niño pequeño, soy vegetariano, celebramos un aniversario…',
     preview: 'Tu mensaje',
@@ -188,6 +194,104 @@ export default {
     seoDescription: 'Fotógrafos y licencias de las imágenes de este sitio.',
     h1: 'Créditos de las fotos',
     intro: 'Las fotos de demostración son de Unsplash. Se han redimensionado, comprimido y recortado.',
+  },
+  guide: {
+    seoTitle: 'Lugares que visitar en Sri Lanka',
+    seoDescription: 'Guías breves y prácticas de Kandy, Sigiriya, Polonnaruwa, Ella, Yala y la costa sur: qué ver, cuándo ir y cuánto quedarse.',
+    h1: 'Lugares que visitar',
+    intro: 'Cómo es cada lugar, cuánto tiempo merece y cuándo ir.',
+    see: 'Qué ver',
+    when: 'Cuándo ir',
+    stay: 'Cuánto tiempo',
+    reach: 'Cómo llegar',
+    tip: 'Consejo local',
+    tours: 'Tours que pasan por aquí',
+  },
+  tips: {
+    seoTitle: 'Consejos para viajar a Sri Lanka: visado, dinero, tren',
+    seoDescription: 'Lo que conviene saber antes de viajar a Sri Lanka: visado y ETA, dinero, trenes y carreteras, equipaje, normas en los templos y salud.',
+    h1: 'Antes de viajar',
+    intro: 'Las cuestiones prácticas que más nos preguntan.',
+    checked: 'Última comprobación',
+    official: 'Solicitar en la web oficial de la ETA',
+    faqTitle: 'Preguntas frecuentes',
+    sections: [
+      {
+        title: 'Visado y entrada',
+        points: [
+          'Todos los visitantes necesitan una autorización electrónica de viaje (ETA) antes de llegar.',
+          'Desde el 25 de mayo de 2026, la ETA turística de 30 días es gratuita para los ciudadanos de 40 países, entre ellos España. Los demás pagan una tasa.',
+          'El pasaporte debe tener una validez mínima de 6 meses desde el día de llegada.',
+        ],
+      },
+      {
+        title: 'Dinero',
+        points: [
+          'La moneda es la rupia de Sri Lanka (LKR). Los hoteles y restaurantes grandes aceptan tarjeta, pero las tiendas pequeñas, los tuk-tuks y los mercados prefieren efectivo.',
+          'En las ciudades es fácil encontrar cajeros. Lleve algo de efectivo antes de ir a los parques o a la montaña.',
+          'Muchos restaurantes añaden un 10 % de servicio. Si no lo hacen, se agradece una propina de alrededor del 10 %.',
+        ],
+      },
+      {
+        title: 'Cómo moverse',
+        points: [
+          'Los vuelos internacionales llegan al Aeropuerto Internacional Bandaranaike (CMB), en Katunayake, a unos 35 km al norte de Colombo. Todos nuestros tours empiezan allí.',
+          'Las distancias parecen cortas, pero las carreteras son lentas. Calcule de 5 a 6 horas de Kandy a Ella con paradas.',
+          'El tren panorámico circula entre Nanu Oya, cerca de Nuwara Eliya, y Ella. La línea de Kandy a Nanu Oya está cerrada desde el ciclón de noviembre de 2025, así que ese tramo lo hacemos en coche.',
+          'Acuerde el precio antes de subir a un tuk-tuk, o use una aplicación en las ciudades grandes.',
+        ],
+      },
+      {
+        title: 'Qué llevar',
+        points: [
+          'Ropa ligera y algo que cubra hombros y rodillas para los templos.',
+          'Una chaqueta fina para Ella y Nuwara Eliya, algo para la lluvia y calzado con buen agarre.',
+          'Protector solar, repelente y un adaptador. La corriente es de 230 voltios, con enchufes normalmente de tipo G o D.',
+        ],
+      },
+      {
+        title: 'Templos y costumbres',
+        points: [
+          'Quítese los zapatos y el sombrero, y cubra hombros y rodillas.',
+          'No pose nunca de espaldas a una estatua de Buda. Faltar al respeto a las imágenes budistas es un delito grave, y un tatuaje visible de Buda puede causar problemas en la frontera.',
+          'En los días de Poya, la fiesta mensual de luna llena, no se vende alcohol y algunos negocios cierran.',
+        ],
+      },
+      {
+        title: 'Salud y seguridad',
+        points: [
+          'Beba agua embotellada o filtrada y use repelente, porque hay dengue todo el año.',
+          'Consulte a su médico sobre las vacunas al menos 8 semanas antes del viaje.',
+          'Pregunte en la zona antes de bañarse, porque las corrientes pueden ser fuertes. Para una ambulancia, llame al 1990.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: '¿Cuántos días necesito?',
+        a: 'De ocho a diez días bastan para las ciudades antiguas, la montaña, un safari y la costa. Con cinco días, elija dos zonas y disfrútelas.',
+      },
+      {
+        q: '¿Cuál es el mejor mes?',
+        a: 'De diciembre a marzo conviene el sur y el oeste, y de abril a septiembre el este. Siempre hay un lado bueno de la isla.',
+      },
+      {
+        q: '¿Es Sri Lanka un buen destino con niños?',
+        a: 'Sí. Lo más duro son los trayectos, así que planeamos días más cortos y hoteles con piscina. Díganos sus edades al escribir.',
+      },
+      {
+        q: '¿Es fácil encontrar comida vegetariana?',
+        a: 'Mucho. Un arroz con curry normal lleva varios platos de verduras. Pida menos picante si lo necesita.',
+      },
+      {
+        q: '¿Necesito un guía en todas partes?',
+        a: 'No. Los pueblos y las playas son fáciles por su cuenta. Un guía se nota más en los sitios antiguos, en los parques y en los trayectos largos.',
+      },
+      {
+        q: '¿Tendré conexión a internet?',
+        a: 'Sí. En el aeropuerto venden SIM y eSIM para turistas, y la cobertura es buena en las ciudades. En los parques y la montaña hay zonas sin señal.',
+      },
+    ],
   },
   places: {
   },

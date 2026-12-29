@@ -4,6 +4,8 @@ export default {
   skip: 'Naar de inhoud',
   nav: {
     tours: 'Reizen',
+    places: 'Plaatsen',
+    tips: 'Reistips',
     plan: 'Plan je reis',
     about: 'Over ons',
     contact: 'Contact',
@@ -26,18 +28,22 @@ export default {
     culture: 'Cultuur',
     nature: 'Natuur',
     wildlife: 'Wilde dieren',
+    beach: 'Strand',
   },
   home: {
     seoTitle: 'Privéreizen door Sri Lanka met lokale gidsen',
-    seoDescription: 'Privéreizen naar Ella, Sigiriya en Yala met een lokale chauffeur-gids, vanaf je hotel. Geef je data door en plan je reis door Sri Lanka via WhatsApp.',
+    seoDescription: 'Privéreizen naar Ella, Sigiriya en Yala met een lokale chauffeur-gids en ophalen op de luchthaven. Plan uw reis naar Sri Lanka via WhatsApp.',
     h1: 'Ontdek Sri Lanka met iemand die er opgroeide',
-    intro: 'Privéreizen met een lokale chauffeur-gids, vanaf de deur van je hotel en in je eigen tempo.',
+    intro: 'Privéreizen met een lokale chauffeur-gids, vanaf de luchthaven en terug, in uw eigen tempo.',
     seeTours: 'Bekijk de reizen',
     toursTitle: 'Drie mooie manieren om te beginnen',
     toursIntro: 'Kies er één, of combineer ze tot een langere reis.',
     allTours: 'Vergelijk alle reizen',
     mapTitle: 'Bergen, ruïnes en luipaarden op één klein eiland',
     mapIntro: 'Kies een reis om de route te zien.',
+    placesTitle: 'Waar u heen kunt',
+    placesIntro: 'Zes plaatsen waar de meeste eerste reizen om draaien.',
+    placesLink: 'Bekijk alle plaatsen',
     whyTitle: 'Wat een privéreis je biedt',
     why: [
       ['Eén gids, de hele reis', 'Wie je op dag één ophaalt, zwaait je op het eind ook uit.'],
@@ -45,7 +51,7 @@ export default {
         'Je eigen auto',
         'Met airco, alleen voor jouw groep, en altijd bereid te stoppen voor een foto of een koningskokosnoot.',
       ],
-      ['Ophalen bij je hotel', 'We vertrekken waar je verblijft, dus je hoeft bij zonsopgang geen verzamelpunt te zoeken.'],
+      ['We halen u op van de luchthaven', 'Uw gids wacht in de aankomsthal van Katunayake met een bordje met uw naam. Al in een hotel? Dan halen we u daar op.'],
       ['Plannen die meebewegen', 'Uitgeslapen, of verliefd op een uitzicht? We passen de dag aan.'],
     ],
     planTitle: 'Heb je iets anders in gedachten?',
@@ -67,7 +73,7 @@ export default {
   },
   tours: {
     seoTitle: 'Reizen in Sri Lanka: Ella, Sigiriya en Yala',
-    seoDescription: "Vergelijk privéreizen in Sri Lanka op duur en soort: bergen, oude steden en luipaardsafari's, altijd met chauffeur-gids en vertrek vanaf je hotel.",
+    seoDescription: "Vergelijk privéreizen door Sri Lanka op duur en soort: bergen, oude steden, stranden en safari's, met chauffeur-gids en ophalen op de luchthaven.",
     h1: 'Reizen',
     intro: 'Elke reis is privé en kan aan jouw wensen worden aangepast.',
     length: 'Duur',
@@ -106,7 +112,7 @@ export default {
     interests: 'Wat wil je graag doen?',
     interestList: ['Bergen en treinen', 'Oude steden', 'Safari', 'Stranden', 'Eten en koken', 'Wandelen', 'Theeplantages', 'Walvissen kijken'],
     pickup: 'Waar kunnen we je ophalen?',
-    pickupPlaceholder: 'Luchthaven Colombo, of je hotel',
+    pickupPlaceholder: 'Luchthaven Katunayake (CMB) of uw hotel',
     notes: 'Verder nog iets?',
     notesPlaceholder: 'Reizen met een peuter, vegetarisch, een jubileum…',
     preview: 'Je bericht',
@@ -182,6 +188,104 @@ export default {
     seoDescription: "Fotografen en licenties van de foto's op deze website.",
     h1: 'Fotoverantwoording',
     intro: "De demofoto's komen van Unsplash. Ze zijn verkleind, gecomprimeerd en bijgesneden.",
+  },
+  guide: {
+    seoTitle: 'Bezienswaardige plaatsen in Sri Lanka',
+    seoDescription: 'Korte, praktische gidsen voor Kandy, Sigiriya, Polonnaruwa, Ella, Yala en de zuidkust: wat u ziet, wanneer u gaat en hoelang u blijft.',
+    h1: 'Plaatsen om te bezoeken',
+    intro: 'Hoe elke plaats is, hoeveel tijd die verdient en wanneer u het best gaat.',
+    see: 'Wat is er te zien',
+    when: 'Beste tijd',
+    stay: 'Hoelang',
+    reach: 'Hoe komt u er',
+    tip: 'Lokale tip',
+    tours: 'Reizen die hier komen',
+  },
+  tips: {
+    seoTitle: 'Reistips Sri Lanka: visum, geld en treinen',
+    seoDescription: 'Wat u moet weten voor een reis naar Sri Lanka: visum en ETA, geld, treinen en wegen, bagage, gedrag in tempels en gezondheid.',
+    h1: 'Voor u vertrekt',
+    intro: 'De praktische zaken waar gasten het vaakst naar vragen.',
+    checked: 'Laatst gecontroleerd',
+    official: 'Aanvragen op de officiële ETA-website',
+    faqTitle: 'Veelgestelde vragen',
+    sections: [
+      {
+        title: 'Visum en inreizen',
+        points: [
+          'Elke bezoeker heeft vóór aankomst een elektronische reistoestemming (ETA) nodig.',
+          'Sinds 25 mei 2026 is de toeristische ETA voor 30 dagen gratis voor burgers van 40 landen, waaronder Nederland en België. Anderen betalen een vergoeding.',
+          'Uw paspoort moet na de dag van aankomst nog minstens 6 maanden geldig zijn.',
+        ],
+      },
+      {
+        title: 'Geld',
+        points: [
+          'De munt is de Sri Lankaanse roepie (LKR). Hotels en grotere restaurants nemen kaarten aan, maar winkeltjes, tuktuks en markten willen contant geld.',
+          'In steden vindt u makkelijk een geldautomaat. Neem wat roepies mee voordat u naar de parken of de bergen gaat.',
+          'Veel restaurants rekenen 10% servicekosten. Zo niet, dan is een fooi van ongeveer 10% welkom.',
+        ],
+      },
+      {
+        title: 'Vervoer',
+        points: [
+          'Internationale vluchten landen op Bandaranaike International Airport (CMB) in Katunayake, ongeveer 35 km ten noorden van Colombo. Al onze reizen beginnen daar.',
+          'Afstanden lijken kort, maar de wegen zijn traag. Reken van Kandy naar Ella op 5 tot 6 uur met stops.',
+          'De mooie bergtrein rijdt tussen Nanu Oya, bij Nuwara Eliya, en Ella. De lijn van Kandy naar Nanu Oya is sinds de cycloon van november 2025 gesloten, dus dat deel rijden we met de auto.',
+          'Spreek de prijs af voordat u in een tuktuk stapt, of gebruik een app in de grotere steden.',
+        ],
+      },
+      {
+        title: 'Wat neemt u mee',
+        points: [
+          'Lichte kleding, en iets dat schouders en knieën bedekt voor tempels.',
+          'Een dun jasje voor Ella en Nuwara Eliya, iets tegen de regen en schoenen met grip.',
+          'Zonnebrand, muggenspray en een wereldstekker. De spanning is 230 volt, meestal met stopcontacten van type G of D.',
+        ],
+      },
+      {
+        title: 'Tempels en gebruiken',
+        points: [
+          'Doe schoenen en hoed af en bedek schouders en knieën.',
+          'Poseer nooit met uw rug naar een Boeddhabeeld. Gebrek aan respect voor boeddhistische beelden is een ernstig misdrijf, en zichtbare Boeddhatatoeages kunnen aan de grens problemen geven.',
+          'Op Poyadagen, de maandelijkse feestdag bij volle maan, wordt geen alcohol verkocht en zijn sommige zaken dicht.',
+        ],
+      },
+      {
+        title: 'Gezondheid en veiligheid',
+        points: [
+          'Drink water uit een fles of gefilterd water en gebruik muggenspray, want dengue komt het hele jaar voor.',
+          'Vraag uw arts minstens 8 weken voor vertrek naar vaccinaties.',
+          'Vraag ter plaatse advies voordat u gaat zwemmen, want de stroming kan sterk zijn. Bel 1990 voor een ambulance.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Hoeveel dagen heb ik nodig?',
+        a: 'Acht tot tien dagen is genoeg voor de oude steden, de bergen, een safari en de kust. Kies met vijf dagen liever twee streken.',
+      },
+      {
+        q: 'Welke maand is het beste?',
+        a: 'December tot en met maart past bij het zuiden en westen, april tot en met september bij het oosten. Er is altijd een goede kant van het eiland.',
+      },
+      {
+        q: 'Is Sri Lanka geschikt voor kinderen?',
+        a: 'Ja. De ritten zijn het lastigst, dus plannen we kortere dagen en hotels met een zwembad. Schrijf ons hoe oud ze zijn.',
+      },
+      {
+        q: 'Is vegetarisch eten makkelijk te vinden?',
+        a: 'Heel makkelijk. Bij gewone rijst met curry horen altijd meerdere groentegerechten. Vraag zo nodig om minder peper.',
+      },
+      {
+        q: 'Heb ik overal een gids nodig?',
+        a: 'Nee. Steden en stranden gaan prima alleen. Een gids voegt het meest toe bij oude plaatsen, in de parken en op lange ritten.',
+      },
+      {
+        q: 'Heb ik onderweg internet?',
+        a: 'Ja. Op de luchthaven koopt u een toeristen-simkaart of eSIM, en in steden is het bereik goed. In de parken en bergen valt het soms weg.',
+      },
+    ],
   },
   places: {
   },

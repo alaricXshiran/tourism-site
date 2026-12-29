@@ -82,7 +82,7 @@ small { font-size: 0.875rem; color: var(--muted); }
 .controls { gap: 0.6rem; font-size: 0.95rem; }
 select { height: 2.75rem; padding: 0 0.8rem; border: 1px solid var(--line); border-radius: 99px; background: var(--bg); }
 .menu-btn { display: none; }
-@media (max-width: 1119px) {
+@media (max-width: 1199px) {
   .menu-btn { display: grid; }
   .menu { display: none; position: absolute; inset: 100% 0 auto; flex-direction: column; align-items: stretch; gap: 0.75rem; padding: 0.75rem 1.25rem 1.5rem; background: var(--bg); border-bottom: 1px solid var(--line); border-radius: 0 0 var(--radius) var(--radius); box-shadow: 0 16px 24px rgb(0 0 0 / 0.12); }
   .menu-btn[aria-expanded='true'] + .menu { display: flex; }
@@ -325,8 +325,8 @@ body:has(.book-bar) .footer { margin-bottom: 0.75rem; }
 [data-theme='dark'] .theme-switch::before { transform: translateX(1.98rem); }
 [data-theme='dark'] .theme-switch svg:first-child { color: var(--muted); }
 [data-theme='dark'] .theme-switch svg:last-child { color: #2b1f04; }
-@media (min-width: 1120px) { .theme-switch { order: 3; } .menu { margin-left: auto; } }
-@media (max-width: 1119px) { .theme-switch { margin-left: auto; } .header-row { gap: 0.5rem; } }
+@media (min-width: 1200px) { .theme-switch { order: 3; } .menu { margin-left: auto; } }
+@media (max-width: 1199px) { .theme-switch { margin-left: auto; } .header-row { gap: 0.5rem; } }
 
 /* Currency and language menus */
 .currency { position: relative; display: flex; align-items: center; gap: 0.6rem; height: 2.75rem; padding: 0 1rem; border: 1px solid var(--line); border-radius: 99px; }
@@ -345,7 +345,7 @@ body:has(.book-bar) .footer { margin-bottom: 0.75rem; }
 .lang-menu li a:hover, .lang-menu li a[aria-current] { background: var(--panel); }
 .lang-menu li a[aria-current] { font-weight: 700; }
 .lang-menu li span + span { color: var(--muted); font-weight: 400; }
-@media (max-width: 1119px) {
+@media (max-width: 1199px) {
   .menu { max-height: calc(100vh - 4.25rem); overflow-y: auto; }
   .controls { flex-wrap: wrap; }
   .lang-menu[open] { flex-basis: 100%; order: 2; }
@@ -356,3 +356,33 @@ body:has(.book-bar) .footer { margin-bottom: 0.75rem; }
 :is(h1, h2, h3, .logo, dt, blockquote, .route-list strong):lang(hi) { line-height: 1.4; letter-spacing: 0; }
 :is(h1, h2, h3, dt, blockquote):is(:lang(zh), :lang(ja)) { line-height: 1.3; letter-spacing: 0; }
 :is(h1, h2, h3, p):lang(ja) { word-break: auto-phrase; }
+
+/* Place guides and travel tips */
+.places .card-title { font-size: 1.3rem; }
+.section + .why { padding-top: 0; }
+.place-top .lead { margin: 0 0 1rem; }
+.place-info { display: grid; gap: 2.5rem; margin-top: clamp(2.5rem, 6vw, 4rem); }
+.place-info h2 { font-size: 1.65rem; margin-bottom: 1rem; }
+.local-tip { margin: 1.75rem 0 0; padding: 1.2rem 1.4rem; background: var(--panel); border-radius: var(--radius-small); }
+.local-tip strong { display: block; font-family: var(--display); color: var(--heading); }
+.facts div { padding-block: 1.1rem; border-top: 1px solid var(--line); }
+.after { margin-top: 3rem; }
+.checked { color: var(--muted); }
+.tip-list { margin-top: 2.5rem; }
+.tip-list section { display: grid; gap: 0.75rem 3rem; padding-block: 1.75rem; border-top: 1px solid var(--line); }
+.tip-list h2 { font-size: 1.4rem; }
+.tip-list ul { display: grid; gap: 0.8rem; max-width: 68ch; }
+.tip-list div > p { margin: 1rem 0 0; }
+.tip-faq { padding-block: 2.5rem; }
+.tip-faq h2 { margin-bottom: 1.25rem; }
+.tip-faq .faq { max-width: 820px; }
+@media (min-width: 900px) {
+  .place-info { grid-template-columns: 1.1fr 1fr; gap: 4rem; }
+  .tip-list section { grid-template-columns: 17rem 1fr; }
+}
+.lead + .tour-grid { margin-top: 2.25rem; }
+/* Tall photos keep their top part, so the lighthouse and the standing Buddha are not cut off */
+.places .card-photo img, .place-top img, .gallery img { object-position: 50% 22%; }
+/* A soft edge keeps map labels readable where they cross a route */
+.route text { paint-order: stroke; stroke: color-mix(in oklab, var(--primary) 88%, #fff); stroke-width: 5px; stroke-linejoin: round; }
+.booking .route text { stroke: var(--panel); stroke-width: 7px; }

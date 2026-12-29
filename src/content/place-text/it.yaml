@@ -1,0 +1,90 @@
+sigiriya:
+  title: Sigiriya
+  seoTitle: "Guida a Sigiriya: salita, periodo migliore e consigli"
+  seoDescription: "Organizzate la visita alla rocca di Sigiriya: cosa vedere, quando salire, quanto restare e come arrivare da Kandy o Colombo."
+  summary: Un palazzo in cima a una rocca, 180 metri sopra la foresta.
+  body: Nel V secolo il re Kashyapa costruì il suo palazzo su questa rocca, con giardini d'acqua ai suoi piedi. Oggi si sale accanto agli affreschi e tra due enormi zampe di leone fino alle rovine. È il luogo più famoso dell'isola, e lo merita.
+  see:
+    - I giardini d'acqua e gli affreschi
+    - La Porta del Leone e la cima
+    - La rocca di Pidurangala, per la vista su Sigiriya
+    - Il tempio rupestre di Dambulla, a mezz'ora
+  when: Tutto l'anno. Da gennaio a settembre di solito è più asciutto.
+  stay: Una o due notti
+  reach: Circa 4 ore d'auto dall'aeroporto, 3 da Kandy
+  tip: Siate all'ingresso all'apertura. Alle dieci le scale sono già calde e affollate.
+polonnaruwa:
+  title: Polonnaruwa
+  seoTitle: "Guida a Polonnaruwa: rovine, Buddha e consigli"
+  seoDescription: "Visitate Polonnaruwa, capitale medievale: quali rovine vedere, quando andare, quanto tempo serve e perché girarla in bicicletta."
+  summary: Una capitale medievale da esplorare in bicicletta.
+  body: Polonnaruwa fu la capitale dell'isola dall'XI al XIII secolo. Palazzi, templi e santuari sorgono tra vecchi alberi e un enorme bacino. L'area è piana e tranquilla, ideale per spostarsi in bicicletta.
+  see:
+    - Gal Vihara, quattro Buddha scolpiti in un'unica parete di roccia
+    - Il Vatadage, un tempio rotondo con fini rilievi in pietra
+    - Le rovine del Palazzo Reale
+    - Il tramonto sul bacino Parakrama Samudra
+  when: Tutto l'anno. Da maggio a settembre è secco e caldo.
+  stay: Da mezza giornata a un giorno intero
+  reach: Circa un'ora e mezza d'auto da Sigiriya
+  tip: Portate i calzini. Nei santuari ci si toglie le scarpe, e a mezzogiorno la pietra scotta.
+kandy:
+  title: Kandy
+  seoTitle: "Guida a Kandy: tempio, lago e cosa vedere"
+  seoDescription: "Breve guida a Kandy scritta da chi ci vive: Tempio del Dente, lago, giardini di Peradeniya, la festa della Perahera e come arrivare."
+  summary: L'ultima capitale reale, attorno a un lago tra le colline.
+  body: Kandy rimase indipendente fino al 1815, molto dopo che gli europei avevano preso la costa. È ancora il più importante luogo di pellegrinaggio dell'isola, ed è la nostra città. Venite per il tempio e restate per i giardini, i mercati e le sere fresche.
+  see:
+    - Il Tempio del Dente
+    - Una passeggiata intorno al lago di Kandy
+    - Giardino botanico reale di Peradeniya
+    - L'Esala Perahera, una festa con danzatori ed elefanti a luglio o agosto
+  when: Tutto l'anno. Da gennaio ad aprile è più asciutto.
+  stay: Una o due notti
+  reach: Circa 3 ore d'auto dall'aeroporto
+  tip: Prenotate l'hotel con mesi di anticipo se volete venire durante la Perahera.
+ella:
+  title: Ella
+  seoTitle: "Guida a Ella: passeggiate, ponte e treno"
+  seoDescription: "Cosa fare a Ella: Nine Arch Bridge, Little Adam's Peak ed Ella Rock, con i mesi migliori, quanto restare e come arrivare."
+  summary: Un paesino di montagna con grandi panorami e passeggiate facili.
+  body: Ella è una strada vivace circondata da campi di tè e creste. I panorami più noti si raggiungono a piedi e l'aria è più fresca che sulla costa. È molto frequentata, perciò il momento migliore è il primo mattino.
+  see:
+    - Il Nine Arch Bridge
+    - Little Adam's Peak all'alba
+    - Ella Rock, un'escursione di mezza giornata
+    - Le cascate di Ravana
+  when: Da gennaio ad aprile per i cieli più limpidi
+  stay: Due notti
+  reach: Circa 6 ore d'auto dall'aeroporto, o in treno da Nanu Oya
+  tip: Alloggiate un po' fuori dalla via principale. È più tranquillo e il panorama è migliore.
+yala:
+  title: Yala
+  seoTitle: "Parco nazionale di Yala: leopardi e consigli"
+  seoDescription: "Organizzate un safari a Yala: quando vedere i leopardi, quando chiude il parco, quante uscite fare e dove dormire."
+  summary: Foresta secca, lagune e una delle più alte densità di leopardi al mondo.
+  body: A Yala si incontrano foresta, roccia e mare. I leopardi attirano tutta l'attenzione, ma ci vivono anche elefanti, coccodrilli, orsi labiati e centinaia di specie di uccelli. Il parco è frequentato, e un bravo autista che evita le code fa la differenza.
+  see:
+    - I leopardi sulle rocce di primo mattino
+    - Gli elefanti alle pozze d'acqua
+    - Gli orsi labiati, più visibili a maggio e giugno
+    - Bundala, un tranquillo parco di uccelli nelle vicinanze
+  when: Da febbraio a luglio. La zona principale di solito chiude per alcune settimane intorno a settembre.
+  stay: Una notte e due safari
+  reach: Circa 5 ore d'auto dall'aeroporto, da 2 a 3 da Ella
+  tip: Vestitevi con colori neutri e portate una sciarpa per la polvere.
+south-coast:
+  title: Galle e la costa sud
+  seoTitle: "Guida a Galle e alla costa sud: forte e spiagge"
+  seoDescription: "Il forte di Galle, Unawatuna, Mirissa e le spiagge in mezzo: cosa vedere, quando il mare è calmo, la stagione delle balene e come arrivare."
+  summary: Una città vecchia cinta da mura, poi una spiaggia dopo l'altra.
+  body: I portoghesi iniziarono il forte di Galle e gli olandesi costruirono gran parte di ciò che si vede oggi. Dentro si vive e si lavora ancora, e accanto si gioca a cricket. A est la costa è una fila di baie, dalla calma Unawatuna alle onde di Weligama.
+  see:
+    - Le mura e il faro di Galle
+    - Unawatuna e Jungle Beach
+    - Coconut Tree Hill a Mirissa
+    - Le balene al largo di Mirissa da novembre ad aprile
+  when: Da dicembre a marzo
+  stay: Da due a quattro notti
+  reach: Circa 3 ore d'auto dall'aeroporto
+  tip: Camminate sulle mura nell'ora prima del tramonto. I visitatori di giornata sono andati via e la pietra si è raffreddata.

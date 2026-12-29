@@ -1,26 +1,26 @@
 ella-3-day-tour:
   title: Ella en de bergen in 3 dagen
-  seoTitle: 3-daagse reis naar Ella vanuit Kandy
-  seoDescription: "Privéreis van 3 dagen naar Ella vanuit Kandy: theevelden, Nine Arch Bridge en Little Adam's Peak, met chauffeur-gids en vertrek vanaf je hotel."
+  seoTitle: Ella in 3 dagen vanaf de luchthaven van Colombo
+  seoDescription: "Privéreis van 3 dagen naar Ella vanaf de luchthaven van Colombo: theeland, Nine Arch Bridge en Little Adam's Peak, met chauffeur-gids."
   summary: Theevelden, de Nine Arch Bridge en zonsopgang op Little Adam's Peak.
-  overview: Vanuit Kandy klim je het koele theeland in en blijf je twee nachten in Ella, een klein bergdorp met mooie wandelingen. Je ziet de bekende uitzichten vroeg, voordat de dagjesmensen komen, en hebt rustige middagen voor de rest.
-  from: Kandy
+  overview: Vanaf de luchthaven gaat u direct het koele theeland in. U slaapt één nacht in Nuwara Eliya en één in Ella, een klein bergdorp met mooie wandelingen, en ziet de bekende uitzichten vroeg, voordat de dagbezoekers komen.
+  from: Luchthaven Katunayake (CMB)
   highlights:
     - Nine Arch Bridge, op tijd voor een trein als die rijdt
     - Zonsopgang op Little Adam's Peak
     - Een werkende theefabriek en daarna een verse kop thee
     - De Ravana-waterval op de terugweg
   itinerary:
-    - title: Van Kandy naar Ella door het theeland
-      details: Ophalen na het ontbijt. We bezoeken een theefabriek, lunchen in Nuwara Eliya en rijden door naar Ella. Als de bergtrein rijdt en er plaats is, kun je het laatste stuk per trein doen terwijl je gids de bagage over de weg brengt.
-    - title: Little Adam's Peak en Nine Arch Bridge
-      details: Een makkelijke wandeling bij zonsopgang, zo'n 45 minuten per kant, daarna ontbijt. Later lopen we naar de brug en wachten we met een kokosnoot op de trein. De middag is voor jou.
-    - title: Ravana-waterval en terug
-      details: Een stop bij de waterval en dan terug naar Kandy. Ga je liever door naar de zuidkust? Vraag het, dan zetten we je daar af.
+    - title: Van de luchthaven naar Nuwara Eliya
+      details: We halen u op van luchthaven Katunayake en rijden de bergen in, ongeveer 4,5 uur plus een lunchstop. 's Middags bezoeken we een theefabriek. Overnachting in Nuwara Eliya.
+    - title: Naar Ella en de Nine Arch Bridge
+      details: Als er plaats is, neemt u de bergtrein van Nanu Oya naar Ella terwijl uw gids de bagage over de weg brengt. 's Middags lopen we naar de brug en wachten we met een kokosnoot op een trein. Overnachting in Ella.
+    - title: Little Adam's Peak en terug
+      details: Een makkelijke wandeling bij zonsopkomst, ongeveer 45 minuten per kant, en dan ontbijt. We stoppen bij de Ravana-watervallen en rijden in ongeveer 6 uur terug naar de luchthaven. U kunt ook doorreizen naar Yala of de zuidkust.
   included:
     - Privéauto met airco
     - Engelssprekende chauffeur-gids
-    - Ophalen en terugbrengen naar je hotel
+    - Vervoer van en naar de luchthaven
     - Bezoek aan een theefabriek
     - Flessenwater
   excluded:
@@ -32,31 +32,32 @@ ella-3-day-tour:
       a: Little Adam's Peak is een rustig pad met treden vlak voor de top. De meeste kinderen en grootouders redden het prima.
     - q: Is het koud in Ella?
       a: De avonden zijn fris, en in Nuwara Eliya nog frisser. Neem een licht jasje en schoenen met grip mee.
-    - q: Kunnen we vertrekken vanuit Colombo of Negombo?
-      a: Ja. Dat is op dag één een paar uur extra rijden; we geven je een prijs op basis van je data.
+    - &a1
+      q: Kunt u ons ook bij een hotel ophalen?
+      a: Ja. Colombo en Negombo liggen dicht bij de luchthaven, en we kunnen ook in Kandy of op een andere plek op uw route beginnen.
   photoAlts:
     - Blauwe trein op de Nine Arch Bridge bij Ella
     - Groene heuvels rond Ella
     - Theeplantage in de bergen van Sri Lanka
 sigiriya-dambulla-day-trip:
   title: Dagtocht naar Sigiriya en Dambulla
-  seoTitle: Dagtocht Sigiriya en Dambulla vanuit Kandy
-  seoDescription: Privédagtocht vanuit Kandy naar de rotsvesting Sigiriya en de grottempel van Dambulla, met vroeg vertrek, chauffeur-gids en ophalen bij je hotel.
-  summary: Vroeg de rotsvesting op, daarna de beschilderde grotten van Dambulla.
-  overview: Twee van de bekendste historische plekken van Sri Lanka op één goed ingedeelde dag. We vertrekken vroeg uit Kandy, zodat je Sigiriya in de koele ochtend beklimt, en bewaren de schaduwrijke grotten van Dambulla voor de middag.
-  from: Kandy
+  seoTitle: Sigiriya en Dambulla in één dag vanaf de luchthaven van Colombo
+  seoDescription: Privé dagtocht vanaf de luchthaven van Colombo naar de rotsvesting Sigiriya en de grottempel van Dambulla, met vroege start en chauffeur-gids.
+  summary: Beklim 's ochtends de rotsvesting en bekijk daarna de beschilderde grotten van Dambulla.
+  overview: Twee van de bekendste historische plaatsen van Sri Lanka op één volle dag. We beginnen vroeg, want de rit duurt ongeveer 4 uur per richting. Klimt u liever in de koelte van de vroege ochtend, voeg dan een nacht bij Sigiriya toe.
+  from: Luchthaven Katunayake (CMB)
   highlights:
     - De klim naar de ruïnes van het koninklijk paleis op Sigiriya
     - De frescogalerij en de Leeuwenpoort
     - Vijf beschilderde grotten vol Boeddhabeelden in Dambulla
     - Een lunch van rijst met curry tussendoor
   itinerary:
-    - title: Vroeg op pad, twee hoogtepunten, terug voor het avondeten
-      details: Ophalen rond 5.30 uur, met een ontbijtstop onderweg. We zijn 's ochtends bij Sigiriya en nemen twee tot drie uur voor de tuinen en de klim. Na de lunch bezoeken we de grottempel van Dambulla. Vroeg in de avond ben je terug in Kandy.
+    - title: Vroege start, twee hoogtepunten, 's avonds terug
+      details: Ophalen in Katunayake rond 5.00 uur, met een ontbijtstop onderweg. Rond 9.00 uur zijn we in Sigiriya en nemen we twee tot drie uur voor de tuinen en de klim. Na de lunch bezoeken we de grottempel van Dambulla en rond 19.00 uur zijn we terug op de luchthaven.
   included:
     - Privéauto met airco
     - Engelssprekende chauffeur-gids
-    - Ophalen en terugbrengen naar je hotel
+    - Vervoer van en naar de luchthaven
     - Flessenwater
   excluded:
     - Toegang tot Sigiriya en Dambulla
@@ -74,23 +75,23 @@ sigiriya-dambulla-day-trip:
     - Geschilderde Boeddhafiguren op een tempelmuur
 yala-safari:
   title: Luipaardsafari in Yala, 2 dagen
-  seoTitle: Yala-safari, 2 dagen vanuit Ella
-  seoDescription: Privésafari van 2 dagen in Yala vanuit Ella met twee ritten, een jeep met spoorzoeker en ophalen bij je hotel. Zoek luipaarden, olifanten en krokodillen.
+  seoTitle: Yala-safari, 2 dagen vanaf de luchthaven van Colombo
+  seoDescription: Privésafari van 2 dagen in Yala vanaf de luchthaven van Colombo, met twee ritten, jeep en spoorzoeker. Luipaarden, olifanten en krokodillen.
   summary: Twee ritten door luipaardgebied, één bij schemering en één bij zonsopgang.
   overview: Yala is een van de beste plekken ter wereld om luipaarden te zoeken, en met twee ritten is je kans veel groter dan met één. We slapen dicht bij het park, zodat je bij de poort staat als die opengaat.
-  from: Ella
+  from: Luchthaven Katunayake (CMB)
   highlights:
     - Eén middagrit en één rit bij zonsopgang
     - Olifanten, krokodillen, lippenberen en meer dan 200 vogelsoorten
     - Een privéjeep, nooit gedeeld met een andere groep
     - Een nacht dicht bij de ingang van het park
   itinerary:
-    - title: Naar het droge zuiden, eerste safari
-      details: "'s Ochtends ophalen in Ella en twee tot drie uur rijden naar Tissamaharama. Lunch, rust en dan een middagrit door het park tot sluitingstijd."
+    - title: Van de luchthaven naar het droge zuiden, eerste safari
+      details: We vertrekken rond 7.00 uur uit Katunayake en rijden over de snelweg naar het zuiden, ongeveer 5 uur naar Tissamaharama. Lunch, rust en dan een middagrit in het park tot sluitingstijd.
     - title: Safari bij zonsopgang
-      details: We vertrekken voor zonsopgang met een ontbijtpakket en staan bij de poort als die opengaat. Daarna ga je terug naar Ella of door naar de stranden in het zuiden.
+      details: We vertrekken voor zonsopkomst met een ontbijtpakket en staan bij de poort als die opengaat. Daarna gaan we terug naar de luchthaven, of reist u door naar Ella of de stranden van de zuidkust.
   included:
-    - Privévervoer vanuit Ella
+    - Privévervoer van en naar de luchthaven
     - Privéjeep met spoorzoeker voor twee ritten
     - Ontbijtpakket op dag twee
     - Flessenwater
@@ -109,3 +110,122 @@ yala-safari:
     - Luipaard steekt een zandpad over
     - Twee olifanten in ondiep water
     - Safariwagen onder een brede boom
+kandy-day-trip:
+  title: Dagtour Kandy
+  seoTitle: Dagtour Kandy met de Tempel van de Tand
+  seoDescription: "Privé dagtocht naar Kandy vanaf de luchthaven van Colombo: Tempel van de Tand, meer en tuinen van Peradeniya, met lokale chauffeur-gids."
+  summary: De Tempel van de Tand, het meer en de grote tuinen, zonder haast.
+  overview: Kandy was de laatste koninklijke hoofdstad van Sri Lanka en voelt nog steeds als het hart van het eiland. Wij wonen hier en laten u onze eigen stad zien, van de tempel tot de plek waar wij onze lunch kopen.
+  from: Luchthaven Katunayake (CMB)
+  highlights:
+    - De Tempel van de Tand
+    - Koninklijke Botanische Tuinen in Peradeniya
+    - Het uitzicht over het meer en de stad
+    - De centrale markt, met fruit om te proeven
+  itinerary:
+    - title: Van de luchthaven naar Kandy en terug
+      details: Ophalen in Katunayake rond 7.00 uur en ongeveer 3 uur naar Kandy. We bezoeken de tuinen, de markt en de tempel, lunchen en rijden naar het uitzichtpunt boven het meer. We vertrekken rond 16.30 uur en zijn rond 19.30 uur op de luchthaven. Overnacht u in Kandy, dan kunt u de avondceremonie zien.
+  included:
+    - Privéauto met airco
+    - Engelssprekende chauffeur-gids
+    - Vervoer van en naar de luchthaven
+    - Flessenwater
+  excluded:
+    - Toegang tot de tempel en de tuinen
+    - Maaltijden
+  faqs:
+    - q: Wat draag ik in de tempel?
+      a: Bedek schouders en knieën. Wit of lichte kleuren zijn traditie. Schoenen en hoeden blijven bij de ingang.
+    - q: Zien we de heilige tand?
+      a: Nee, die ligt in een gouden schrijn. Tijdens de ceremonie kunt u langs de open deur van de kamer lopen.
+  photoAlts:
+    - Tempel van de Tand in Kandy onder een bewolkte lucht
+    - Het meer van Kandy met huizen op de groene helling
+    - De achthoekige toren van de tempel aan de gracht
+south-coast-3-day:
+  title: Galle en de zuidkust, 3 dagen
+  seoTitle: Driedaagse reis naar Galle en Mirissa
+  seoDescription: Privéreis van 3 dagen vanaf de luchthaven van Colombo naar Galle Fort en Mirissa, met strand en walvissen in het seizoen. Met chauffeur-gids.
+  summary: Galle Fort, stranden met palmen en walvissen in het seizoen.
+  overview: Een rustig begin of einde van uw reis. U loopt in het avondlicht over de muren van Galle Fort, brengt een hele dag aan zee door in Mirissa en gaat in het seizoen op zoek naar walvissen.
+  from: Luchthaven Katunayake (CMB)
+  highlights:
+    - Zonsondergang op de muren van Galle Fort
+    - Een vrije dag op de stranden rond Mirissa
+    - Walvissen kijken van november tot en met april
+    - Coconut Tree Hill in de vroege ochtend
+  itinerary:
+    - title: Van de luchthaven naar Galle
+      details: We halen u op van luchthaven Katunayake en nemen de snelweg, ongeveer 3 uur naar Galle. We verkennen de straatjes van het fort, lunchen en lopen bij zonsondergang over de muren. Overnachting in of bij Galle.
+    - title: Walvissen of een rustige dag in Mirissa
+      details: Van november tot en met april kunt u vroeg mee met een boot om walvissen te zoeken. In andere maanden slaapt u uit en geniet u van een beschut strand. Overnachting in Mirissa.
+    - title: Palmen, nog één keer zwemmen en terug
+      details: Coconut Tree Hill voor het ontbijt, tijd om te zwemmen en dan ongeveer 3,5 uur terug naar de luchthaven. We kunnen ook doorrijden naar Yala of Ella.
+  included:
+    - Privéauto met airco
+    - Engelssprekende chauffeur-gids
+    - Vervoer van en naar de luchthaven
+    - Wandeling door Galle Fort
+    - Flessenwater
+  excluded:
+    - Hotelkamers (we kunnen ze voor je boeken)
+    - Boottickets voor de walvissen
+    - Lunch en diner
+  faqs:
+    - q: Zien we walvissen?
+      a: Vaak, maar het is nooit zeker. December tot en met april zijn de beste maanden. We kiezen boten die afstand houden van de dieren.
+    - q: Kunnen we het hele jaar zwemmen?
+      a: De zee is het kalmst van december tot en met maart. Van mei tot en met september kunnen golven en stroming sterk zijn. Vraag ons welk strand veilig is.
+    - *a1
+  photoAlts:
+    - Palmbomen boven de blauwe zee bij Mirissa
+    - Witte vuurtoren achter palmen in Galle Fort
+    - Steltvissers op een strand aan de zuidkust
+sri-lanka-8-day-tour:
+  title: Sri Lanka in 8 dagen
+  seoTitle: Rondreis Sri Lanka, 8 dagen
+  seoDescription: Privérondreis van 8 dagen langs Sigiriya, Polonnaruwa, Kandy, Ella, Yala en Galle. Eén chauffeur-gids, één auto en geen gehaaste dagen.
+  summary: Oude steden, theeheuvels, een luipaardsafari en de kust in één ronde.
+  overview: Dit is de reis die we aanraden als iemand van alles wat wil. Een ronde vanaf de luchthaven, met drie nachten bij Sigiriya en twee in Ella, zodat u niet elke ochtend hoeft in te pakken. Elke dag is aan te passen.
+  from: Luchthaven Katunayake (CMB)
+  highlights:
+    - Sigiriya, Polonnaruwa en Kandy, drie plaatsen op de Werelderfgoedlijst van UNESCO
+    - Theeland en de Nine Arch Bridge
+    - Een middagsafari in Yala
+    - Galle Fort op de laatste dag
+  itinerary:
+    - title: Van de luchthaven naar Sigiriya
+      details: We halen u op in de aankomsthal van Katunayake en rijden ongeveer 4 uur naar Sigiriya. Daarna rust u uit bij het zwembad of wandelt u door het dorp.
+    - title: Sigiriya en Dambulla
+      details: Vroeg de rots op, een lange lunch en daarna de beschilderde grotten.
+    - title: Polonnaruwa
+      details: Verken de ruïnes met de fiets of de auto. In de droge maanden kan er 's middags een olifantensafari bij.
+    - title: Kandy
+      details: Naar het zuiden met een stop bij een kruidentuin. 's Avonds de ceremonie in de Tempel van de Tand.
+    - title: Door het theeland naar Ella
+      details: Bezoek aan een theefabriek en lunch in Nuwara Eliya. Als er plaats is, neemt u de bergtrein van Nanu Oya naar Ella.
+    - title: Ella
+      details: Zonsopkomst op Little Adam's Peak, de Nine Arch Bridge en een vrije middag.
+    - title: Safari in Yala
+      details: We dalen af naar het droge zuiden en zoeken 's middags in het park naar luipaarden en olifanten.
+    - title: Galle en naar huis
+      details: Langs de kust naar Galle Fort en dan over de snelweg naar de luchthaven. Vliegt u later, blijf dan nog een nacht aan zee.
+  included:
+    - Privéauto met airco
+    - Engelssprekende chauffeur-gids
+    - Vervoer van en naar de luchthaven
+    - Privé safari-jeep in Yala
+    - Flessenwater
+  excluded:
+    - Hotelkamers (we kunnen ze voor je boeken)
+    - Trein- en toegangskaartjes
+    - Lunch en diner
+  faqs:
+    - q: Kan de reis langer of korter?
+      a: Ja. Met tien dagen heeft u tijd voor het strand, en zes dagen kan als u Polonnaruwa en Yala overslaat.
+    - q: Welke hotels gebruiken jullie?
+      a: U kiest het niveau, van familiepension tot boetiekhotel. We sturen opties mee met uw plan.
+  photoAlts:
+    - Ronde stenen tempel in de oude stad Polonnaruwa
+    - Staande Boeddha, uit de rots gehouwen in Gal Vihara
+    - Passagier in de deur van de bergtrein

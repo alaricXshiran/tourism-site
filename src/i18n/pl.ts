@@ -4,6 +4,8 @@ export default {
   skip: 'Przejdź do treści',
   nav: {
     tours: 'Wycieczki',
+    places: 'Miejsca',
+    tips: 'Porady',
     plan: 'Zaplanuj podróż',
     about: 'O nas',
     contact: 'Kontakt',
@@ -26,18 +28,22 @@ export default {
     culture: 'Kultura',
     nature: 'Przyroda',
     wildlife: 'Dzikie zwierzęta',
+    beach: 'Plaża',
   },
   home: {
     seoTitle: 'Prywatne wycieczki po Sri Lance z lokalnym przewodnikiem',
-    seoDescription: 'Prywatne wycieczki do Elli, Sigiriyi i Yala z lokalnym kierowcą-przewodnikiem i odbiorem z hotelu. Zaplanuj podróż po Sri Lance na WhatsAppie.',
+    seoDescription: 'Prywatne wycieczki do Elli, Sigiriyi i Yali z miejscowym kierowcą-przewodnikiem i odbiorem z lotniska. Zaplanuj podróż na Sri Lankę przez WhatsApp.',
     h1: 'Poznaj Sri Lankę z kimś, kto tu dorastał',
-    intro: 'Prywatne wycieczki z lokalnym kierowcą-przewodnikiem, spod drzwi hotelu i we własnym tempie.',
+    intro: 'Prywatne wycieczki z miejscowym kierowcą-przewodnikiem, z lotniska i z powrotem, we własnym tempie.',
     seeTours: 'Zobacz wycieczki',
     toursTitle: 'Trzy dobre sposoby na początek',
     toursIntro: 'Wybierz jedną albo połącz je w dłuższą podróż.',
     allTours: 'Porównaj wszystkie wycieczki',
     mapTitle: 'Góry, ruiny i lamparty na jednej małej wyspie',
     mapIntro: 'Wybierz wycieczkę, aby zobaczyć trasę.',
+    placesTitle: 'Dokąd można pojechać',
+    placesIntro: 'Sześć miejsc, wokół których zwykle układa się pierwszą podróż.',
+    placesLink: 'Zobacz wszystkie miejsca',
     whyTitle: 'Co daje prywatna wycieczka',
     why: [
       ['Jeden przewodnik przez całą drogę', 'Osoba, która odbiera Cię pierwszego dnia, pożegna Cię też na końcu.'],
@@ -45,7 +51,7 @@ export default {
         'Własny samochód',
         'Klimatyzowany, tylko dla Twojej grupy i zawsze gotowy na postój na zdjęcie lub królewskiego kokosa.',
       ],
-      ['Odbiór z hotelu', 'Zaczynamy tam, gdzie nocujesz, więc nie trzeba o świcie szukać miejsca zbiórki.'],
+      ['Czekamy na lotnisku', 'Przewodnik czeka w hali przylotów w Katunayake z tabliczką z twoim nazwiskiem. Jesteś już w hotelu? Odbierzemy cię stamtąd.'],
       ['Elastyczny plan', 'Dłuższy sen albo zachwyt nad widokiem? Dopasujemy dzień do Ciebie.'],
     ],
     planTitle: 'Masz inny pomysł?',
@@ -67,7 +73,7 @@ export default {
   },
   tours: {
     seoTitle: 'Wycieczki po Sri Lance: Ella, Sigiriya i Yala',
-    seoDescription: 'Porównaj prywatne wycieczki po Sri Lance według długości i rodzaju: góry, starożytne miasta i safari z lampartami, z kierowcą-przewodnikiem.',
+    seoDescription: 'Porównaj prywatne wycieczki po Sri Lance według długości i rodzaju: góry, dawne miasta, plaże i safari, z kierowcą-przewodnikiem i odbiorem z lotniska.',
     h1: 'Wycieczki',
     intro: 'Każda wycieczka jest prywatna i można ją dopasować do Twoich potrzeb.',
     length: 'Długość',
@@ -115,7 +121,7 @@ export default {
       'Obserwowanie wielorybów',
     ],
     pickup: 'Skąd mamy Cię odebrać?',
-    pickupPlaceholder: 'Lotnisko w Kolombo lub Twój hotel',
+    pickupPlaceholder: 'Lotnisko Katunayake (CMB) lub twój hotel',
     notes: 'Coś jeszcze?',
     notesPlaceholder: 'Podróż z małym dzieckiem, kuchnia wegetariańska, rocznica…',
     preview: 'Twoja wiadomość',
@@ -188,6 +194,104 @@ export default {
     seoDescription: 'Fotografowie i licencje zdjęć użytych na tej stronie.',
     h1: 'Autorzy zdjęć',
     intro: 'Zdjęcia demonstracyjne pochodzą z Unsplash. Zostały zmniejszone, skompresowane i przycięte.',
+  },
+  guide: {
+    seoTitle: 'Co zobaczyć na Sri Lance',
+    seoDescription: 'Krótkie, praktyczne przewodniki: Kandy, Sigiriya, Polonnaruwa, Ella, Yala i południowe wybrzeże. Co zobaczyć, kiedy jechać i na jak długo.',
+    h1: 'Miejsca, które warto odwiedzić',
+    intro: 'Jak tam jest, ile czasu poświęcić i kiedy najlepiej pojechać.',
+    see: 'Co zobaczyć',
+    when: 'Kiedy jechać',
+    stay: 'Na jak długo',
+    reach: 'Dojazd',
+    tip: 'Nasza rada',
+    tours: 'Wycieczki w to miejsce',
+  },
+  tips: {
+    seoTitle: 'Sri Lanka, porady: wiza, pieniądze, pociągi',
+    seoDescription: 'Co warto wiedzieć przed podróżą na Sri Lankę: wiza i ETA, pieniądze, pociągi i drogi, pakowanie, zasady w świątyniach i zdrowie.',
+    h1: 'Przed podróżą',
+    intro: 'Praktyczne sprawy, o które goście pytają nas najczęściej.',
+    checked: 'Ostatnio sprawdzono',
+    official: 'Złóż wniosek na oficjalnej stronie ETA',
+    faqTitle: 'Częste pytania',
+    sections: [
+      {
+        title: 'Wiza i wjazd',
+        points: [
+          'Każdy odwiedzający musi przed przylotem uzyskać elektroniczne zezwolenie na podróż (ETA).',
+          'Od 25 maja 2026 r. turystyczna ETA na 30 dni jest bezpłatna dla obywateli 40 krajów, w tym Polski. Pozostali płacą opłatę.',
+          'Paszport powinien być ważny co najmniej 6 miesięcy od dnia przylotu.',
+        ],
+      },
+      {
+        title: 'Pieniądze',
+        points: [
+          'Walutą jest rupia lankijska (LKR). Hotele i większe restauracje przyjmują karty, ale w małych sklepach, tuk-tukach i na targach potrzebna jest gotówka.',
+          'W miastach łatwo znaleźć bankomat. Weź trochę rupii, zanim ruszysz do parków lub w góry.',
+          'Wiele restauracji dolicza 10% za obsługę. Jeśli nie, mile widziany jest napiwek około 10%.',
+        ],
+      },
+      {
+        title: 'Poruszanie się po kraju',
+        points: [
+          'Loty międzynarodowe lądują na lotnisku Bandaranaike (CMB) w Katunayake, około 35 km na północ od Kolombo. Tam zaczynają się wszystkie nasze wycieczki.',
+          'Odległości wydają się małe, ale drogi są powolne. Na trasę z Kandy do Elli z postojami potrzeba około 5–6 godzin.',
+          'Widokowy pociąg górski kursuje między Nanu Oya, blisko Nuwara Eliya, a Ellą. Linia z Kandy do Nanu Oya jest zamknięta od cyklonu z listopada 2025 r., więc ten odcinek pokonujemy samochodem.',
+          'Ustal cenę, zanim wsiądziesz do tuk-tuka, albo w większych miastach skorzystaj z aplikacji.',
+        ],
+      },
+      {
+        title: 'Co spakować',
+        points: [
+          'Lekkie ubrania i coś, co w świątyni zakryje ramiona i kolana.',
+          'Cienka kurtka do Elli i Nuwara Eliya, coś od deszczu i buty z dobrą podeszwą.',
+          'Krem z filtrem, środek na komary i adapter. Napięcie to 230 V, a gniazdka są zwykle typu G lub D.',
+        ],
+      },
+      {
+        title: 'Świątynie i zwyczaje',
+        points: [
+          'Zdejmij buty i nakrycie głowy oraz zakryj ramiona i kolana.',
+          'Nigdy nie pozuj tyłem do posągu Buddy. Brak szacunku dla wizerunków buddyjskich to poważne przestępstwo, a widoczny tatuaż z Buddą może sprawić kłopot na granicy.',
+          'W dni Poya, comiesięczne święto pełni księżyca, nie sprzedaje się alkoholu, a część firm jest zamknięta.',
+        ],
+      },
+      {
+        title: 'Zdrowie i bezpieczeństwo',
+        points: [
+          'Pij wodę butelkowaną lub filtrowaną i używaj środka na komary, bo denga występuje przez cały rok.',
+          'Co najmniej 8 tygodni przed wyjazdem zapytaj lekarza o szczepienia.',
+          'Zanim wejdziesz do morza, zapytaj na miejscu, bo prądy bywają silne. Pogotowie: 1990.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Ile dni potrzebuję?',
+        a: 'Osiem do dziesięciu dni wystarczy na dawne miasta, góry, safari i wybrzeże. Mając pięć dni, wybierz dwa regiony i ciesz się nimi.',
+      },
+      {
+        q: 'Który miesiąc jest najlepszy?',
+        a: 'Od grudnia do marca dobre są południe i zachód, a od kwietnia do września wschód. Zawsze któraś strona wyspy jest w sam raz.',
+      },
+      {
+        q: 'Czy Sri Lanka jest dobra dla dzieci?',
+        a: 'Tak. Najtrudniejsze są przejazdy, dlatego planujemy krótsze dni i hotele z basenem. Napisz, w jakim są wieku.',
+      },
+      {
+        q: 'Czy łatwo o jedzenie wegetariańskie?',
+        a: 'Bardzo. Zwykły ryż z curry to zawsze kilka dań z warzyw. W razie potrzeby poproś o mniej chili.',
+      },
+      {
+        q: 'Czy wszędzie potrzebny jest przewodnik?',
+        a: 'Nie. Miasta i plaże łatwo zwiedzać samemu. Przewodnik przydaje się najbardziej w dawnych miastach, w parkach i na długich trasach.',
+      },
+      {
+        q: 'Czy będę mieć internet?',
+        a: 'Tak. Na lotnisku kupisz turystyczną kartę SIM lub eSIM, a w miastach zasięg jest dobry. W parkach i górach bywają przerwy.',
+      },
+    ],
   },
   places: {
   },

@@ -1,0 +1,19 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import PlaceCard from '../../../components/PlaceCard.astro';
+import { ui } from '../../../i18n/ui';
+import { getPlaces } from '../../../lib/places';
+import { languagePaths } from '../../../lib/helpers';
+
+export const getStaticPaths = languagePaths;
+const { lang } = Astro.props;
+const t = ui[lang];
+const places = await getPlaces(lang);
+---
+<Layout lang={lang} title={t.guide.seoTitle} description={t.guide.seoDescription} path="places/">
+  <div class="wrap page">
+    <h1>{t.guide.h1}</h1>
+    <p class="lead">{t.guide.intro}</p>
+    <div class="tour-grid places">{places.map((place) => <PlaceCard place={place} lang={lang} level="h2" />)}</div>
+  </div>
+</Layout>

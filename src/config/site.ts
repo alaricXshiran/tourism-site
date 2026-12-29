@@ -38,6 +38,10 @@ export const rateSources = [
   'https://latest.currency-api.pages.dev/v1/currencies/usd.min.json',
 ];
 
+/** Travel tips page: change the date whenever you check the visa, train and safety facts again. */
+export const tipsChecked = '2026-12-29';
+export const etaWebsite = 'https://eta.gov.lk/';
+
 /**
  * GitHub Pages serves the site from /tourism-site.
  * On a client's own domain, set site to that domain and base to '/'.

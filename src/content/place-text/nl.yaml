@@ -1,0 +1,90 @@
+sigiriya:
+  title: Sigiriya
+  seoTitle: "Gids voor Sigiriya: klim, beste tijd en tips"
+  seoDescription: "Plan een bezoek aan de rotsvesting Sigiriya: wat u ziet, wanneer u klimt, hoelang u blijft en hoe u er komt vanuit Kandy of Colombo."
+  summary: Een paleis boven op een rots, 180 meter boven het bos.
+  body: In de 5e eeuw bouwde koning Kashyapa zijn paleis op deze rots, met watertuinen aan de voet. Nu klimt u langs fresco's en tussen twee enorme leeuwenpoten naar de ruïnes. Het is de beroemdste plek van het eiland, en dat is terecht.
+  see:
+    - De watertuinen en de fresco's
+    - De Leeuwenpoort en de top
+    - De Pidurangala-rots, voor het uitzicht op Sigiriya
+    - De grottempel van Dambulla, een half uur verderop
+  when: Het hele jaar. Januari tot en met september is meestal droger.
+  stay: Eén of twee nachten
+  reach: Ongeveer 4 uur met de auto vanaf de luchthaven, 3 vanuit Kandy
+  tip: Sta bij de poort als die opengaat. Om tien uur zijn de trappen al heet en druk.
+polonnaruwa:
+  title: Polonnaruwa
+  seoTitle: "Gids voor Polonnaruwa: ruïnes, Boeddha's en tips"
+  seoDescription: "Bezoek de middeleeuwse hoofdstad Polonnaruwa: welke ruïnes, wanneer, hoeveel tijd u nodig heeft en waarom de fiets ideaal is."
+  summary: Een middeleeuwse hoofdstad om per fiets te ontdekken.
+  body: Polonnaruwa was van de 11e tot de 13e eeuw de hoofdstad van het eiland. Paleizen, tempels en heiligdommen staan tussen oude bomen en een enorm stuwmeer. Het terrein is vlak en rustig genoeg om alles met de fiets te bekijken.
+  see:
+    - Gal Vihara, vier Boeddhabeelden uit één rotswand
+    - De Vatadage, een ronde tempel met fijn steenhouwwerk
+    - De ruïnes van het Koninklijk Paleis
+    - Zonsondergang over het stuwmeer Parakrama Samudra
+  when: Het hele jaar. Mei tot en met september is droog en heet.
+  stay: Een halve tot een hele dag
+  reach: Ongeveer anderhalf uur met de auto vanuit Sigiriya
+  tip: Draag sokken. Bij de heiligdommen gaan de schoenen uit, en de stenen worden rond het middaguur erg heet.
+kandy:
+  title: Kandy
+  seoTitle: "Gids voor Kandy: tempel, meer en bezienswaardigheden"
+  seoDescription: "Een korte gids voor Kandy van inwoners: de Tempel van de Tand, het meer, de tuinen van Peradeniya, het Perahera-festival en de reis erheen."
+  summary: De laatste koninklijke hoofdstad, rond een meer in de heuvels.
+  body: Kandy bleef onafhankelijk tot 1815, lang nadat Europese machten de kust hadden veroverd. Het is nog steeds het belangrijkste bedevaartsoord van het eiland, en onze thuisstad. Kom voor de tempel en blijf voor de tuinen, de markten en de koele avonden.
+  see:
+    - De Tempel van de Tand
+    - Een wandeling rond het meer van Kandy
+    - Koninklijke Botanische Tuinen in Peradeniya
+    - De Esala Perahera, een festival met dansers en olifanten in juli of augustus
+  when: Het hele jaar. Januari tot en met april is het droogst.
+  stay: Eén of twee nachten
+  reach: Ongeveer 3 uur met de auto vanaf de luchthaven
+  tip: Boek hotels maanden vooruit als u tijdens de Perahera wilt komen.
+ella:
+  title: Ella
+  seoTitle: "Gids voor Ella: wandelen, brug en trein"
+  seoDescription: "Wat te doen in Ella: Nine Arch Bridge, Little Adam's Peak en Ella Rock, met de beste maanden, hoelang u blijft en hoe u er komt."
+  summary: Een klein bergdorp met weidse uitzichten en makkelijke wandelingen.
+  body: Ella is één drukke straat tussen theevelden en bergkammen. De bekende uitzichten bereikt u te voet, en de lucht is koeler dan aan de kust. Het is populair, dus de vroege ochtend is het mooiste deel van de dag.
+  see:
+    - De Nine Arch Bridge
+    - Little Adam's Peak bij zonsopkomst
+    - Ella Rock, een wandeling van een halve dag
+    - De Ravana-watervallen
+  when: Januari tot en met april voor de helderste lucht
+  stay: Twee nachten
+  reach: Ongeveer 6 uur met de auto vanaf de luchthaven, of met de trein vanuit Nanu Oya
+  tip: Verblijf iets buiten de hoofdstraat. Het is er rustiger en het uitzicht is beter.
+yala:
+  title: Yala
+  seoTitle: "Nationaal park Yala: luipaarden en tips"
+  seoDescription: "Plan een safari in Yala: wanneer u luipaarden ziet, wanneer het park sluit, hoeveel ritten u maakt en waar u slaapt."
+  summary: Droog bos, lagunes en een van de hoogste dichtheden luipaarden ter wereld.
+  body: In Yala komen bos, rots en zee samen. De luipaarden krijgen alle aandacht, maar er leven ook olifanten, krokodillen, lippenberen en honderden soorten vogels. Het park is populair, dus een goede chauffeur die de rijen vermijdt maakt echt verschil.
+  see:
+    - Luipaarden op de rotsen in de vroege ochtend
+    - Olifanten bij de drinkplaatsen
+    - Lippenberen, het vaakst te zien in mei en juni
+    - Bundala, een rustig vogelpark in de buurt
+  when: Februari tot en met juli. Het hoofddeel sluit meestal enkele weken rond september.
+  stay: Eén nacht en twee safari's
+  reach: Ongeveer 5 uur met de auto vanaf de luchthaven, 2 tot 3 vanuit Ella
+  tip: Draag onopvallende kleuren en neem een sjaal mee tegen het stof.
+south-coast:
+  title: Galle en de zuidkust
+  seoTitle: "Gids voor Galle en de zuidkust: fort en stranden"
+  seoDescription: "Galle Fort, Unawatuna, Mirissa en de stranden ertussen: wat u ziet, wanneer de zee kalm is, het walvisseizoen en hoe u er komt."
+  summary: Een ommuurde oude stad, en dan het ene strand na het andere.
+  body: De Portugezen begonnen het fort van Galle en de Nederlanders bouwden het meeste van wat u nu ziet. Er wordt nog steeds gewoond en gewerkt, en ernaast wordt cricket gespeeld. Ten oosten van de stad volgt baai op baai, van het kalme Unawatuna tot de golven van Weligama.
+  see:
+    - De muren en de vuurtoren van Galle Fort
+    - Unawatuna en Jungle Beach
+    - Coconut Tree Hill in Mirissa
+    - Walvissen bij Mirissa van november tot en met april
+  when: December tot en met maart
+  stay: Twee tot vier nachten
+  reach: Ongeveer 3 uur met de auto vanaf de luchthaven
+  tip: Loop in het uur voor zonsondergang over de muren. De dagbezoekers zijn weg en de stenen zijn afgekoeld.

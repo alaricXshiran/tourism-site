@@ -8,13 +8,17 @@ const { tours, label, lang } = Astro.props;
 const places = ui[lang].places;
 
 // Labels that would collide with a neighbour go to the left of their dot.
-const leftSide = ['Dambulla', 'Nuwara Eliya', 'Tissamaharama', 'Kandy'];
+const leftSide = ['Katunayake', 'Dambulla', 'Nuwara Eliya', 'Tissamaharama', 'Galle'];
+const goesLeft = (name: string, tour: Tour) =>
+  leftSide.includes(name) ||
+  (name === 'Kandy' && tour.data.stops.length > 2) ||
+  (name === 'Sigiriya' && tour.data.stops.some((s) => s.name === 'Polonnaruwa'));
 const routes = tours.map((tour) => ({
   id: tour.id,
-  points: tour.data.stops.map((s) => ({ name: s.name, xy: project(s.at) })),
+  points: tour.data.stops.map((s) => ({ name: s.name, xy: project(s.at), left: goesLeft(s.name, tour) })),
 }));
 ---
-<svg class="map" viewBox="0 0 500 812" role="img" aria-label={label}>
+<svg class="map" viewBox="-110 0 610 812" role="img" aria-label={label}>
   <path class="map-island" d={island} />
   {routes.map((r, i) => (
     <g class:list={['route', { active: i === 0 }]} data-route={r.id}>
@@ -22,7 +26,7 @@ const routes = tours.map((tour) => ({
       {r.points.map((p) => (
         <>
           <circle cx={p.xy[0]} cy={p.xy[1]} r="7" />
-          <text x={p.xy[0] + (leftSide.includes(p.name) ? -15 : 15)} y={p.xy[1] + 7} text-anchor={leftSide.includes(p.name) ? 'end' : 'start'}>{places[p.name] ?? p.name}</text>
+          <text x={p.xy[0] + (p.left ? -15 : 15)} y={p.xy[1] + 7} text-anchor={p.left ? 'end' : 'start'}>{places[p.name] ?? p.name}</text>
         </>
       ))}
     </g>

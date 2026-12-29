@@ -1,0 +1,65 @@
+---
+import { getImage, Picture } from 'astro:assets';
+import Layout from '../../../layouts/Layout.astro';
+import Icon from '../../../components/Icon.astro';
+import TourCard from '../../../components/TourCard.astro';
+import WhatsAppButton from '../../../components/WhatsAppButton.astro';
+import { hosting } from '../../../config/site';
+import { ui } from '../../../i18n/ui';
+import { getPlaces } from '../../../lib/places';
+import { getTours } from '../../../lib/tours';
+import { languagePaths, link } from '../../../lib/helpers';
+
+export async function getStaticPaths() {
+  const pages = await Promise.all(languagePaths().map(async ({ params, props }) =>
+    (await getPlaces(props.lang)).map((place) => ({ params: { ...params, slug: place.id }, props: { ...props, place } }))));
+  return pages.flat();
+}
+const { lang, place } = Astro.props;
+const t = ui[lang];
+const { data, text } = place;
+const tours = (await getTours(lang)).filter((tour) => data.tours.some((x) => x.id === tour.id));
+const og = await getImage({ src: data.photo, width: 1200, height: 630, fit: 'cover', format: 'jpg' });
+const full = (p: string) => new URL(p, hosting.site).href;
+const url = full(link(lang, `places/${place.id}/`));
+const facts = [[t.guide.when, text.when], [t.guide.stay, text.stay], [t.guide.reach, text.reach]];
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'TouristDestination', name: text.title, description: text.seoDescription, url, image: full(og.src) },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: t.nav.places, item: full(link(lang, 'places/')) },
+        { '@type': 'ListItem', position: 2, name: text.title, item: url },
+      ],
+    },
+  ],
+};
+---
+<Layout lang={lang} title={text.seoTitle} description={text.seoDescription} path={`places/${place.id}/`} image={og.src} schema={schema}>
+  <article class="wrap page">
+    <p class="crumb"><a href={link(lang, 'places/')}>{t.nav.places}</a></p>
+    <div class="about-top place-top">
+      <div>
+        <h1>{text.title}</h1>
+        <p class="lead">{text.summary}</p>
+        <p>{text.body}</p>
+      </div>
+      <Picture src={data.photo} alt="" formats={['avif', 'webp']} widths={[480, 800, 1100]} sizes="(min-width: 900px) 540px, 100vw" loading="eager" fetchpriority="high" quality={60} />
+    </div>
+    <div class="place-info">
+      <section>
+        <h2>{t.guide.see}</h2>
+        <ul class="ticks">{text.see.map((x) => <li><Icon name="check" />{x}</li>)}</ul>
+        <p class="local-tip"><strong>{t.guide.tip}</strong> {text.tip}</p>
+      </section>
+      <dl class="facts">{facts.map(([k, v]) => <div><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
+    </div>
+    <section class="related">
+      <h2>{t.guide.tours}</h2>
+      <div class="tour-grid two">{tours.map((tour) => <TourCard tour={tour} lang={lang} />)}</div>
+    </section>
+    <p class="after"><WhatsAppButton message={t.wa.general} label={t.wa.chat} /></p>
+  </article>
+</Layout>

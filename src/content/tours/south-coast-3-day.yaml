@@ -1,0 +1,12 @@
+order: 5
+days: 3
+priceFrom: 170
+type: beach
+photos:
+  - ../../assets/photos/mirissa.jpg
+  - ../../assets/photos/galle-lighthouse.jpg
+  - ../../assets/photos/stilt-fishermen.jpg
+stops:
+  - { name: Katunayake, at: [79.8841, 7.1808] }
+  - { name: Galle, at: [80.217, 6.0267] }
+  - { name: Mirissa, at: [80.4584, 5.9483] }

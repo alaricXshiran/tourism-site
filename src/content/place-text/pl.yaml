@@ -1,0 +1,90 @@
+sigiriya:
+  title: Sigiriya
+  seoTitle: "Sigiriya, przewodnik: wejście, pora roku, porady"
+  seoDescription: "Zaplanuj wizytę na skale Sigiriya: co zobaczyć, kiedy wchodzić, na jak długo przyjechać i jak dotrzeć z Kandy lub Kolombo."
+  summary: Pałac na szczycie skały, 180 metrów nad lasem.
+  body: W V wieku król Kaśjapa zbudował na tej skale pałac, a u jej stóp ogrody wodne. Dziś do ruin wchodzi się obok fresków i między dwiema ogromnymi lwimi łapami. To najsłynniejsze miejsce na wyspie i w pełni na to zasługuje.
+  see:
+    - Ogrody wodne i freski
+    - Lwia Brama i szczyt
+    - Skała Pidurangala z widokiem na Sigiriyę
+    - Świątynia jaskiniowa w Dambulli, pół godziny drogi stąd
+  when: Cały rok. Od stycznia do września jest zwykle bardziej sucho.
+  stay: Jedna lub dwie noce
+  reach: Około 4 godzin samochodem z lotniska, 3 z Kandy
+  tip: Bądź przy bramie na otwarcie. O dziesiątej schody są już gorące i zatłoczone.
+polonnaruwa:
+  title: Polonnaruwa
+  seoTitle: "Polonnaruwa, przewodnik: ruiny, posągi i porady"
+  seoDescription: "Odwiedź średniowieczną stolicę Polonnaruwa: które ruiny zobaczyć, kiedy jechać, ile czasu potrzeba i dlaczego warto wziąć rower."
+  summary: Średniowieczna stolica, którą zwiedzisz na rowerze.
+  body: Polonnaruwa była stolicą wyspy od XI do XIII wieku. Pałace, świątynie i kapliczki stoją wśród starych drzew nad ogromnym zbiornikiem. Teren jest płaski i spokojny, w sam raz na rower.
+  see:
+    - Gal Vihara, cztery postacie Buddy wykute w jednej ścianie skalnej
+    - Vatadage, okrągła świątynia z pięknymi rzeźbami
+    - Ruiny Pałacu Królewskiego
+    - Zachód słońca nad zbiornikiem Parakrama Samudra
+  when: Cały rok. Od maja do września jest sucho i gorąco.
+  stay: Od pół dnia do całego dnia
+  reach: Około 1,5 godziny samochodem z Sigiriyi
+  tip: Weź skarpetki. Przy kapliczkach zdejmuje się buty, a kamień w południe bardzo się nagrzewa.
+kandy:
+  title: Kandy
+  seoTitle: "Kandy, przewodnik: świątynia, jezioro i atrakcje"
+  seoDescription: "Krótki przewodnik mieszkańców po Kandy: Świątynia Zęba, jezioro, ogrody Peradeniya, święto Perahera i dojazd."
+  summary: Ostatnia królewska stolica, nad jeziorem wśród wzgórz.
+  body: Kandy było niezależne do 1815 roku, długo po tym, jak Europejczycy zajęli wybrzeże. Wciąż jest najważniejszym miejscem pielgrzymek na wyspie i naszym rodzinnym miastem. Przyjedź dla świątyni, a zostań dla ogrodów, targów i chłodnych wieczorów.
+  see:
+    - Świątynia Zęba
+    - Spacer wokół jeziora w Kandy
+    - Królewskie Ogrody Botaniczne w Peradeniya
+    - Esala Perahera, święto z tancerzami i słoniami w lipcu lub sierpniu
+  when: Cały rok. Najbardziej sucho jest od stycznia do kwietnia.
+  stay: Jedna lub dwie noce
+  reach: Około 3 godzin samochodem z lotniska
+  tip: Jeśli chcesz przyjechać na Peraherę, zarezerwuj hotel wiele miesięcy wcześniej.
+ella:
+  title: Ella
+  seoTitle: "Ella, przewodnik: spacery, most i pociąg"
+  seoDescription: "Co robić w Elli: most Nine Arch, Little Adam's Peak i Ella Rock, a także najlepsze miesiące, długość pobytu i dojazd."
+  summary: Małe górskie miasteczko z wielkimi widokami i łatwymi szlakami.
+  body: Ella to jedna ruchliwa ulica wśród pól herbaty i grzbietów gór. Do znanych punktów widokowych dojdziesz pieszo, a powietrze jest chłodniejsze niż na wybrzeżu. Miejsce jest popularne, więc najlepszy jest wczesny ranek.
+  see:
+    - Most Nine Arch
+    - Little Adam's Peak o wschodzie słońca
+    - Ella Rock, wędrówka na pół dnia
+    - Wodospad Ravana
+  when: Od stycznia do kwietnia, gdy niebo jest najczystsze
+  stay: Dwie noce
+  reach: Około 6 godzin samochodem z lotniska lub pociągiem z Nanu Oya
+  tip: Zatrzymaj się trochę dalej od głównej ulicy. Jest ciszej, a widoki są lepsze.
+yala:
+  title: Yala
+  seoTitle: "Park Narodowy Yala: lamparty i porady"
+  seoDescription: "Zaplanuj safari w Yali: kiedy zobaczyć lamparty, kiedy park jest zamknięty, ile wybrać przejazdów i gdzie nocować."
+  summary: Suchy las, laguny i jedno z największych zagęszczeń lampartów na świecie.
+  body: W Yali spotykają się las, skały i morze. Najwięcej mówi się o lampartach, ale żyją tu też słonie, krokodyle, wargacze i setki gatunków ptaków. Park jest popularny, więc dobry kierowca, który omija kolejki, robi dużą różnicę.
+  see:
+    - Lamparty na skałach wczesnym rankiem
+    - Słonie przy wodopojach
+    - Wargacze, najczęściej widywane w maju i czerwcu
+    - Bundala, spokojny park pełen ptaków w pobliżu
+  when: Od lutego do lipca. Główna część jest zwykle zamknięta przez kilka tygodni około września.
+  stay: Jedna noc i dwa przejazdy safari
+  reach: Około 5 godzin samochodem z lotniska, 2–3 z Elli
+  tip: Ubierz się w stonowane kolory i weź chustę od kurzu.
+south-coast:
+  title: Galle i południowe wybrzeże
+  seoTitle: "Galle i południowe wybrzeże: fort i plaże"
+  seoDescription: "Fort Galle, Unawatuna, Mirissa i plaże między nimi: co zobaczyć, kiedy morze jest spokojne, sezon na wieloryby i dojazd."
+  summary: Stare miasto za murami, a potem plaża za plażą.
+  body: Fort w Galle zaczęli Portugalczycy, a większość tego, co widać dziś, zbudowali Holendrzy. Ludzie wciąż tu mieszkają i pracują, a obok gra się w krykieta. Na wschód od miasta ciągną się zatoki, od spokojnej Unawatuny po fale w Weligamie.
+  see:
+    - Mury i latarnia morska fortu Galle
+    - Unawatuna i Jungle Beach
+    - Coconut Tree Hill w Mirissie
+    - Wieloryby koło Mirissy od listopada do kwietnia
+  when: Od grudnia do marca
+  stay: Od dwóch do czterech nocy
+  reach: Około 3 godzin samochodem z lotniska
+  tip: Przejdź się po murach w ostatniej godzinie przed zachodem słońca. Jednodniowych gości już nie ma, a kamień zdążył ostygnąć.

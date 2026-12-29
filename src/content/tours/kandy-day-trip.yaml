@@ -1,0 +1,11 @@
+order: 4
+days: 1
+priceFrom: 45
+type: culture
+photos:
+  - ../../assets/photos/kandy-temple.jpg
+  - ../../assets/photos/kandy-lake.jpg
+  - ../../assets/photos/kandy-tower.jpg
+stops:
+  - { name: Katunayake, at: [79.8841, 7.1808] }
+  - { name: Kandy, at: [80.635, 7.2936] }

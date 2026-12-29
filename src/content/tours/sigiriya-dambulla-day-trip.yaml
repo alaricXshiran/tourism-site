@@ -7,6 +7,6 @@ photos:
   - ../../assets/photos/dambulla.jpg
   - ../../assets/photos/paintings.jpg
 stops:
-  - { name: Kandy, at: [80.635, 7.2936] }
+  - { name: Katunayake, at: [79.8841, 7.1808] }
   - { name: Dambulla, at: [80.6492, 7.8567] }
   - { name: Sigiriya, at: [80.7603, 7.957] }

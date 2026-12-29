@@ -2,7 +2,7 @@ import type { Words } from './ui';
 
 export default {
   skip: 'Zum Inhalt springen',
-  nav: { tours: 'Touren', plan: 'Reise planen', about: 'Über uns', contact: 'Kontakt', menu: 'Menü' },
+  nav: { tours: 'Touren', places: 'Orte', tips: 'Reisetipps', plan: 'Reise planen', about: 'Über uns', contact: 'Kontakt', menu: 'Menü' },
   controls: { currency: 'Währung', theme: 'Dunkler Modus' },
   wa: {
     chat: 'Per WhatsApp schreiben',
@@ -13,24 +13,27 @@ export default {
   from: 'Ab',
   perPerson: 'pro Person',
   days: (n) => (n === 1 ? 'Tagesausflug' : `${n} Tage`),
-  types: { culture: 'Kultur', nature: 'Natur', wildlife: 'Tierwelt' },
+  types: { culture: 'Kultur', nature: 'Natur', wildlife: 'Tierwelt', beach: 'Strand' },
   home: {
     seoTitle: 'Private Sri-Lanka-Touren mit lokalen Guides',
     seoDescription:
-      'Private Touren nach Ella, Sigiriya und Yala mit lokalem Fahrer-Guide und Abholung am Hotel. Planen Sie Ihre Sri-Lanka-Reise direkt per WhatsApp.',
+      'Private Touren nach Ella, Sigiriya und Yala mit lokalem Fahrer-Guide und Abholung am Flughafen. Planen Sie Ihre Sri-Lanka-Reise per WhatsApp.',
     h1: 'Sri Lanka erleben mit Menschen, die hier aufgewachsen sind',
-    intro: 'Private Touren mit lokalem Fahrer-Guide, ab Ihrer Hoteltür und in Ihrem Tempo.',
+    intro: 'Private Touren mit lokalem Fahrer-Guide, ab Flughafen und zurück, in Ihrem Tempo.',
     seeTours: 'Touren ansehen',
     toursTitle: 'Drei gute Wege ins Land',
     toursIntro: 'Einzeln buchen oder zu einer längeren Reise verbinden.',
     allTours: 'Alle Touren vergleichen',
     mapTitle: 'Berge, Ruinen und Leoparden auf einer kleinen Insel',
     mapIntro: 'Wählen Sie eine Tour, um die Route zu sehen.',
+    placesTitle: 'Wohin es gehen könnte',
+    placesIntro: 'Sechs Orte, um die sich die meisten ersten Reisen drehen.',
+    placesLink: 'Alle Orte ansehen',
     whyTitle: 'Das bringt Ihnen eine private Tour',
     why: [
       ['Ein Guide für die ganze Reise', 'Wer Sie am ersten Tag abholt, verabschiedet Sie auch am letzten.'],
       ['Ihr eigenes Fahrzeug', 'Klimatisiert, nur für Ihre Gruppe und immer bereit für einen Fotostopp oder eine Königskokosnuss.'],
-      ['Abholung am Hotel', 'Wir starten dort, wo Sie wohnen. Niemand muss im Morgengrauen einen Treffpunkt suchen.'],
+      ['Wir holen Sie am Flughafen ab', 'Ihr Guide wartet in der Ankunftshalle in Katunayake mit einem Namensschild. Sie sind schon im Hotel? Dann holen wir Sie dort ab.'],
       ['Pläne, die sich anpassen', 'Verschlafen oder in eine Aussicht verliebt? Wir richten den Tag nach Ihnen.'],
     ],
     planTitle: 'Sie haben etwas anderes im Sinn?',
@@ -47,7 +50,7 @@ export default {
   tours: {
     seoTitle: 'Sri-Lanka-Touren: Ella, Sigiriya und Yala',
     seoDescription:
-      'Private Sri-Lanka-Touren nach Dauer und Art vergleichen: Hochland, Königsstädte und Leoparden-Safari, immer mit Fahrer-Guide und Hotelabholung.',
+      'Private Sri-Lanka-Touren nach Dauer und Art vergleichen: Hochland, alte Städte, Strände und Leopardensafaris, mit Fahrer-Guide und Flughafenabholung.',
     h1: 'Touren',
     intro: 'Jede Tour ist privat und lässt sich an Ihre Wünsche anpassen.',
     length: 'Dauer',
@@ -87,7 +90,7 @@ export default {
     interests: 'Was möchten Sie erleben?',
     interestList: ['Hochland und Züge', 'Königsstädte', 'Safari', 'Strände', 'Essen und Kochen', 'Wandern', 'Teeplantagen', 'Walbeobachtung'],
     pickup: 'Wo dürfen wir Sie abholen?',
-    pickupPlaceholder: 'Flughafen Colombo oder Ihr Hotel',
+    pickupPlaceholder: 'Flughafen Katunayake (CMB) oder Ihr Hotel',
     notes: 'Sonst noch etwas?',
     notesPlaceholder: 'Mit Kleinkind unterwegs, vegetarisch, Hochzeitstag…',
     preview: 'Ihre Nachricht',
@@ -149,6 +152,104 @@ export default {
     seoDescription: 'Fotografinnen, Fotografen und Lizenzen der Bilder auf dieser Website.',
     h1: 'Bildnachweise',
     intro: 'Die Demofotos stammen von Unsplash. Sie wurden verkleinert, komprimiert und zugeschnitten.',
+  },
+  guide: {
+    seoTitle: 'Sehenswerte Orte in Sri Lanka',
+    seoDescription: 'Kurze, praktische Infos zu Kandy, Sigiriya, Polonnaruwa, Ella, Yala und der Südküste: was es zu sehen gibt, wann und wie lange es sich lohnt.',
+    h1: 'Orte zum Entdecken',
+    intro: 'Wie es dort ist, wie viel Zeit Sie brauchen und wann Sie am besten hinfahren.',
+    see: 'Sehenswertes',
+    when: 'Beste Zeit',
+    stay: 'Wie lange',
+    reach: 'Anreise',
+    tip: 'Tipp von uns',
+    tours: 'Touren dorthin',
+  },
+  tips: {
+    seoTitle: 'Sri Lanka Reisetipps: Visum, Geld, Züge',
+    seoDescription: 'Was Sie vor einer Reise nach Sri Lanka wissen sollten: Visum und ETA, Geld, Züge und Straßen, Packliste, Verhalten im Tempel, Gesundheit.',
+    h1: 'Vor der Reise',
+    intro: 'Die praktischen Dinge, nach denen Gäste am häufigsten fragen.',
+    checked: 'Zuletzt geprüft',
+    official: 'Auf der offiziellen ETA-Website beantragen',
+    faqTitle: 'Häufige Fragen',
+    sections: [
+      {
+        title: 'Visum und Einreise',
+        points: [
+          'Alle Besucher brauchen vor der Ankunft eine elektronische Reisegenehmigung (ETA).',
+          'Seit dem 25. Mai 2026 ist die touristische ETA für 30 Tage für Bürger von 40 Ländern kostenlos, darunter Deutschland, Österreich und die Schweiz. Andere zahlen eine Gebühr.',
+          'Ihr Reisepass sollte ab dem Tag der Ankunft noch mindestens 6 Monate gültig sein.',
+        ],
+      },
+      {
+        title: 'Geld',
+        points: [
+          'Die Währung ist die Sri-Lanka-Rupie (LKR). Hotels und größere Restaurants nehmen Karten, kleine Läden, Tuk-Tuks und Märkte wollen Bargeld.',
+          'Geldautomaten gibt es in jeder Stadt. Nehmen Sie etwas Bargeld mit, bevor es in die Parks oder ins Hochland geht.',
+          'Viele Restaurants berechnen 10 % Servicegebühr. Wenn nicht, freut man sich über etwa 10 % Trinkgeld.',
+        ],
+      },
+      {
+        title: 'Unterwegs im Land',
+        points: [
+          'Internationale Flüge landen am Bandaranaike International Airport (CMB) in Katunayake, etwa 35 km nördlich von Colombo. Alle unsere Touren beginnen dort.',
+          'Die Strecken wirken kurz, aber die Straßen sind langsam. Rechnen Sie von Kandy nach Ella mit Pausen etwa 5 bis 6 Stunden.',
+          'Der schöne Hochlandzug fährt zwischen Nanu Oya bei Nuwara Eliya und Ella. Die Strecke von Kandy nach Nanu Oya ist seit dem Zyklon im November 2025 gesperrt, deshalb fahren wir diesen Teil mit dem Auto.',
+          'Vereinbaren Sie den Preis, bevor Sie ins Tuk-Tuk steigen, oder nutzen Sie in größeren Städten eine Fahrdienst-App.',
+        ],
+      },
+      {
+        title: 'Was in den Koffer gehört',
+        points: [
+          'Leichte Kleidung und etwas, das im Tempel Schultern und Knie bedeckt.',
+          'Eine dünne Jacke für Ella und Nuwara Eliya, ein Regenschutz und Schuhe mit gutem Profil.',
+          'Sonnencreme, Mückenschutz und ein Steckdosenadapter. Das Netz hat 230 Volt, meist mit Steckdosen vom Typ G oder D.',
+        ],
+      },
+      {
+        title: 'Tempel und Bräuche',
+        points: [
+          'Ziehen Sie Schuhe und Hut aus und bedecken Sie Schultern und Knie.',
+          'Posieren Sie nie mit dem Rücken zu einer Buddha-Statue. Respektlosigkeit gegenüber Buddha-Bildern ist eine schwere Straftat, und sichtbare Buddha-Tattoos können bei der Einreise Probleme machen.',
+          'An Poya-Tagen, dem monatlichen Vollmondfeiertag, wird kein Alkohol verkauft und manche Geschäfte bleiben zu.',
+        ],
+      },
+      {
+        title: 'Gesundheit und Sicherheit',
+        points: [
+          'Trinken Sie abgefülltes oder gefiltertes Wasser und benutzen Sie Mückenschutz, denn Dengue kommt das ganze Jahr über vor.',
+          'Fragen Sie mindestens 8 Wochen vor der Reise Ihren Arzt nach Impfungen.',
+          'Fragen Sie vor dem Schwimmen vor Ort nach, denn die Strömung kann stark sein. Den Krankenwagen erreichen Sie unter 1990.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: 'Wie viele Tage brauche ich?',
+        a: 'Acht bis zehn Tage reichen für die alten Städte, das Hochland, eine Safari und die Küste. Bei fünf Tagen wählen Sie besser zwei Gegenden.',
+      },
+      {
+        q: 'Welcher Monat ist am besten?',
+        a: 'Dezember bis März passt für den Süden und Westen, April bis September für den Osten. Eine Seite der Insel ist immer gut.',
+      },
+      {
+        q: 'Ist Sri Lanka für Kinder geeignet?',
+        a: 'Ja. Anstrengend sind die Fahrten, deshalb planen wir kürzere Tage und Hotels mit Pool. Schreiben Sie uns das Alter der Kinder.',
+      },
+      {
+        q: 'Findet man leicht vegetarisches Essen?',
+        a: 'Sehr leicht. Zu Reis und Curry gehören immer mehrere Gemüsegerichte. Bitten Sie bei Bedarf um weniger Chili.',
+      },
+      {
+        q: 'Brauche ich überall einen Guide?',
+        a: 'Nein. Städte und Strände gehen gut allein. Am meisten bringt ein Guide in den alten Stätten, in den Parks und auf langen Fahrten.',
+      },
+      {
+        q: 'Habe ich unterwegs Internet?',
+        a: 'Ja. Am Flughafen gibt es SIM-Karten und eSIMs für Touristen, und in Städten ist das Netz gut. In den Parks und Bergen gibt es Lücken.',
+      },
+    ],
   },
   places: {},
 } satisfies Words;

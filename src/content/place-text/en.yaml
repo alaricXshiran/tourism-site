@@ -1,0 +1,90 @@
+sigiriya:
+  title: Sigiriya
+  seoTitle: "Sigiriya Guide: Climb, Best Time and Tips"
+  seoDescription: Plan a visit to Sigiriya rock fortress. What to see, the best time to climb, how long to stay and how to get there from Kandy or Colombo.
+  summary: A palace on top of a rock, 180 metres above the forest.
+  body: In the 5th century, King Kashyapa built his palace on this rock and laid out water gardens below it. Today you climb past frescoes and between two giant lion's paws to reach the ruins. It is the island's most famous sight, and it earns it.
+  see:
+    - The water gardens and the frescoes
+    - The Lion Gate and the summit
+    - Pidurangala Rock, for the view of Sigiriya itself
+    - The cave temple in Dambulla, half an hour away
+  when: All year. January to September is usually drier.
+  stay: One or two nights
+  reach: About 4 hours by car from the airport, 3 from Kandy
+  tip: Be at the gate when it opens. By ten o'clock the stairs are hot and busy.
+polonnaruwa:
+  title: Polonnaruwa
+  seoTitle: "Polonnaruwa Guide: Ruins, Buddhas and Tips"
+  seoDescription: Visit the medieval capital of Polonnaruwa. Which ruins to see, when to go, how long you need and why a bicycle is the best way around.
+  summary: A medieval capital you can explore by bicycle.
+  body: Polonnaruwa was the capital of the island from the 11th to the 13th century. Palaces, temples and shrines stand between old trees and a huge reservoir, and the site is flat and quiet enough to cycle from one to the next.
+  see:
+    - Gal Vihara, four Buddha figures carved from one rock face
+    - The Vatadage, a round temple with fine stone carving
+    - The ruins of the Royal Palace
+    - Sunset over the Parakrama Samudra reservoir
+  when: All year. May to September is dry and hot.
+  stay: Half a day to a full day
+  reach: About 1.5 hours by car from Sigiriya
+  tip: Wear socks. Shoes come off at the shrines, and the stone gets very hot by midday.
+kandy:
+  title: Kandy
+  seoTitle: "Kandy Guide: Temple, Lake and Where to Go"
+  seoDescription: A local's short guide to Kandy. The Temple of the Tooth, the lake, the Peradeniya gardens, the Perahera festival and how to get there.
+  summary: The last royal capital, around a lake in the hills.
+  body: Kandy stayed independent until 1815, long after the coast had been taken by European powers. It is still the island's most important place of pilgrimage, and our home town. Come for the temple and stay for the gardens, the markets and the cool evenings.
+  see:
+    - The Temple of the Tooth
+    - A walk around Kandy Lake
+    - Royal Botanic Gardens at Peradeniya
+    - The Esala Perahera, a festival with dancers and elephants in July or August
+  when: All year. January to April is driest.
+  stay: One or two nights
+  reach: About 3 hours by car from the airport
+  tip: Book hotels months ahead if you want to come during the Perahera.
+ella:
+  title: Ella
+  seoTitle: "Ella Guide: Walks, Bridge and Train"
+  seoDescription: What to do in Ella, Sri Lanka. Nine Arch Bridge, Little Adam's Peak and Ella Rock, plus the best months, how long to stay and how to arrive.
+  summary: A small hill town with big views and easy walks.
+  body: Ella is one busy street surrounded by tea fields and ridges. The well-known views are close enough to reach on foot, and the air is cooler than on the coast. It is popular, so the early mornings are the best part of the day.
+  see:
+    - The Nine Arch Bridge
+    - Little Adam's Peak at sunrise
+    - Ella Rock, a half-day hike
+    - Ravana Falls
+  when: January to April for the clearest skies
+  stay: Two nights
+  reach: About 6 hours by car from the airport, or by train from Nanu Oya
+  tip: Stay a little outside the main street. It is quieter, and the views are better.
+yala:
+  title: Yala
+  seoTitle: "Yala National Park Guide: Leopards and Tips"
+  seoDescription: Plan a Yala safari in Sri Lanka. When to see leopards, when the park closes, how many game drives to take and where to stay.
+  summary: Dry forest, lagoons and one of the world's densest leopard populations.
+  body: Yala is where forest, rock and sea meet. Leopards get the attention, but elephants, crocodiles, sloth bears and hundreds of bird species live here too. The park is popular, so a good driver who avoids the queues makes a real difference.
+  see:
+    - Leopards on the rocks in the early morning
+    - Elephants at the water holes
+    - Sloth bears, most often seen in May and June
+    - Bundala, a quiet park for birds nearby
+  when: February to July. The main block usually closes for some weeks around September.
+  stay: One night and two game drives
+  reach: About 5 hours by car from the airport, 2 to 3 from Ella
+  tip: Wear dull colours, and bring a scarf for the dust.
+south-coast:
+  title: Galle and the south coast
+  seoTitle: "Galle and South Coast Guide: Fort and Beaches"
+  seoDescription: Galle Fort, Unawatuna, Mirissa and the beaches between them. What to see, when the sea is calm, whale season and how to get there.
+  summary: A walled old town, then one beach after another.
+  body: The Portuguese began the fort at Galle and the Dutch built most of what you see today. People still live, work and play cricket around it. East of the town the coast is a string of bays, each with its own mood, from calm Unawatuna to the surf at Weligama.
+  see:
+    - The walls and lighthouse of Galle Fort
+    - Unawatuna and Jungle Beach
+    - Coconut Tree Hill in Mirissa
+    - Whales off Mirissa from November to April
+  when: December to March
+  stay: Two to four nights
+  reach: About 3 hours by car from the airport
+  tip: Walk the fort walls in the hour before sunset. The day visitors have left and the stone has cooled.

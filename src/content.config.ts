@@ -1,4 +1,4 @@
-import { defineCollection } from 'astro:content';
+import { defineCollection, reference } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 
@@ -25,7 +25,7 @@ const tours = defineCollection({
       order: z.number(),
       days: z.number(),
       priceFrom: z.number(), // USD per person
-      type: z.enum(['culture', 'nature', 'wildlife']),
+      type: z.enum(['culture', 'nature', 'wildlife', 'beach']),
       photos: z.array(image()).min(1), // the first photo is the cover
       stops: z.array(z.object({ name: z.string(), at: z.tuple([z.number(), z.number()]) })), // [longitude, latitude]
     }),
@@ -37,4 +37,27 @@ const tourText = defineCollection({
   schema: z.record(z.string(), text),
 });
 
-export const collections = { tours, tourText };
+const placeWords = z.object({
+  title: z.string(),
+  seoTitle: z.string(),
+  seoDescription: z.string(),
+  summary: z.string(),
+  body: z.string(),
+  see: z.array(z.string()),
+  when: z.string(),
+  stay: z.string(),
+  reach: z.string(),
+  tip: z.string(),
+});
+
+// Place guides work the same way: one file per place, and one file of words per language.
+const places = defineCollection({
+  loader: glob({ pattern: '*.yaml', base: './src/content/places' }),
+  schema: ({ image }) => z.object({ order: z.number(), photo: image(), tours: z.array(reference('tours')) }),
+});
+const placeText = defineCollection({
+  loader: glob({ pattern: '*.yaml', base: './src/content/place-text' }),
+  schema: z.record(z.string(), placeWords),
+});
+
+export const collections = { tours, tourText, places, placeText };

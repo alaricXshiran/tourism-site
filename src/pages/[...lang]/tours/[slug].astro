@@ -14,9 +14,9 @@ import { languagePaths, link } from '../../../lib/helpers';
 export async function getStaticPaths() {
   const pages = await Promise.all(languagePaths().map(async ({ params, props }) => {
     const tours = await getTours(props.lang);
-    return tours.map((tour) => ({
+    return tours.map((tour, i) => ({
       params: { ...params, slug: tour.id },
-      props: { ...props, tour, related: tours.filter((x) => x.id !== tour.id).slice(0, 2) },
+      props: { ...props, tour, related: [1, 2].map((n) => tours[(i + n) % tours.length]) },
     }));
   }));
   return pages.flat();
